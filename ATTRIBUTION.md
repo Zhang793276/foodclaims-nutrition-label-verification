@@ -10,4 +10,4 @@
 | OCR and runtime dependencies | Apple Vision via `vision_ocr.swift`, Hugging Face Transformers and Hub, PyArrow, Pillow, PyTorch, and MLX-VLM. These are invoked through their public interfaces. Dependency versions are recorded in the requirements files. |
 | Retail evidence | Each JSONL record identifies the source product page and evidence image. Product photographs remain with their sources. |
 
-The original workspace files do not reliably establish line-by-line human versus AI authorship. The student should verify and describe their actual contributions before signing the submission.
+
