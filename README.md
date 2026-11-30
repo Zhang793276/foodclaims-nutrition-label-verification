@@ -83,6 +83,6 @@ The official test uses embedded images and published OCR. Retail restore regener
 
 ## Submission, citations and AI use
 
-The course requires an anonymously accessible public repository URL. The package is ready to copy into such a repository after the project owner confirms licensing and public distribution. The local archive and its contents do not create a public URL. Review [attribution](ATTRIBUTION.md), [AI disclosure](AI_DISCLOSURE.md) and [data requirements](data/README.md) before submitting.
+The package is ready to copy into such a repository after the project owner confirms licensing and public distribution. The local archive and its contents do not create a public URL. Review [attribution](ATTRIBUTION.md), [AI disclosure](AI_DISCLOSURE.md) and [data requirements](data/README.md) .
 
-To submit, copy this directory into an empty public GitHub repository and use that repository's root page URL. After pushing, open the URL in a private browser window to verify that access does not require signing in. Use the contents of the folder as the repository root so the README and dependencies appear immediately. Keep the public URL available for the full course period.
+
