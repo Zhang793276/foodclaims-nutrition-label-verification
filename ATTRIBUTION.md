@@ -2,7 +2,7 @@
 
 | Asset | Source and role |
 |---|---|
-| Original project implementation | The project workspace contains task assembly, layout training, OCR adapters, inference, gates, data checks, scoring and experiment wrappers. Generative AI assisted code development and packaging. See the disclosure. |
+| Original project implementation | The project workspace contains task assembly, layout training, OCR adapters, inference, gates, data checks, scoring and experiment wrappers. Generative AI assisted code development. See the disclosure. |
 | Open Food Facts product data and images | [Open Food Facts data and terms](https://world.openfoodfacts.org/data) and [image access documentation](https://openfoodfacts.github.io/openfoodfacts-server/api/how-to-download-images/). The source publishes its database and photos under distinct terms. |
 | NutriSight data and pretrained model | [Pinned dataset](https://huggingface.co/datasets/openfoodfacts/nutrient-detection-layout) and [model card](https://huggingface.co/openfoodfacts/nutrition-extractor). This project consumes the data and model through external libraries. |
 | LayoutLMv3 | Huang et al., ACM Multimedia 2022. [DOI](https://doi.org/10.1145/3503161.3548112). |
