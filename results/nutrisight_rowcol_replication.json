@@ -1,0 +1,4163 @@
+{
+  "cohort": "product_held_out_database_reference",
+  "manifest_sha256": "402d3cd2e22a2e8276735ee5e06647c82dbc0360f53cee13a7d6a1ac9f57c72d",
+  "qwen_model": [
+    "mlx-community/Qwen3-VL-2B-Instruct-4bit",
+    "9c4f5209e57b31f4b9dfba735de3fb983739c9cc"
+  ],
+  "qwen_weight_sha256": "4750d95a2162829e127a94e83ac350d498d02070aab216c4687da48804a06ffb",
+  "qwen_prompt": "Read this nutrition label, in whatever language it is printed. Extract total sugars and total fat in grams from an explicit per 100 g column. Use only per 100 g, never per serving or per 100 ml. Distinguish sugars from carbohydrates, added sugars, and polyols, and total fat from saturated fat. Leave a value null if its row, unit, or column is uncertain. Do not convert or estimate. Return one JSON object of the form {\"sugars\":{\"value\":null,\"unit\":null,\"basis\":null},\"fat\":{\"value\":null,\"unit\":null,\"basis\":null}}. For a readable amount set the value to a number, unit to \"g\" and basis to \"100g\".",
+  "images": 54,
+  "methods": {
+    "qwen": {
+      "sugars": {
+        "coverage": {
+          "successes": 50,
+          "total": 53,
+          "rate": 0.9433962264150944,
+          "wilson_95": [
+            0.8462979168981911,
+            0.9805633385150642
+          ]
+        },
+        "within_0_5g_all": {
+          "successes": 21,
+          "total": 53,
+          "rate": 0.39622641509433965,
+          "wilson_95": [
+            0.27589406738001676,
+            0.5305852132679447
+          ]
+        },
+        "within_0_5g_given_reading": {
+          "successes": 21,
+          "total": 50,
+          "rate": 0.42,
+          "wilson_95": [
+            0.2937500335471198,
+            0.5576655823142176
+          ]
+        },
+        "dual_coverage": {
+          "successes": 0,
+          "total": 0,
+          "rate": null,
+          "wilson_95": null
+        },
+        "dual_within_0_5g": {
+          "successes": 0,
+          "total": 0,
+          "rate": null,
+          "wilson_95": null
+        },
+        "matches_serving_not_mass": {
+          "successes": 0,
+          "total": 0,
+          "rate": null,
+          "wilson_95": null
+        },
+        "threshold_correct_all": {
+          "sugar_free": {
+            "successes": 45,
+            "total": 53,
+            "rate": 0.8490566037735849,
+            "wilson_95": [
+              0.7294575072380466,
+              0.9214758214915374
+            ]
+          },
+          "low_sugar": {
+            "successes": 35,
+            "total": 53,
+            "rate": 0.660377358490566,
+            "wilson_95": [
+              0.5259478663754829,
+              0.7731296089867581
+            ]
+          }
+        }
+      },
+      "fat": {
+        "coverage": {
+          "successes": 51,
+          "total": 54,
+          "rate": 0.9444444444444444,
+          "wilson_95": [
+            0.8489278568183386,
+            0.9809267315453091
+          ]
+        },
+        "within_0_5g_all": {
+          "successes": 39,
+          "total": 54,
+          "rate": 0.7222222222222222,
+          "wilson_95": [
+            0.5910955707120475,
+            0.8238317234697763
+          ]
+        },
+        "within_0_5g_given_reading": {
+          "successes": 39,
+          "total": 51,
+          "rate": 0.7647058823529411,
+          "wilson_95": [
+            0.632377748398347,
+            0.8599505116553716
+          ]
+        },
+        "dual_coverage": {
+          "successes": 0,
+          "total": 0,
+          "rate": null,
+          "wilson_95": null
+        },
+        "dual_within_0_5g": {
+          "successes": 0,
+          "total": 0,
+          "rate": null,
+          "wilson_95": null
+        },
+        "matches_serving_not_mass": {
+          "successes": 0,
+          "total": 0,
+          "rate": null,
+          "wilson_95": null
+        },
+        "threshold_correct_all": {
+          "fat_free": {
+            "successes": 49,
+            "total": 54,
+            "rate": 0.9074074074074074,
+            "wilson_95": [
+              0.8009011740903732,
+              0.9597988652429706
+            ]
+          },
+          "low_fat": {
+            "successes": 49,
+            "total": 54,
+            "rate": 0.9074074074074074,
+            "wilson_95": [
+              0.8009011740903732,
+              0.9597988652429706
+            ]
+          }
+        }
+      }
+    },
+    "qwen_ocr_header": {
+      "sugars": {
+        "coverage": {
+          "successes": 42,
+          "total": 53,
+          "rate": 0.7924528301886793,
+          "wilson_95": [
+            0.6654225529835207,
+            0.8799540197358604
+          ]
+        },
+        "within_0_5g_all": {
+          "successes": 17,
+          "total": 53,
+          "rate": 0.32075471698113206,
+          "wilson_95": [
+            0.2109221407913507,
+            0.4548147985096737
+          ]
+        },
+        "within_0_5g_given_reading": {
+          "successes": 17,
+          "total": 42,
+          "rate": 0.40476190476190477,
+          "wilson_95": [
+            0.27042861147481323,
+            0.5550568724996064
+          ]
+        },
+        "dual_coverage": {
+          "successes": 0,
+          "total": 0,
+          "rate": null,
+          "wilson_95": null
+        },
+        "dual_within_0_5g": {
+          "successes": 0,
+          "total": 0,
+          "rate": null,
+          "wilson_95": null
+        },
+        "matches_serving_not_mass": {
+          "successes": 0,
+          "total": 0,
+          "rate": null,
+          "wilson_95": null
+        },
+        "threshold_correct_all": {
+          "sugar_free": {
+            "successes": 38,
+            "total": 53,
+            "rate": 0.7169811320754716,
+            "wilson_95": [
+              0.5842971358358297,
+              0.8203370955366142
+            ]
+          },
+          "low_sugar": {
+            "successes": 29,
+            "total": 53,
+            "rate": 0.5471698113207547,
+            "wilson_95": [
+              0.414539754871058,
+              0.6734242084707774
+            ]
+          }
+        }
+      },
+      "fat": {
+        "coverage": {
+          "successes": 43,
+          "total": 54,
+          "rate": 0.7962962962962963,
+          "wilson_95": [
+            0.6709769331166456,
+            0.8822594591257861
+          ]
+        },
+        "within_0_5g_all": {
+          "successes": 36,
+          "total": 54,
+          "rate": 0.6666666666666666,
+          "wilson_95": [
+            0.5336096360112935,
+            0.7775858346250742
+          ]
+        },
+        "within_0_5g_given_reading": {
+          "successes": 36,
+          "total": 43,
+          "rate": 0.8372093023255814,
+          "wilson_95": [
+            0.7002759410625283,
+            0.91883372652938
+          ]
+        },
+        "dual_coverage": {
+          "successes": 0,
+          "total": 0,
+          "rate": null,
+          "wilson_95": null
+        },
+        "dual_within_0_5g": {
+          "successes": 0,
+          "total": 0,
+          "rate": null,
+          "wilson_95": null
+        },
+        "matches_serving_not_mass": {
+          "successes": 0,
+          "total": 0,
+          "rate": null,
+          "wilson_95": null
+        },
+        "threshold_correct_all": {
+          "fat_free": {
+            "successes": 41,
+            "total": 54,
+            "rate": 0.7592592592592593,
+            "wilson_95": [
+              0.6305247581649721,
+              0.8535570850471558
+            ]
+          },
+          "low_fat": {
+            "successes": 42,
+            "total": 54,
+            "rate": 0.7777777777777778,
+            "wilson_95": [
+              0.6506132834036111,
+              0.8680458343236688
+            ]
+          }
+        }
+      }
+    },
+    "qwen_row_column": {
+      "sugars": {
+        "coverage": {
+          "successes": 9,
+          "total": 53,
+          "rate": 0.16981132075471697,
+          "wilson_95": [
+            0.09199945379618975,
+            0.2922528028109605
+          ]
+        },
+        "within_0_5g_all": {
+          "successes": 7,
+          "total": 53,
+          "rate": 0.1320754716981132,
+          "wilson_95": [
+            0.06547853284463252,
+            0.24840255308904924
+          ]
+        },
+        "within_0_5g_given_reading": {
+          "successes": 7,
+          "total": 9,
+          "rate": 0.7777777777777778,
+          "wilson_95": [
+            0.45258896910698887,
+            0.9367748928821533
+          ]
+        },
+        "dual_coverage": {
+          "successes": 0,
+          "total": 0,
+          "rate": null,
+          "wilson_95": null
+        },
+        "dual_within_0_5g": {
+          "successes": 0,
+          "total": 0,
+          "rate": null,
+          "wilson_95": null
+        },
+        "matches_serving_not_mass": {
+          "successes": 0,
+          "total": 0,
+          "rate": null,
+          "wilson_95": null
+        },
+        "threshold_correct_all": {
+          "sugar_free": {
+            "successes": 9,
+            "total": 53,
+            "rate": 0.16981132075471697,
+            "wilson_95": [
+              0.09199945379618975,
+              0.2922528028109605
+            ]
+          },
+          "low_sugar": {
+            "successes": 8,
+            "total": 53,
+            "rate": 0.1509433962264151,
+            "wilson_95": [
+              0.07852417850846262,
+              0.27054249276195336
+            ]
+          }
+        }
+      },
+      "fat": {
+        "coverage": {
+          "successes": 15,
+          "total": 54,
+          "rate": 0.2777777777777778,
+          "wilson_95": [
+            0.1761682765302237,
+            0.40890442928795256
+          ]
+        },
+        "within_0_5g_all": {
+          "successes": 13,
+          "total": 54,
+          "rate": 0.24074074074074073,
+          "wilson_95": [
+            0.14644291495284428,
+            0.36947524183502795
+          ]
+        },
+        "within_0_5g_given_reading": {
+          "successes": 13,
+          "total": 15,
+          "rate": 0.8666666666666667,
+          "wilson_95": [
+            0.6211801716767764,
+            0.9626387408969346
+          ]
+        },
+        "dual_coverage": {
+          "successes": 0,
+          "total": 0,
+          "rate": null,
+          "wilson_95": null
+        },
+        "dual_within_0_5g": {
+          "successes": 0,
+          "total": 0,
+          "rate": null,
+          "wilson_95": null
+        },
+        "matches_serving_not_mass": {
+          "successes": 0,
+          "total": 0,
+          "rate": null,
+          "wilson_95": null
+        },
+        "threshold_correct_all": {
+          "fat_free": {
+            "successes": 15,
+            "total": 54,
+            "rate": 0.2777777777777778,
+            "wilson_95": [
+              0.1761682765302237,
+              0.40890442928795256
+            ]
+          },
+          "low_fat": {
+            "successes": 15,
+            "total": 54,
+            "rate": 0.2777777777777778,
+            "wilson_95": [
+              0.1761682765302237,
+              0.40890442928795256
+            ]
+          }
+        }
+      }
+    }
+  },
+  "rows": [
+    {
+      "product_id": "6111031005064",
+      "barcode": "6111031005064",
+      "image_id": "local",
+      "image_url": "https://images.openfoodfacts.org/images/products/611/103/100/5064/nutrition_fr.25.full.jpg",
+      "image": "data/photos/6111031005064.jpg",
+      "image_sha256": "8cb689505112e3e07c69a794cab1596a1d6fb5801dcc58a1dacd5a4bd6e34aac",
+      "category": "biscuits",
+      "reference_origin": "openfoodfacts_structured_value_not_image_adjudicated",
+      "values_g": {
+        "SUGARS_100G": 40,
+        "FAT_100G": 22,
+        "FAT_SERVING": null,
+        "SUGARS_SERVING": null
+      },
+      "predictions": {
+        "qwen": {
+          "values": {
+            "sugars": null,
+            "fat": null
+          },
+          "reasons": {
+            "sugars": "invalid_json_object",
+            "fat": "invalid_json_object"
+          },
+          "response": "```json\n{\n\"total_sugars\": {\n\"value\": \"11\",\n\"unit\": \"g\",\n\"basis\": \"100g\"\n},\n\"total_fat\": {\n\"value\": \"11\",\n\"unit\": \"g\",\n\"basis\": \"100g\"\n}\n}\n```"
+        },
+        "qwen_ocr_header": {
+          "values": {
+            "sugars": null,
+            "fat": null
+          },
+          "ocr_header_candidates": []
+        },
+        "qwen_row_column": {
+          "values": {
+            "sugars": null,
+            "fat": null
+          },
+          "row_column_evidence": {
+            "sugars": null,
+            "fat": null
+          }
+        }
+      }
+    },
+    {
+      "product_id": "3175681851849",
+      "barcode": "3175681851849",
+      "image_id": "local",
+      "image_url": "https://images.openfoodfacts.org/images/products/317/568/185/1849/nutrition_fr.269.full.jpg",
+      "image": "data/photos/3175681851849.jpg",
+      "image_sha256": "0912a87f947cf74a7817473e01d4f80c5d2971dd0fa9ffc1ac89710371da82fe",
+      "category": "biscuits",
+      "reference_origin": "openfoodfacts_structured_value_not_image_adjudicated",
+      "values_g": {
+        "SUGARS_100G": 11,
+        "FAT_100G": 17,
+        "FAT_SERVING": null,
+        "SUGARS_SERVING": null
+      },
+      "predictions": {
+        "qwen": {
+          "values": {
+            "sugars": 11.0,
+            "fat": 17.0
+          },
+          "reasons": {
+            "sugars": null,
+            "fat": null
+          },
+          "response": "```json\n{\n\" sugars\": {\n\"value\": \"11\",\n\"unit\": \"g\",\n\"basis\": \"100g\"\n},\n\"fat\": {\n\"value\": \"17\",\n\"unit\": \"g\",\n\"basis\": \"100g\"\n}\n}\n```"
+        },
+        "qwen_ocr_header": {
+          "values": {
+            "sugars": 11.0,
+            "fat": 17.0
+          },
+          "ocr_header_candidates": [
+            {
+              "token_index": 17,
+              "text": "100 g"
+            },
+            {
+              "token_index": 37,
+              "text": "100 g"
+            },
+            {
+              "token_index": 99,
+              "text": "100 g"
+            },
+            {
+              "token_index": 102,
+              "text": "100 g"
+            }
+          ]
+        },
+        "qwen_row_column": {
+          "values": {
+            "sugars": null,
+            "fat": null
+          },
+          "row_column_evidence": {
+            "sugars": null,
+            "fat": null
+          }
+        }
+      }
+    },
+    {
+      "product_id": "3175681851863",
+      "barcode": "3175681851863",
+      "image_id": "local",
+      "image_url": "https://images.openfoodfacts.org/images/products/317/568/185/1863/nutrition_fr.154.full.jpg",
+      "image": "data/photos/3175681851863.jpg",
+      "image_sha256": "401c003e5251873954c65c3c469d18b857ced76d23bd95accb864703794275e7",
+      "category": "biscuits",
+      "reference_origin": "openfoodfacts_structured_value_not_image_adjudicated",
+      "values_g": {
+        "SUGARS_100G": 15,
+        "FAT_100G": 19,
+        "FAT_SERVING": null,
+        "SUGARS_SERVING": null
+      },
+      "predictions": {
+        "qwen": {
+          "values": {
+            "sugars": null,
+            "fat": null
+          },
+          "reasons": {
+            "sugars": "invalid_json_object",
+            "fat": "invalid_json_object"
+          },
+          "response": "```json\n{\n\"total_sugars\": {\n\"value\": \"56\",\n\"unit\": \"g\",\n\"basis\": \"100g\"\n},\n\"total_fat\": {\n\"value\": \"19\",\n\"unit\": \"g\",\n\"basis\": \"100g\"\n}\n}\n```"
+        },
+        "qwen_ocr_header": {
+          "values": {
+            "sugars": null,
+            "fat": null
+          },
+          "ocr_header_candidates": [
+            {
+              "token_index": 18,
+              "text": "pour 100g"
+            },
+            {
+              "token_index": 19,
+              "text": "100g pour"
+            },
+            {
+              "token_index": 21,
+              "text": "100 g"
+            },
+            {
+              "token_index": 100,
+              "text": "100 g"
+            },
+            {
+              "token_index": 119,
+              "text": "100 g"
+            }
+          ]
+        },
+        "qwen_row_column": {
+          "values": {
+            "sugars": null,
+            "fat": null
+          },
+          "row_column_evidence": {
+            "sugars": null,
+            "fat": null
+          }
+        }
+      }
+    },
+    {
+      "product_id": "3362600011228",
+      "barcode": "3362600011228",
+      "image_id": "local",
+      "image_url": "https://images.openfoodfacts.org/images/products/336/260/001/1228/nutrition_fr.34.full.jpg",
+      "image": "data/photos/3362600011228.jpg",
+      "image_sha256": "3d5211acceabe66316f5eaf9cdec5ac1f30631387f460f77e2ca68d486b212ff",
+      "category": "biscuits",
+      "reference_origin": "openfoodfacts_structured_value_not_image_adjudicated",
+      "values_g": {
+        "SUGARS_100G": 23.8095238095238,
+        "FAT_100G": 12.3809523809524,
+        "FAT_SERVING": null,
+        "SUGARS_SERVING": null
+      },
+      "predictions": {
+        "qwen": {
+          "values": {
+            "sugars": 10.0,
+            "fat": 5.2
+          },
+          "reasons": {
+            "sugars": null,
+            "fat": null
+          },
+          "response": "```json\n{\n  \"sugars\": {\n    \"value\": 10,\n    \"unit\": \"g\",\n    \"basis\": \"100g\"\n  },\n  \"fat\": {\n    \"value\": 5.2,\n    \"unit\": \"g\",\n    \"basis\": \"100g\"\n  }\n}\n```"
+        },
+        "qwen_ocr_header": {
+          "values": {
+            "sugars": null,
+            "fat": null
+          },
+          "ocr_header_candidates": []
+        },
+        "qwen_row_column": {
+          "values": {
+            "sugars": null,
+            "fat": null
+          },
+          "row_column_evidence": {
+            "sugars": null,
+            "fat": null
+          }
+        }
+      }
+    },
+    {
+      "product_id": "3175681105423",
+      "barcode": "3175681105423",
+      "image_id": "local",
+      "image_url": "https://images.openfoodfacts.org/images/products/317/568/110/5423/nutrition_fr.137.full.jpg",
+      "image": "data/photos/3175681105423.jpg",
+      "image_sha256": "e62ade9b5fe8f347bd832358b8d2cf99c2208166b3789a6cfd41b7c19e15a456",
+      "category": "biscuits",
+      "reference_origin": "openfoodfacts_structured_value_not_image_adjudicated",
+      "values_g": {
+        "SUGARS_100G": 0,
+        "FAT_100G": 18,
+        "FAT_SERVING": null,
+        "SUGARS_SERVING": null
+      },
+      "predictions": {
+        "qwen": {
+          "values": {
+            "sugars": 18.0,
+            "fat": 18.0
+          },
+          "reasons": {
+            "sugars": null,
+            "fat": null
+          },
+          "response": "```json\n{\n\" sugars\": {\n\"value\": \"18\",\n\"unit\": \"g\",\n\"basis\": \"100g\"\n},\n\"fat\": {\n\"value\": \"18\",\n\"unit\": \"g\",\n\"basis\": \"100g\"\n}\n}\n```"
+        },
+        "qwen_ocr_header": {
+          "values": {
+            "sugars": 18.0,
+            "fat": 18.0
+          },
+          "ocr_header_candidates": [
+            {
+              "token_index": 21,
+              "text": "100 g"
+            },
+            {
+              "token_index": 46,
+              "text": "100 g"
+            }
+          ]
+        },
+        "qwen_row_column": {
+          "values": {
+            "sugars": null,
+            "fat": 18.0
+          },
+          "row_column_evidence": {
+            "sugars": {
+              "value": 0.0,
+              "value_token": {
+                "text": "0",
+                "height": 0.06811145510835914,
+                "width": 0.02161949636399374,
+                "x": 0.4369103776041667,
+                "y": 0.37770897832817335
+              },
+              "label_token": {
+                "height": 0.06079264543373886,
+                "y": 0.3909497749649178,
+                "width": 0.0909301349951786,
+                "text": "Sucres",
+                "x": 0.1433746342029051
+              },
+              "header_token": {
+                "text": "100",
+                "height": 0.06318859419217426,
+                "width": 0.043705448414544656,
+                "y": 0.845746458193789,
+                "x": 0.4335671077546833
+              }
+            },
+            "fat": {
+              "value": 18.0,
+              "value_token": {
+                "x": 0.428459119942348,
+                "text": "18",
+                "width": 0.03616352201257861,
+                "height": 0.07120743034055732,
+                "y": 0.6083591331269349
+              },
+              "label_token": {
+                "width": 0.10849056603773585,
+                "height": 0.07430340557275539,
+                "y": 0.6160990712074303,
+                "text": "Matières",
+                "x": 0.06682390089847258
+              },
+              "header_token": {
+                "text": "100",
+                "height": 0.06318859419217426,
+                "width": 0.043705448414544656,
+                "y": 0.845746458193789,
+                "x": 0.4335671077546833
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "product_id": "6111259341197",
+      "barcode": "6111259341197",
+      "image_id": "local",
+      "image_url": "https://images.openfoodfacts.org/images/products/611/125/934/1197/nutrition_fr.34.full.jpg",
+      "image": "data/photos/6111259341197.jpg",
+      "image_sha256": "a7cf036f5741626ba88339793ccec2050e889fa09bf1c3acfd15ea8033712ebb",
+      "category": "biscuits",
+      "reference_origin": "openfoodfacts_structured_value_not_image_adjudicated",
+      "values_g": {
+        "SUGARS_100G": 27,
+        "FAT_100G": 21,
+        "FAT_SERVING": null,
+        "SUGARS_SERVING": null
+      },
+      "predictions": {
+        "qwen": {
+          "values": {
+            "sugars": 21.0,
+            "fat": 21.0
+          },
+          "reasons": {
+            "sugars": null,
+            "fat": null
+          },
+          "response": "```json\n{\n\" sugars\": {\n  \"value\": 21,\n  \"unit\": \"g\",\n  \"basis\": \"100g\"\n},\n\"fat\": {\n  \"value\": 21,\n  \"unit\": \"g\",\n  \"basis\": \"100g\"\n}\n}\n```"
+        },
+        "qwen_ocr_header": {
+          "values": {
+            "sugars": 21.0,
+            "fat": 21.0
+          },
+          "ocr_header_candidates": [
+            {
+              "token_index": 1,
+              "text": "100g/È"
+            }
+          ]
+        },
+        "qwen_row_column": {
+          "values": {
+            "sugars": null,
+            "fat": null
+          },
+          "row_column_evidence": {
+            "sugars": null,
+            "fat": null
+          }
+        }
+      }
+    },
+    {
+      "product_id": "3229820794532",
+      "barcode": "3229820794532",
+      "image_id": "local",
+      "image_url": "https://images.openfoodfacts.org/images/products/322/982/079/4532/nutrition_fr.291.full.jpg",
+      "image": "data/photos/3229820794532.jpg",
+      "image_sha256": "b748209dc27af4611d93252a61bd01c6214bfc7443c8102ca90a3674138e5083",
+      "category": "biscuits",
+      "reference_origin": "openfoodfacts_structured_value_not_image_adjudicated",
+      "values_g": {
+        "SUGARS_100G": 16,
+        "FAT_100G": 15,
+        "FAT_SERVING": null,
+        "SUGARS_SERVING": null
+      },
+      "predictions": {
+        "qwen": {
+          "values": {
+            "sugars": 64.0,
+            "fat": 15.0
+          },
+          "reasons": {
+            "sugars": null,
+            "fat": null
+          },
+          "response": "```json\n{\n\" sugars\": {\n\"value\": \"64\",\n\"unit\": \"g\",\n\"basis\": \"100g\"\n},\n\" fat\": {\n\"value\": \"15\",\n\"unit\": \"g\",\n\"basis\": \"100g\"\n}\n}\n```"
+        },
+        "qwen_ocr_header": {
+          "values": {
+            "sugars": 64.0,
+            "fat": 15.0
+          },
+          "ocr_header_candidates": [
+            {
+              "token_index": 22,
+              "text": "100 g"
+            }
+          ]
+        },
+        "qwen_row_column": {
+          "values": {
+            "sugars": null,
+            "fat": 15.0
+          },
+          "row_column_evidence": {
+            "sugars": {
+              "value": 16.0,
+              "value_token": {
+                "x": 0.7982758621072796,
+                "text": "16",
+                "width": 0.051724137931034475,
+                "height": 0.06493506493506496,
+                "y": 0.525974025974026
+              },
+              "label_token": {
+                "x": 0.21724137814176248,
+                "height": 0.051948051948051965,
+                "y": 0.5292207792207793,
+                "text": "sucres",
+                "width": 0.12183908045977013
+              },
+              "header_token": {
+                "x": 0.7997126443821839,
+                "width": 0.08218390804597697,
+                "text": "100",
+                "height": 0.0714285714285714,
+                "y": 0.8766233766233766
+              }
+            },
+            "fat": {
+              "value": 15.0,
+              "value_token": {
+                "y": 0.7142857142857143,
+                "width": 0.051724137931034475,
+                "x": 0.7982758625574713,
+                "height": 0.06493506493506485,
+                "text": "15"
+              },
+              "label_token": {
+                "height": 0.06755139610984107,
+                "text": "Matières",
+                "y": 0.7159728816015664,
+                "x": 0.12085562738903374,
+                "width": 0.16066822622014187
+              },
+              "header_token": {
+                "x": 0.7997126443821839,
+                "width": 0.08218390804597697,
+                "text": "100",
+                "height": 0.0714285714285714,
+                "y": 0.8766233766233766
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "product_id": "7622210476104",
+      "barcode": "7622210476104",
+      "image_id": "local",
+      "image_url": "https://images.openfoodfacts.org/images/products/762/221/047/6104/nutrition_fr.142.full.jpg",
+      "image": "data/photos/7622210476104.jpg",
+      "image_sha256": "57bc9752705ed86d830890e5090080ce09b2bd9f5edeca6d22ccd25ea57e77c7",
+      "category": "biscuits",
+      "reference_origin": "openfoodfacts_structured_value_not_image_adjudicated",
+      "values_g": {
+        "SUGARS_100G": 23,
+        "FAT_100G": 12,
+        "FAT_SERVING": null,
+        "SUGARS_SERVING": null
+      },
+      "predictions": {
+        "qwen": {
+          "values": {
+            "sugars": 12.0,
+            "fat": 12.0
+          },
+          "reasons": {
+            "sugars": null,
+            "fat": null
+          },
+          "response": "```json\n{\n\" sugars\": {\n  \"value\": \"12\",\n  \"unit\": \"g\",\n  \"basis\": \"100g\"\n},\n\" fat\": {\n  \"value\": \"12\",\n  \"unit\": \"g\",\n  \"basis\": \"100g\"\n}\n}\n```"
+        },
+        "qwen_ocr_header": {
+          "values": {
+            "sugars": 12.0,
+            "fat": 12.0
+          },
+          "ocr_header_candidates": [
+            {
+              "token_index": 1,
+              "text": "100 g"
+            }
+          ]
+        },
+        "qwen_row_column": {
+          "values": {
+            "sugars": null,
+            "fat": 12.0
+          },
+          "row_column_evidence": {
+            "sugars": {
+              "value": 23.0,
+              "value_token": {
+                "width": 0.027559055118110243,
+                "text": "23",
+                "height": 0.05298013245033106,
+                "x": 0.35433070898481445,
+                "y": 0.5463576158940397
+              },
+              "label_token": {
+                "width": 0.06527239882101224,
+                "x": 0.1881099983633281,
+                "y": 0.558845717907446,
+                "height": 0.05176057878708995,
+                "text": "sucres"
+              },
+              "header_token": {
+                "width": 0.04183070866141736,
+                "text": "100",
+                "x": 0.35949803198818897,
+                "y": 0.9122516556291391,
+                "height": 0.05629139072847689
+              }
+            },
+            "fat": {
+              "value": 12.0,
+              "value_token": {
+                "y": 0.7665562913907285,
+                "height": 0.05629139072847689,
+                "width": 0.02928149606299213,
+                "text": "12",
+                "x": 0.3512549215973003
+              },
+              "label_token": {
+                "text": "Matières",
+                "width": 0.09316523994986467,
+                "y": 0.7712221433751884,
+                "height": 0.06028347141695334,
+                "x": 0.14099448471618647
+              },
+              "header_token": {
+                "width": 0.04183070866141736,
+                "text": "100",
+                "x": 0.35949803198818897,
+                "y": 0.9122516556291391,
+                "height": 0.05629139072847689
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "product_id": "6111031005651",
+      "barcode": "6111031005651",
+      "image_id": "local",
+      "image_url": "https://images.openfoodfacts.org/images/products/611/103/100/5651/nutrition_fr.7.full.jpg",
+      "image": "data/photos/6111031005651.jpg",
+      "image_sha256": "69a46d11a5142a539a5af7a9735e40071d8cbec0d4c11568862b32021403f129",
+      "category": "biscuits",
+      "reference_origin": "openfoodfacts_structured_value_not_image_adjudicated",
+      "values_g": {
+        "SUGARS_100G": 27,
+        "FAT_100G": 14.5,
+        "FAT_SERVING": null,
+        "SUGARS_SERVING": null
+      },
+      "predictions": {
+        "qwen": {
+          "values": {
+            "sugars": 14.5,
+            "fat": 14.5
+          },
+          "reasons": {
+            "sugars": null,
+            "fat": null
+          },
+          "response": "```json\n{\n\" sugars\": {\n\"value\": \"14.5\",\n\"unit\": \"g\",\n\"basis\": \"100g\"\n},\n\"fat\": {\n\"value\": \"14.5\",\n\"unit\": \"g\",\n\"basis\": \"100g\"\n}\n}\n```"
+        },
+        "qwen_ocr_header": {
+          "values": {
+            "sugars": 14.5,
+            "fat": 14.5
+          },
+          "ocr_header_candidates": [
+            {
+              "token_index": 4,
+              "text": "Par-100g/e Lu"
+            }
+          ]
+        },
+        "qwen_row_column": {
+          "values": {
+            "sugars": null,
+            "fat": null
+          },
+          "row_column_evidence": {
+            "sugars": null,
+            "fat": null
+          }
+        }
+      }
+    },
+    {
+      "product_id": "6111031005033",
+      "barcode": "6111031005033",
+      "image_id": "local",
+      "image_url": "https://images.openfoodfacts.org/images/products/611/103/100/5033/nutrition_fr.9.full.jpg",
+      "image": "data/photos/6111031005033.jpg",
+      "image_sha256": "9d55682a0f8529bb537d72d9af4eaccd90a7a3590f7621f57eb8ef075bef54f1",
+      "category": "biscuits",
+      "reference_origin": "openfoodfacts_structured_value_not_image_adjudicated",
+      "values_g": {
+        "SUGARS_100G": 47,
+        "FAT_100G": 29,
+        "FAT_SERVING": null,
+        "SUGARS_SERVING": null
+      },
+      "predictions": {
+        "qwen": {
+          "values": {
+            "sugars": 47.0,
+            "fat": 29.0
+          },
+          "reasons": {
+            "sugars": null,
+            "fat": null
+          },
+          "response": "```json\n{\n\"sugars\": {\n\"value\": \"47\",\n\"unit\": \"g\",\n\"basis\": \"100g\"\n},\n\"fat\": {\n\"value\": \"29\",\n\"unit\": \"g\",\n\"basis\": \"100g\"\n}\n}\n```"
+        },
+        "qwen_ocr_header": {
+          "values": {
+            "sugars": null,
+            "fat": null
+          },
+          "ocr_header_candidates": []
+        },
+        "qwen_row_column": {
+          "values": {
+            "sugars": null,
+            "fat": null
+          },
+          "row_column_evidence": {
+            "sugars": null,
+            "fat": null
+          }
+        }
+      }
+    },
+    {
+      "product_id": "7311070032611",
+      "barcode": "7311070032611",
+      "image_id": "local",
+      "image_url": "https://images.openfoodfacts.org/images/products/731/107/003/2611/nutrition_fr.110.full.jpg",
+      "image": "data/photos/7311070032611.jpg",
+      "image_sha256": "a4a5f26cf2de2a13a88b68aec02ab2b8bb87522c52a720154e522bdc2c86b2eb",
+      "category": "breads",
+      "reference_origin": "openfoodfacts_structured_value_not_image_adjudicated",
+      "values_g": {
+        "SUGARS_100G": 1.1,
+        "FAT_100G": 6.6,
+        "FAT_SERVING": null,
+        "SUGARS_SERVING": null
+      },
+      "predictions": {
+        "qwen": {
+          "values": {
+            "sugars": 68.0,
+            "fat": 6.6
+          },
+          "reasons": {
+            "sugars": null,
+            "fat": null
+          },
+          "response": "```json\n{\n\" sugars\": {\n  \"value\": \"68\",\n  \"unit\": \"g\",\n  \"basis\": \"100g\"\n},\n\"fat\": {\n  \"value\": \"6.6\",\n  \"unit\": \"g\",\n  \"basis\": \"100g\"\n}\n}\n```"
+        },
+        "qwen_ocr_header": {
+          "values": {
+            "sugars": 68.0,
+            "fat": 6.6
+          },
+          "ocr_header_candidates": [
+            {
+              "token_index": 4,
+              "text": "100 g"
+            }
+          ]
+        },
+        "qwen_row_column": {
+          "values": {
+            "sugars": 68.0,
+            "fat": null
+          },
+          "row_column_evidence": {
+            "sugars": {
+              "value": 68.0,
+              "value_token": {
+                "text": "68",
+                "width": 0.030376685433694983,
+                "height": 0.06546843979886907,
+                "y": 0.4144707474792651,
+                "x": 0.38292090124035083
+              },
+              "label_token": {
+                "height": 0.05697093895095551,
+                "text": "sucres",
+                "x": 0.15616267689378074,
+                "y": 0.3886487479647514,
+                "width": 0.06577823542747178
+              },
+              "header_token": {
+                "y": 0.8000177486898669,
+                "text": "100",
+                "height": 0.07553791571520052,
+                "x": 0.39297718132654724,
+                "width": 0.045779973518948636
+              }
+            },
+            "fat": null
+          }
+        }
+      }
+    },
+    {
+      "product_id": "3029330022428",
+      "barcode": "3029330022428",
+      "image_id": "local",
+      "image_url": "https://images.openfoodfacts.org/images/products/302/933/002/2428/nutrition_fr.318.full.jpg",
+      "image": "data/photos/3029330022428.jpg",
+      "image_sha256": "0dfa9cd3f5f332c8f1e611361ebec9ec3acdd22b198e69498a010f2e0c39da6c",
+      "category": "breads",
+      "reference_origin": "openfoodfacts_structured_value_not_image_adjudicated",
+      "values_g": {
+        "SUGARS_100G": 2.9,
+        "FAT_100G": 5.2,
+        "FAT_SERVING": null,
+        "SUGARS_SERVING": null
+      },
+      "predictions": {
+        "qwen": {
+          "values": {
+            "sugars": 42.0,
+            "fat": 5.2
+          },
+          "reasons": {
+            "sugars": null,
+            "fat": null
+          },
+          "response": "```json\n{\n\" sugars\": {\n  \"value\": \"42\",\n  \"unit\": \"g\",\n  \"basis\": \"100g\"\n},\n\" fat\": {\n  \"value\": \"5.2\",\n  \"unit\": \"g\",\n  \"basis\": \"100g\"\n}\n}\n```"
+        },
+        "qwen_ocr_header": {
+          "values": {
+            "sugars": 42.0,
+            "fat": 5.2
+          },
+          "ocr_header_candidates": [
+            {
+              "token_index": 3,
+              "text": "100 g"
+            }
+          ]
+        },
+        "qwen_row_column": {
+          "values": {
+            "sugars": null,
+            "fat": null
+          },
+          "row_column_evidence": {
+            "sugars": {
+              "value": 2.9,
+              "value_token": {
+                "height": 0.03933640141021333,
+                "x": 0.49858703931838727,
+                "y": 0.4018434270012635,
+                "text": "2,9",
+                "width": 0.05621466673243691
+              },
+              "label_token": {
+                "y": 0.39602215508559924,
+                "width": 0.11651338152873242,
+                "text": "sucres",
+                "x": 0.22034109452467046,
+                "height": 0.030715005035246712
+              },
+              "header_token": {
+                "height": 0.03644406183248572,
+                "width": 0.06921650137742763,
+                "x": 0.49032780985335994,
+                "y": 0.8102663409050033,
+                "text": "100"
+              }
+            },
+            "fat": null
+          }
+        }
+      }
+    },
+    {
+      "product_id": "3760049794298",
+      "barcode": "3760049794298",
+      "image_id": "local",
+      "image_url": "https://images.openfoodfacts.org/images/products/376/004/979/4298/nutrition_fr.234.full.jpg",
+      "image": "data/photos/3760049794298.jpg",
+      "image_sha256": "117067621750cc4ba71b7a6a4edf587dd56b5b49dd1d31aaa55bd38ff68b0916",
+      "category": "breads",
+      "reference_origin": "openfoodfacts_structured_value_not_image_adjudicated",
+      "values_g": {
+        "SUGARS_100G": 5.1,
+        "FAT_100G": 8.3,
+        "FAT_SERVING": null,
+        "SUGARS_SERVING": null
+      },
+      "predictions": {
+        "qwen": {
+          "values": {
+            "sugars": 46.0,
+            "fat": 8.3
+          },
+          "reasons": {
+            "sugars": null,
+            "fat": null
+          },
+          "response": "```json\n{\n\" sugars\": {\n  \"value\": 46,\n  \"unit\": \"g\",\n  \"basis\": \"100g\"\n},\n\"fat\": {\n  \"value\": 8.3,\n  \"unit\": \"g\",\n  \"basis\": \"100g\"\n}\n}\n```"
+        },
+        "qwen_ocr_header": {
+          "values": {
+            "sugars": 46.0,
+            "fat": 8.3
+          },
+          "ocr_header_candidates": [
+            {
+              "token_index": 6,
+              "text": "100g"
+            }
+          ]
+        },
+        "qwen_row_column": {
+          "values": {
+            "sugars": null,
+            "fat": 8.3
+          },
+          "row_column_evidence": {
+            "sugars": {
+              "value": 5.1,
+              "value_token": {
+                "height": 0.06118665018541414,
+                "text": "5.1",
+                "x": 0.5924387374289797,
+                "width": 0.05535939957817748,
+                "y": 0.3241656365883807
+              },
+              "label_token": {
+                "width": 0.15112310548750602,
+                "height": 0.0512191810183531,
+                "text": "sucres...",
+                "y": 0.32403492707377635,
+                "x": 0.2475739489357169
+              },
+              "header_token": {
+                "width": 0.09487952160316304,
+                "text": "100g",
+                "x": 0.5820783130407996,
+                "y": 0.7965116281844609,
+                "height": 0.061046510750637384
+              }
+            },
+            "fat": {
+              "value": 8.3,
+              "value_token": {
+                "x": 0.5714349075739706,
+                "y": 0.5472401687411964,
+                "height": 0.06250359307702902,
+                "text": "8.3",
+                "width": 0.0645565614199669
+              },
+              "label_token": {
+                "text": "grasses",
+                "y": 0.5456262501225175,
+                "width": 0.14216091141352732,
+                "x": 0.30262390180752596,
+                "height": 0.05911117666878718
+              },
+              "header_token": {
+                "width": 0.09487952160316304,
+                "text": "100g",
+                "x": 0.5820783130407996,
+                "y": 0.7965116281844609,
+                "height": 0.061046510750637384
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "product_id": "3760049791006",
+      "barcode": "3760049791006",
+      "image_id": "local",
+      "image_url": "https://images.openfoodfacts.org/images/products/376/004/979/1006/nutrition_fr.123.full.jpg",
+      "image": "data/photos/3760049791006.jpg",
+      "image_sha256": "783ed452722383783dd082680ea6b0957e1c7a9fd3f602d352032a8273f1d533",
+      "category": "breads",
+      "reference_origin": "openfoodfacts_structured_value_not_image_adjudicated",
+      "values_g": {
+        "SUGARS_100G": 2.6,
+        "FAT_100G": 6.5,
+        "FAT_SERVING": null,
+        "SUGARS_SERVING": null
+      },
+      "predictions": {
+        "qwen": {
+          "values": {
+            "sugars": null,
+            "fat": 6.8
+          },
+          "reasons": {
+            "sugars": "missing_value_or_100g_unit",
+            "fat": null
+          },
+          "response": "```json\n{\n  \"sugars\": {\n    \"value\": \"1170\",\n    \"unit\": \"kcal\",\n    \"basis\": \"100g\"\n  },\n  \"fat\": {\n    \"value\": \"6.8\",\n    \"unit\": \"g\",\n    \"basis\": \"100g\"\n  }\n}\n```"
+        },
+        "qwen_ocr_header": {
+          "values": {
+            "sugars": null,
+            "fat": 6.8
+          },
+          "ocr_header_candidates": [
+            {
+              "token_index": 10,
+              "text": "100 g"
+            }
+          ]
+        },
+        "qwen_row_column": {
+          "values": {
+            "sugars": null,
+            "fat": null
+          },
+          "row_column_evidence": {
+            "sugars": null,
+            "fat": null
+          }
+        }
+      }
+    },
+    {
+      "product_id": "3228857001231",
+      "barcode": "3228857001231",
+      "image_id": "local",
+      "image_url": "https://images.openfoodfacts.org/images/products/322/885/700/1231/nutrition_fr.163.full.jpg",
+      "image": "data/photos/3228857001231.jpg",
+      "image_sha256": "7d5b2fa3ee6552ab3b0e19589b3f9f15f186c294b6e1f36ffd7545591caee031",
+      "category": "breads",
+      "reference_origin": "openfoodfacts_structured_value_not_image_adjudicated",
+      "values_g": {
+        "SUGARS_100G": 13,
+        "FAT_100G": 13,
+        "FAT_SERVING": null,
+        "SUGARS_SERVING": null
+      },
+      "predictions": {
+        "qwen": {
+          "values": {
+            "sugars": 13.0,
+            "fat": 8.6
+          },
+          "reasons": {
+            "sugars": null,
+            "fat": null
+          },
+          "response": "```json\n{\n\" sugars\": {\n  \"value\": \"13\",\n  \"unit\": \"g\",\n  \"basis\": \"100g\"\n},\n\" fat\": {\n  \"value\": \"8.6\",\n  \"unit\": \"g\",\n  \"basis\": \"100g\"\n}\n}\n```"
+        },
+        "qwen_ocr_header": {
+          "values": {
+            "sugars": 13.0,
+            "fat": 8.6
+          },
+          "ocr_header_candidates": [
+            {
+              "token_index": 28,
+              "text": "100 g"
+            }
+          ]
+        },
+        "qwen_row_column": {
+          "values": {
+            "sugars": 13.0,
+            "fat": null
+          },
+          "row_column_evidence": {
+            "sugars": {
+              "value": 13.0,
+              "value_token": {
+                "x": 0.363853094833825,
+                "height": 0.030563630754985582,
+                "width": 0.04729381678913136,
+                "y": 0.3989623705466732,
+                "text": "13"
+              },
+              "label_token": {
+                "width": 0.09039564762871696,
+                "height": 0.02073126463663011,
+                "text": "sucres",
+                "x": 0.2178233463492414,
+                "y": 0.39810229978312234
+              },
+              "header_token": {
+                "x": 0.3821960582935949,
+                "text": "100",
+                "width": 0.06336118723327366,
+                "height": 0.0204526583353678,
+                "y": 0.6817379569802049
+              }
+            },
+            "fat": null
+          }
+        }
+      }
+    },
+    {
+      "product_id": "3760049790252",
+      "barcode": "3760049790252",
+      "image_id": "local",
+      "image_url": "https://images.openfoodfacts.org/images/products/376/004/979/0252/nutrition_fr.130.full.jpg",
+      "image": "data/photos/3760049790252.jpg",
+      "image_sha256": "3dac5285187f4afee5b94b85149c6dac226441fad9d05593f74a27444326b9a9",
+      "category": "breads",
+      "reference_origin": "openfoodfacts_structured_value_not_image_adjudicated",
+      "values_g": {
+        "SUGARS_100G": 2.1,
+        "FAT_100G": 1.1,
+        "FAT_SERVING": null,
+        "SUGARS_SERVING": null
+      },
+      "predictions": {
+        "qwen": {
+          "values": {
+            "sugars": 39.0,
+            "fat": 1.9
+          },
+          "reasons": {
+            "sugars": null,
+            "fat": null
+          },
+          "response": "```json\n{\n\" sugars\": {\n  \"value\": \"39\",\n  \"unit\": \"g\",\n  \"basis\": \"100g\"\n},\n\"fat\": {\n  \"value\": \"1.9\",\n  \"unit\": \"g\",\n  \"basis\": \"100g\"\n}\n}\n```"
+        },
+        "qwen_ocr_header": {
+          "values": {
+            "sugars": 39.0,
+            "fat": 1.9
+          },
+          "ocr_header_candidates": [
+            {
+              "token_index": 6,
+              "text": "100 g"
+            }
+          ]
+        },
+        "qwen_row_column": {
+          "values": {
+            "sugars": null,
+            "fat": 1.9
+          },
+          "row_column_evidence": {
+            "sugars": {
+              "value": 2.8,
+              "value_token": {
+                "text": "2,8",
+                "y": 0.36703308191557366,
+                "width": 0.057823271466484194,
+                "x": 0.527458149056564,
+                "height": 0.05947478227274361
+              },
+              "label_token": {
+                "x": 0.20394420000737404,
+                "width": 0.13013134841316848,
+                "y": 0.3667926501400854,
+                "height": 0.04820935646417912,
+                "text": "sucres."
+              },
+              "header_token": {
+                "text": "100",
+                "y": 0.8068350665304607,
+                "x": 0.5339849183500449,
+                "width": 0.06506285726553696,
+                "height": 0.053491827800887126
+              }
+            },
+            "fat": {
+              "value": 1.9,
+              "value_token": {
+                "y": 0.564748642338048,
+                "x": 0.529836658989883,
+                "text": "1,9",
+                "width": 0.05095238669480384,
+                "height": 0.05966073006494654
+              },
+              "label_token": {
+                "y": 0.5651944947171628,
+                "x": 0.12986810083838862,
+                "height": 0.05758304881939569,
+                "text": "Matières",
+                "width": 0.15346674182638104
+              },
+              "header_token": {
+                "text": "100",
+                "y": 0.8068350665304607,
+                "x": 0.5339849183500449,
+                "width": 0.06506285726553696,
+                "height": 0.053491827800887126
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "product_id": "7300400482844",
+      "barcode": "7300400482844",
+      "image_id": "local",
+      "image_url": "https://images.openfoodfacts.org/images/products/730/040/048/2844/nutrition_fr.43.full.jpg",
+      "image": "data/photos/7300400482844.jpg",
+      "image_sha256": "e9033e242e66247d17b0f14d4ffeb9744cf67d4931baa2011d6b5bcf2a046a43",
+      "category": "breads",
+      "reference_origin": "openfoodfacts_structured_value_not_image_adjudicated",
+      "values_g": {
+        "SUGARS_100G": 1.5,
+        "FAT_100G": 1.5,
+        "FAT_SERVING": null,
+        "SUGARS_SERVING": null
+      },
+      "predictions": {
+        "qwen": {
+          "values": {
+            "sugars": 1.5,
+            "fat": 0.4
+          },
+          "reasons": {
+            "sugars": null,
+            "fat": null
+          },
+          "response": "```json\n{\n\" sugars\": {\n\"value\": \"1.5\",\n\"unit\": \"g\",\n\"basis\": \"100g\"\n},\n\"fat\": {\n\"value\": \"0.4\",\n\"unit\": \"g\",\n\"basis\": \"100g\"\n}\n}\n```"
+        },
+        "qwen_ocr_header": {
+          "values": {
+            "sugars": 1.5,
+            "fat": 0.4
+          },
+          "ocr_header_candidates": [
+            {
+              "token_index": 2,
+              "text": "100 g"
+            },
+            {
+              "token_index": 56,
+              "text": "100 g"
+            }
+          ]
+        },
+        "qwen_row_column": {
+          "values": {
+            "sugars": null,
+            "fat": null
+          },
+          "row_column_evidence": {
+            "sugars": null,
+            "fat": null
+          }
+        }
+      }
+    },
+    {
+      "product_id": "5025125000006",
+      "barcode": "5025125000006",
+      "image_id": "local",
+      "image_url": "https://images.openfoodfacts.org/images/products/502/512/500/0006/nutrition_en.108.full.jpg",
+      "image": "data/photos/5025125000006.jpg",
+      "image_sha256": "fd95a37ec4e808a0daa826a0f9cacbfd454298ff847fca8a8df47dbb447fabeb",
+      "category": "breads",
+      "reference_origin": "openfoodfacts_structured_value_not_image_adjudicated",
+      "values_g": {
+        "SUGARS_100G": 2.4,
+        "FAT_100G": 0.8,
+        "FAT_SERVING": null,
+        "SUGARS_SERVING": null
+      },
+      "predictions": {
+        "qwen": {
+          "values": {
+            "sugars": 2.4,
+            "fat": 0.8
+          },
+          "reasons": {
+            "sugars": null,
+            "fat": null
+          },
+          "response": "```json\n{\n  \"sugars\": {\n    \"value\": 2.4,\n    \"unit\": \"g\",\n    \"basis\": \"100g\"\n  },\n  \"fat\": {\n    \"value\": 0.8,\n    \"unit\": \"g\",\n    \"basis\": \"100g\"\n  }\n}\n```"
+        },
+        "qwen_ocr_header": {
+          "values": {
+            "sugars": 2.4,
+            "fat": 0.8
+          },
+          "ocr_header_candidates": [
+            {
+              "token_index": 56,
+              "text": "100g"
+            }
+          ]
+        },
+        "qwen_row_column": {
+          "values": {
+            "sugars": 2.4,
+            "fat": null
+          },
+          "row_column_evidence": {
+            "sugars": {
+              "value": 2.4,
+              "value_token": {
+                "y": 0.4609374998177083,
+                "width": 0.07094594594594594,
+                "height": 0.021874999999999978,
+                "x": 0.5760135140484235,
+                "text": "2.4g"
+              },
+              "label_token": {
+                "text": "sugars",
+                "y": 0.46537634589851085,
+                "width": 0.09042520780821103,
+                "height": 0.014742654561996416,
+                "x": 0.26638795150524425
+              },
+              "header_token": {
+                "width": 0.07094594594594605,
+                "y": 0.5734374999553571,
+                "text": "100g",
+                "height": 0.018749999999999933,
+                "x": 0.5760135130067567
+              }
+            },
+            "fat": null
+          }
+        }
+      }
+    },
+    {
+      "product_id": "7311070032604",
+      "barcode": "7311070032604",
+      "image_id": "local",
+      "image_url": "https://images.openfoodfacts.org/images/products/731/107/003/2604/nutrition_fr.121.full.jpg",
+      "image": "data/photos/7311070032604.jpg",
+      "image_sha256": "d2c17604ad9c3eddfb17c99eeab8cdaee391303026cccfb061847629c575286a",
+      "category": "breads",
+      "reference_origin": "openfoodfacts_structured_value_not_image_adjudicated",
+      "values_g": {
+        "SUGARS_100G": 7.7,
+        "FAT_100G": 6.2,
+        "FAT_SERVING": null,
+        "SUGARS_SERVING": null
+      },
+      "predictions": {
+        "qwen": {
+          "values": {
+            "sugars": 7.0,
+            "fat": 12.0
+          },
+          "reasons": {
+            "sugars": null,
+            "fat": null
+          },
+          "response": "```json\n{\n\" sugars\": {\n  \"value\": \"7.0\",\n  \"unit\": \"g\",\n  \"basis\": \"100g\"\n},\n\"fat\": {\n  \"value\": \"12\",\n  \"unit\": \"g\",\n  \"basis\": \"100g\"\n}\n}\n```"
+        },
+        "qwen_ocr_header": {
+          "values": {
+            "sugars": 7.0,
+            "fat": 12.0
+          },
+          "ocr_header_candidates": [
+            {
+              "token_index": 12,
+              "text": "100 g"
+            }
+          ]
+        },
+        "qwen_row_column": {
+          "values": {
+            "sugars": 7.0,
+            "fat": null
+          },
+          "row_column_evidence": {
+            "sugars": {
+              "value": 7.0,
+              "value_token": {
+                "text": "7,0",
+                "x": 0.29384738373909886,
+                "width": 0.029555231730143183,
+                "height": 0.0658333333333333,
+                "y": 0.39291666666666664
+              },
+              "label_token": {
+                "width": 0.05061895751953126,
+                "x": 0.12992068464027587,
+                "height": 0.05789457956949873,
+                "text": "sucres",
+                "y": 0.4095102787861924
+              },
+              "header_token": {
+                "height": 0.06299070994059253,
+                "width": 0.03318438212076824,
+                "text": "100",
+                "y": 0.7734435132704869,
+                "x": 0.30853568729605496
+              }
+            },
+            "fat": {
+              "value": 6.2,
+              "value_token": {
+                "y": 0.5545833333333333,
+                "height": 0.0625,
+                "text": "6,2",
+                "x": 0.2974442831718346,
+                "width": 0.028028099060058598
+              },
+              "label_token": {
+                "x": 0.15599736800422737,
+                "height": 0.06560307184855152,
+                "text": "grasses",
+                "width": 0.06193445841471354,
+                "y": 0.5617421501515485
+              },
+              "header_token": {
+                "height": 0.06299070994059253,
+                "width": 0.03318438212076824,
+                "text": "100",
+                "y": 0.7734435132704869,
+                "x": 0.30853568729605496
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "product_id": "8410076472953",
+      "barcode": "8410076472953",
+      "image_id": "local",
+      "image_url": "https://images.openfoodfacts.org/images/products/841/007/647/2953/nutrition_fr.140.full.jpg",
+      "image": "data/photos/8410076472953.jpg",
+      "image_sha256": "bd9c4c7088de7ca35b6d12a227e7874924bf63f6c5735b986948b370b2ba2bde",
+      "category": "breads",
+      "reference_origin": "openfoodfacts_structured_value_not_image_adjudicated",
+      "values_g": {
+        "SUGARS_100G": 2.1,
+        "FAT_100G": 5.2,
+        "FAT_SERVING": null,
+        "SUGARS_SERVING": null
+      },
+      "predictions": {
+        "qwen": {
+          "values": {
+            "sugars": 53.2,
+            "fat": 5.2
+          },
+          "reasons": {
+            "sugars": null,
+            "fat": null
+          },
+          "response": "```json\n{\n  \"sugars\": {\n    \"value\": \"53.2\",\n    \"unit\": \"g\",\n    \"basis\": \"100g\"\n  },\n  \"fat\": {\n    \"value\": \"5.2\",\n    \"unit\": \"g\",\n    \"basis\": \"100g\"\n  }\n}\n```"
+        },
+        "qwen_ocr_header": {
+          "values": {
+            "sugars": 53.2,
+            "fat": 5.2
+          },
+          "ocr_header_candidates": [
+            {
+              "token_index": 52,
+              "text": "100 g"
+            }
+          ]
+        },
+        "qwen_row_column": {
+          "values": {
+            "sugars": null,
+            "fat": null
+          },
+          "row_column_evidence": {
+            "sugars": {
+              "value": 2.1,
+              "value_token": {
+                "width": 0.048449610392252596,
+                "x": 0.6191860464954779,
+                "text": "2,1g",
+                "y": 0.45494186027131783,
+                "height": 0.023255813598632824
+              },
+              "label_token": {
+                "x": 0.19737367997131738,
+                "width": 0.07406190999348958,
+                "text": "sucres",
+                "y": 0.4562471992044821,
+                "height": 0.023167848587036133
+              },
+              "header_token": {
+                "width": 0.042625000000000024,
+                "height": 0.023249999999999993,
+                "x": 0.6026875,
+                "y": 0.6191249999999999,
+                "text": "100"
+              }
+            },
+            "fat": null
+          }
+        }
+      }
+    },
+    {
+      "product_id": "7311070362664",
+      "barcode": "7311070362664",
+      "image_id": "local",
+      "image_url": "https://images.openfoodfacts.org/images/products/731/107/036/2664/nutrition_fr.110.full.jpg",
+      "image": "data/photos/7311070362664.jpg",
+      "image_sha256": "ff5fbb40307ecb72616f45bbea9702d3443ef27a077019a580efad61feaf1341",
+      "category": "breads",
+      "reference_origin": "openfoodfacts_structured_value_not_image_adjudicated",
+      "values_g": {
+        "SUGARS_100G": 10,
+        "FAT_100G": 11,
+        "FAT_SERVING": null,
+        "SUGARS_SERVING": null
+      },
+      "predictions": {
+        "qwen": {
+          "values": {
+            "sugars": 10.0,
+            "fat": 10.0
+          },
+          "reasons": {
+            "sugars": null,
+            "fat": null
+          },
+          "response": "```json\n{\n\" sugars\": {\n  \"value\": \"10\",\n  \"unit\": \"g\",\n  \"basis\": \"100g\"\n},\n\"fat\": {\n  \"value\": \"10\",\n  \"unit\": \"g\",\n  \"basis\": \"100g\"\n}\n}\n```"
+        },
+        "qwen_ocr_header": {
+          "values": {
+            "sugars": 10.0,
+            "fat": 10.0
+          },
+          "ocr_header_candidates": [
+            {
+              "token_index": 4,
+              "text": "100 g"
+            }
+          ]
+        },
+        "qwen_row_column": {
+          "values": {
+            "sugars": 10.0,
+            "fat": 10.0
+          },
+          "row_column_evidence": {
+            "sugars": {
+              "value": 9.5,
+              "value_token": {
+                "x": 0.33950651906361373,
+                "text": "9,5",
+                "y": 0.42242355605889015,
+                "height": 0.05096262740656843,
+                "width": 0.0278502467448814
+              },
+              "label_token": {
+                "y": 0.4279230283746562,
+                "height": 0.04591737274135366,
+                "width": 0.0538718802926296,
+                "x": 0.15776768953096887,
+                "text": "sucres"
+              },
+              "header_token": {
+                "height": 0.047520720675199524,
+                "x": 0.35484356366740083,
+                "y": 0.7551155864362493,
+                "text": "100",
+                "width": 0.031640983337604234
+              }
+            },
+            "fat": {
+              "value": 10.0,
+              "value_token": {
+                "x": 0.34462177251865334,
+                "y": 0.5642695356738392,
+                "text": "10",
+                "width": 0.023545869787315044,
+                "height": 0.04813137032842585
+              },
+              "label_token": {
+                "text": "grasses",
+                "x": 0.19011257317863547,
+                "width": 0.06608383447884725,
+                "height": 0.05402062352354364,
+                "y": 0.5627225594435937
+              },
+              "header_token": {
+                "height": 0.047520720675199524,
+                "x": 0.35484356366740083,
+                "y": 0.7551155864362493,
+                "text": "100",
+                "width": 0.031640983337604234
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "product_id": "8008698007389",
+      "barcode": "8008698007389",
+      "image_id": "local",
+      "image_url": "https://images.openfoodfacts.org/images/products/800/869/800/7389/nutrition_fr.312.full.jpg",
+      "image": "data/photos/8008698007389.jpg",
+      "image_sha256": "eeb99d0fc49127289332bb26c7e8ccd7098fbda9bba54db7c8d956469d96e73e",
+      "category": "breads",
+      "reference_origin": "openfoodfacts_structured_value_not_image_adjudicated",
+      "values_g": {
+        "SUGARS_100G": null,
+        "FAT_100G": 6.6,
+        "FAT_SERVING": null,
+        "SUGARS_SERVING": null
+      },
+      "predictions": {
+        "qwen": {
+          "values": {
+            "sugars": 4.1,
+            "fat": 1.9
+          },
+          "reasons": {
+            "sugars": null,
+            "fat": null
+          },
+          "response": "```json\n{\n  \"sugars\": {\n    \"value\": \"4.1\",\n    \"unit\": \"g\",\n    \"basis\": \"100g\"\n  },\n  \"fat\": {\n    \"value\": \"1.9\",\n    \"unit\": \"g\",\n    \"basis\": \"100g\"\n  }\n}\n```"
+        },
+        "qwen_ocr_header": {
+          "values": {
+            "sugars": 4.1,
+            "fat": 1.9
+          },
+          "ocr_header_candidates": [
+            {
+              "token_index": 124,
+              "text": "100 g"
+            }
+          ]
+        },
+        "qwen_row_column": {
+          "values": {
+            "sugars": null,
+            "fat": null
+          },
+          "row_column_evidence": {
+            "sugars": null,
+            "fat": null
+          }
+        }
+      }
+    },
+    {
+      "product_id": "8008698005576",
+      "barcode": "8008698005576",
+      "image_id": "local",
+      "image_url": "https://images.openfoodfacts.org/images/products/800/869/800/5576/nutrition_fr.332.full.jpg",
+      "image": "data/photos/8008698005576.jpg",
+      "image_sha256": "1690b511f318bfb39f47a7c4feaa8c109c4b826b1ae6bd8d60b81e59f8ddbd5a",
+      "category": "breads",
+      "reference_origin": "openfoodfacts_structured_value_not_image_adjudicated",
+      "values_g": {
+        "SUGARS_100G": 3.2,
+        "FAT_100G": 3.6,
+        "FAT_SERVING": null,
+        "SUGARS_SERVING": null
+      },
+      "predictions": {
+        "qwen": {
+          "values": {
+            "sugars": 43.0,
+            "fat": 3.4
+          },
+          "reasons": {
+            "sugars": null,
+            "fat": null
+          },
+          "response": "```json\n{\n\" sugars\": {\n  \"value\": \"43\",\n  \"unit\": \"g\",\n  \"basis\": \"100g\"\n},\n\"fat\": {\n  \"value\": \"3.4\",\n  \"unit\": \"g\",\n  \"basis\": \"100g\"\n}\n}\n```"
+        },
+        "qwen_ocr_header": {
+          "values": {
+            "sugars": 43.0,
+            "fat": 3.4
+          },
+          "ocr_header_candidates": [
+            {
+              "token_index": 9,
+              "text": "100 g"
+            }
+          ]
+        },
+        "qwen_row_column": {
+          "values": {
+            "sugars": null,
+            "fat": 3.4
+          },
+          "row_column_evidence": {
+            "sugars": {
+              "value": 3.3,
+              "value_token": {
+                "x": 0.5155547214705644,
+                "height": 0.061224489795918435,
+                "y": 0.43673469387755104,
+                "text": "3,3",
+                "width": 0.05059969443073875
+              },
+              "label_token": {
+                "x": 0.16829085189184506,
+                "text": "sucres",
+                "y": 0.45510204081632655,
+                "height": 0.05714285714285716,
+                "width": 0.08920540302053563
+              },
+              "header_token": {
+                "y": 0.8765306122448979,
+                "height": 0.0591836734693878,
+                "x": 0.5084332837914376,
+                "width": 0.05434782608695654,
+                "text": "100"
+              }
+            },
+            "fat": {
+              "value": 3.4,
+              "value_token": {
+                "height": 0.05714285714285716,
+                "x": 0.5123688143039772,
+                "y": 0.6530612244897959,
+                "text": "3,4",
+                "width": 0.047226383947003514
+              },
+              "label_token": {
+                "x": 0.22957004816862453,
+                "width": 0.10499306239824421,
+                "y": 0.6553274962787174,
+                "text": "grasses",
+                "height": 0.06456349431251984
+              },
+              "header_token": {
+                "y": 0.8765306122448979,
+                "height": 0.0591836734693878,
+                "x": 0.5084332837914376,
+                "width": 0.05434782608695654,
+                "text": "100"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "product_id": "8425197712024",
+      "barcode": "8425197712024",
+      "image_id": "local",
+      "image_url": "https://images.openfoodfacts.org/images/products/842/519/771/2024/nutrition_fr.39.full.jpg",
+      "image": "data/photos/8425197712024.jpg",
+      "image_sha256": "77f81919476c25f34047ef25b02bc090455a00465060a710635fb72f13eddacc",
+      "category": "chocolates",
+      "reference_origin": "openfoodfacts_structured_value_not_image_adjudicated",
+      "values_g": {
+        "SUGARS_100G": 50.9866666666667,
+        "FAT_100G": 32,
+        "FAT_SERVING": null,
+        "SUGARS_SERVING": null
+      },
+      "predictions": {
+        "qwen": {
+          "values": {
+            "sugars": 51.0,
+            "fat": 33.0
+          },
+          "reasons": {
+            "sugars": null,
+            "fat": null
+          },
+          "response": "```json\n{\n  \"sugars\": {\n    \"value\": \"51\",\n    \"unit\": \"g\",\n    \"basis\": \"100g\"\n  },\n  \"fat\": {\n    \"value\": \"33\",\n    \"unit\": \"g\",\n    \"basis\": \"100g\"\n  }\n}\n```"
+        },
+        "qwen_ocr_header": {
+          "values": {
+            "sugars": null,
+            "fat": null
+          },
+          "ocr_header_candidates": []
+        },
+        "qwen_row_column": {
+          "values": {
+            "sugars": null,
+            "fat": null
+          },
+          "row_column_evidence": {
+            "sugars": null,
+            "fat": null
+          }
+        }
+      }
+    },
+    {
+      "product_id": "3046920028004",
+      "barcode": "3046920028004",
+      "image_id": "local",
+      "image_url": "https://images.openfoodfacts.org/images/products/304/692/002/8004/nutrition_fr.57.full.jpg",
+      "image": "data/photos/3046920028004.jpg",
+      "image_sha256": "6a99e60ec2bf8e676386f41307543282a21a4b7569a676961aa9055b142bec85",
+      "category": "chocolates",
+      "reference_origin": "openfoodfacts_structured_value_not_image_adjudicated",
+      "values_g": {
+        "SUGARS_100G": 30,
+        "FAT_100G": 41,
+        "FAT_SERVING": null,
+        "SUGARS_SERVING": null
+      },
+      "predictions": {
+        "qwen": {
+          "values": {
+            "sugars": 29.0,
+            "fat": 41.0
+          },
+          "reasons": {
+            "sugars": null,
+            "fat": null
+          },
+          "response": "```json\n{\n  \"sugars\": {\n    \"value\": 29,\n    \"unit\": \"g\",\n    \"basis\": \"100g\"\n  },\n  \"fat\": {\n    \"value\": 41,\n    \"unit\": \"g\",\n    \"basis\": \"100g\"\n  }\n}\n```"
+        },
+        "qwen_ocr_header": {
+          "values": {
+            "sugars": 29.0,
+            "fat": 41.0
+          },
+          "ocr_header_candidates": [
+            {
+              "token_index": 39,
+              "text": "100 g:"
+            }
+          ]
+        },
+        "qwen_row_column": {
+          "values": {
+            "sugars": null,
+            "fat": null
+          },
+          "row_column_evidence": {
+            "sugars": null,
+            "fat": null
+          }
+        }
+      }
+    },
+    {
+      "product_id": "3700214611548",
+      "barcode": "3700214611548",
+      "image_id": "local",
+      "image_url": "https://images.openfoodfacts.org/images/products/370/021/461/1548/nutrition_fr.185.full.jpg",
+      "image": "data/photos/3700214611548.jpg",
+      "image_sha256": "c641d4b814be8c8d2faea201a56b5cdcf7c6953c64b5b0ba12530f4aacbaeadd",
+      "category": "chocolates",
+      "reference_origin": "openfoodfacts_structured_value_not_image_adjudicated",
+      "values_g": {
+        "SUGARS_100G": 14,
+        "FAT_100G": 53,
+        "FAT_SERVING": null,
+        "SUGARS_SERVING": null
+      },
+      "predictions": {
+        "qwen": {
+          "values": {
+            "sugars": 14.0,
+            "fat": 53.0
+          },
+          "reasons": {
+            "sugars": null,
+            "fat": null
+          },
+          "response": "```json\n{\n  \"sugars\": {\n    \"value\": 14,\n    \"unit\": \"g\",\n    \"basis\": \"100g\"\n  },\n  \"fat\": {\n    \"value\": 53,\n    \"unit\": \"g\",\n    \"basis\": \"100g\"\n  }\n}\n```"
+        },
+        "qwen_ocr_header": {
+          "values": {
+            "sugars": 14.0,
+            "fat": 53.0
+          },
+          "ocr_header_candidates": [
+            {
+              "token_index": 4,
+              "text": "100 g):"
+            }
+          ]
+        },
+        "qwen_row_column": {
+          "values": {
+            "sugars": null,
+            "fat": null
+          },
+          "row_column_evidence": {
+            "sugars": null,
+            "fat": null
+          }
+        }
+      }
+    },
+    {
+      "product_id": "3046920016377",
+      "barcode": "3046920016377",
+      "image_id": "local",
+      "image_url": "https://images.openfoodfacts.org/images/products/304/692/001/6377/nutrition_fr.165.full.jpg",
+      "image": "data/photos/3046920016377.jpg",
+      "image_sha256": "465d0fdc1eec1ec6d9e175a411ec5331c10c48b037845117c4f4c805345b79c5",
+      "category": "chocolates",
+      "reference_origin": "openfoodfacts_structured_value_not_image_adjudicated",
+      "values_g": {
+        "SUGARS_100G": 0.5,
+        "FAT_100G": 54,
+        "FAT_SERVING": null,
+        "SUGARS_SERVING": null
+      },
+      "predictions": {
+        "qwen": {
+          "values": {
+            "sugars": 0.5,
+            "fat": 54.0
+          },
+          "reasons": {
+            "sugars": null,
+            "fat": null
+          },
+          "response": "```json\n{\n\"sugars\": {\n\"value\": \"0.5\",\n\"unit\": \"g\",\n\"basis\": \"100g\"\n},\n\"fat\": {\n\"value\": \"54\",\n\"unit\": \"g\",\n\"basis\": \"100g\"\n}\n}\n```"
+        },
+        "qwen_ocr_header": {
+          "values": {
+            "sugars": 0.5,
+            "fat": 54.0
+          },
+          "ocr_header_candidates": [
+            {
+              "token_index": 2,
+              "text": "PER 100g:"
+            },
+            {
+              "token_index": 3,
+              "text": "100g:"
+            }
+          ]
+        },
+        "qwen_row_column": {
+          "values": {
+            "sugars": null,
+            "fat": null
+          },
+          "row_column_evidence": {
+            "sugars": null,
+            "fat": null
+          }
+        }
+      }
+    },
+    {
+      "product_id": "7622400013935",
+      "barcode": "7622400013935",
+      "image_id": "local",
+      "image_url": "https://images.openfoodfacts.org/images/products/762/240/001/3935/nutrition_fr.141.full.jpg",
+      "image": "data/photos/7622400013935.jpg",
+      "image_sha256": "5747ade1b525ce9a1fc30249ba61d9b979c2d70d01c7e391695a38e511f7fe62",
+      "category": "chocolates",
+      "reference_origin": "openfoodfacts_structured_value_not_image_adjudicated",
+      "values_g": {
+        "SUGARS_100G": 13,
+        "FAT_100G": 56,
+        "FAT_SERVING": null,
+        "SUGARS_SERVING": null
+      },
+      "predictions": {
+        "qwen": {
+          "values": {
+            "sugars": 56.0,
+            "fat": 56.0
+          },
+          "reasons": {
+            "sugars": null,
+            "fat": null
+          },
+          "response": "```json\n{\n\" sugars\": {\n  \"value\": \"56\",\n  \"unit\": \"g\",\n  \"basis\": \"100g\"\n},\n\"fat\": {\n  \"value\": \"56\",\n  \"unit\": \"g\",\n  \"basis\": \"100g\"\n}\n}\n```"
+        },
+        "qwen_ocr_header": {
+          "values": {
+            "sugars": 56.0,
+            "fat": 56.0
+          },
+          "ocr_header_candidates": [
+            {
+              "token_index": 8,
+              "text": "100 g"
+            }
+          ]
+        },
+        "qwen_row_column": {
+          "values": {
+            "sugars": null,
+            "fat": 56.0
+          },
+          "row_column_evidence": {
+            "sugars": {
+              "value": 13.0,
+              "value_token": {
+                "height": 0.0553772070626003,
+                "x": 0.6783814302246529,
+                "text": "13",
+                "y": 0.44743178170144465,
+                "width": 0.028274488048393165
+              },
+              "label_token": {
+                "text": "sucres",
+                "height": 0.057784911717496,
+                "y": 0.4438202247191011,
+                "x": 0.10550887021475257,
+                "width": 0.06722689075630253
+              },
+              "header_token": {
+                "text": "100",
+                "y": 0.864165328874398,
+                "x": 0.6727182548536708,
+                "height": 0.0573836276083467,
+                "width": 0.045436506511784436
+              }
+            },
+            "fat": {
+              "value": 56.0,
+              "value_token": {
+                "width": 0.03053954023829586,
+                "text": "56",
+                "x": 0.6766069803192534,
+                "y": 0.6937500000781249,
+                "height": 0.05250000073477323
+              },
+              "label_token": {
+                "width": 0.061274509803921545,
+                "y": 0.6825842696629214,
+                "height": 0.060192616372391705,
+                "x": 0.23908730158730157,
+                "text": "Grassi"
+              },
+              "header_token": {
+                "text": "100",
+                "y": 0.864165328874398,
+                "x": 0.6727182548536708,
+                "height": 0.0573836276083467,
+                "width": 0.045436506511784436
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "product_id": "7613035898646",
+      "barcode": "7613035898646",
+      "image_id": "local",
+      "image_url": "https://images.openfoodfacts.org/images/products/761/303/589/8646/nutrition_fr.196.full.jpg",
+      "image": "data/photos/7613035898646.jpg",
+      "image_sha256": "1e164f13ddf5f092b4ce573b808187f0f766003255f0e133faeb4b07774dde6f",
+      "category": "chocolates",
+      "reference_origin": "openfoodfacts_structured_value_not_image_adjudicated",
+      "values_g": {
+        "SUGARS_100G": 34.5,
+        "FAT_100G": 37.3,
+        "FAT_SERVING": null,
+        "SUGARS_SERVING": null
+      },
+      "predictions": {
+        "qwen": {
+          "values": {
+            "sugars": 37.0,
+            "fat": 37.0
+          },
+          "reasons": {
+            "sugars": null,
+            "fat": null
+          },
+          "response": "```json\n{\n\" sugars\": {\n  \"value\": \"37.0\",\n  \"unit\": \"g\",\n  \"basis\": \"100g\"\n},\n\"fat\": {\n  \"value\": \"37.0\",\n  \"unit\": \"g\",\n  \"basis\": \"100g\"\n}\n}\n```"
+        },
+        "qwen_ocr_header": {
+          "values": {
+            "sugars": 37.0,
+            "fat": 37.0
+          },
+          "ocr_header_candidates": [
+            {
+              "token_index": 7,
+              "text": "100g"
+            }
+          ]
+        },
+        "qwen_row_column": {
+          "values": {
+            "sugars": null,
+            "fat": 37.0
+          },
+          "row_column_evidence": {
+            "sugars": {
+              "value": 35.3,
+              "value_token": {
+                "text": "35,3",
+                "width": 0.07759310776884754,
+                "height": 0.05839895013123364,
+                "x": 0.5604014928457048,
+                "y": 0.4491469816272966
+              },
+              "label_token": {
+                "text": "sucres",
+                "y": 0.4534872698842988,
+                "height": 0.049661025600483355,
+                "x": 0.38895922904303665,
+                "width": 0.12710903279452146
+              },
+              "header_token": {
+                "height": 0.05377907139735583,
+                "width": 0.09104938586885458,
+                "text": "100g",
+                "y": 0.8626453491359819,
+                "x": 0.5871913578103566
+              }
+            },
+            "fat": {
+              "value": 37.0,
+              "value_token": {
+                "y": 0.667008102647284,
+                "text": "37,0",
+                "height": 0.058425653012093015,
+                "x": 0.566625988389591,
+                "width": 0.07769641849618913
+              },
+              "label_token": {
+                "width": 0.16582881656151938,
+                "height": 0.06299002840137236,
+                "x": 0.25873643697050935,
+                "text": "Matières",
+                "y": 0.6720015279811906
+              },
+              "header_token": {
+                "height": 0.05377907139735583,
+                "width": 0.09104938586885458,
+                "text": "100g",
+                "y": 0.8626453491359819,
+                "x": 0.5871913578103566
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "product_id": "7622210724519",
+      "barcode": "7622210724519",
+      "image_id": "local",
+      "image_url": "https://images.openfoodfacts.org/images/products/762/221/072/4519/nutrition_fr.155.full.jpg",
+      "image": "data/photos/7622210724519.jpg",
+      "image_sha256": "3a07b2791fa9b37ea5796683b8e0f198bcdbf6b277f03c6803886e752db18df5",
+      "category": "chocolates",
+      "reference_origin": "openfoodfacts_structured_value_not_image_adjudicated",
+      "values_g": {
+        "SUGARS_100G": 29,
+        "FAT_100G": 42,
+        "FAT_SERVING": null,
+        "SUGARS_SERVING": null
+      },
+      "predictions": {
+        "qwen": {
+          "values": {
+            "sugars": 42.0,
+            "fat": 42.0
+          },
+          "reasons": {
+            "sugars": null,
+            "fat": null
+          },
+          "response": "```json\n{\n\" sugars\": {\n  \"value\": 42,\n  \"unit\": \"g\",\n  \"basis\": \"100g\"\n},\n\"fat\": {\n  \"value\": 42,\n  \"unit\": \"g\",\n  \"basis\": \"100g\"\n}\n}\n```"
+        },
+        "qwen_ocr_header": {
+          "values": {
+            "sugars": null,
+            "fat": null
+          },
+          "ocr_header_candidates": []
+        },
+        "qwen_row_column": {
+          "values": {
+            "sugars": null,
+            "fat": null
+          },
+          "row_column_evidence": {
+            "sugars": null,
+            "fat": null
+          }
+        }
+      }
+    },
+    {
+      "product_id": "3664346306621",
+      "barcode": "3664346306621",
+      "image_id": "local",
+      "image_url": "https://images.openfoodfacts.org/images/products/366/434/630/6621/nutrition_fr.98.full.jpg",
+      "image": "data/photos/3664346306621.jpg",
+      "image_sha256": "5739e9293a47fe375fe6de3fed509fda16db27c1c5c8672b894918730fb3d49e",
+      "category": "chocolates",
+      "reference_origin": "openfoodfacts_structured_value_not_image_adjudicated",
+      "values_g": {
+        "SUGARS_100G": 0.5,
+        "FAT_100G": 44,
+        "FAT_SERVING": null,
+        "SUGARS_SERVING": null
+      },
+      "predictions": {
+        "qwen": {
+          "values": {
+            "sugars": 34.0,
+            "fat": 44.0
+          },
+          "reasons": {
+            "sugars": null,
+            "fat": null
+          },
+          "response": "```json\n{\n\" sugars\": {\n  \"value\": \"34\",\n  \"unit\": \"g\",\n  \"basis\": \"100g\"\n},\n\"fat\": {\n  \"value\": \"44\",\n  \"unit\": \"g\",\n  \"basis\": \"100g\"\n}\n}\n```"
+        },
+        "qwen_ocr_header": {
+          "values": {
+            "sugars": 34.0,
+            "fat": 44.0
+          },
+          "ocr_header_candidates": [
+            {
+              "token_index": 5,
+              "text": "100 g"
+            }
+          ]
+        },
+        "qwen_row_column": {
+          "values": {
+            "sugars": null,
+            "fat": 44.0
+          },
+          "row_column_evidence": {
+            "sugars": {
+              "value": 0.5,
+              "value_token": {
+                "text": "0,5",
+                "width": 0.03860294117647062,
+                "height": 0.06413301662707838,
+                "y": 0.37410926365795727,
+                "x": 0.48008578468137253
+              },
+              "label_token": {
+                "x": 0.3230798924021519,
+                "y": 0.3727037602764066,
+                "height": 0.06622247854491037,
+                "width": 0.07811275182985788,
+                "text": "sugars"
+              },
+              "header_token": {
+                "text": "100",
+                "x": 0.4844771242063492,
+                "height": 0.06888361045130631,
+                "width": 0.04738562091503262,
+                "y": 0.8539192399049882
+              }
+            },
+            "fat": {
+              "value": 44.0,
+              "value_token": {
+                "width": 0.03431372237361335,
+                "text": "44",
+                "height": 0.0665083135391924,
+                "y": 0.6888361045130641,
+                "x": 0.4828431364129808
+              },
+              "label_token": {
+                "x": 0.2598900237754646,
+                "height": 0.069843319419444,
+                "text": "Fat",
+                "width": 0.03981605542251487,
+                "y": 0.6801738553225347
+              },
+              "header_token": {
+                "text": "100",
+                "x": 0.4844771242063492,
+                "height": 0.06888361045130631,
+                "width": 0.04738562091503262,
+                "y": 0.8539192399049882
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "product_id": "9322969000015",
+      "barcode": "9322969000015",
+      "image_id": "local",
+      "image_url": "https://images.openfoodfacts.org/images/products/932/296/900/0015/nutrition_en.164.full.jpg",
+      "image": "data/photos/9322969000015.jpg",
+      "image_sha256": "86b0188ecbab3702fd5999a9acd3b909d171e2be882084886834dd9d02aee739",
+      "category": "crackers",
+      "reference_origin": "openfoodfacts_structured_value_not_image_adjudicated",
+      "values_g": {
+        "SUGARS_100G": 0.4,
+        "FAT_100G": 3.4,
+        "FAT_SERVING": null,
+        "SUGARS_SERVING": null
+      },
+      "predictions": {
+        "qwen": {
+          "values": {
+            "sugars": 70.9,
+            "fat": 0.9
+          },
+          "reasons": {
+            "sugars": null,
+            "fat": null
+          },
+          "response": "```json\n{\n  \"sugars\": {\n    \"value\": \"70.9\",\n    \"unit\": \"g\",\n    \"basis\": \"100g\"\n  },\n  \"fat\": {\n    \"value\": \"0.9\",\n    \"unit\": \"g\",\n    \"basis\": \"100g\"\n  }\n}\n```"
+        },
+        "qwen_ocr_header": {
+          "values": {
+            "sugars": null,
+            "fat": null
+          },
+          "ocr_header_candidates": []
+        },
+        "qwen_row_column": {
+          "values": {
+            "sugars": null,
+            "fat": null
+          },
+          "row_column_evidence": {
+            "sugars": null,
+            "fat": null
+          }
+        }
+      }
+    },
+    {
+      "product_id": "5601312061618",
+      "barcode": "5601312061618",
+      "image_id": "local",
+      "image_url": "https://images.openfoodfacts.org/images/products/560/131/206/1618/nutrition_pt.30.full.jpg",
+      "image": "data/photos/5601312061618.jpg",
+      "image_sha256": "c4a474a3864fc47866f8903ce487636799b41fe2ed6a78745c578317b60e19ec",
+      "category": "crackers",
+      "reference_origin": "openfoodfacts_structured_value_not_image_adjudicated",
+      "values_g": {
+        "SUGARS_100G": 3,
+        "FAT_100G": 12,
+        "FAT_SERVING": null,
+        "SUGARS_SERVING": null
+      },
+      "predictions": {
+        "qwen": {
+          "values": {
+            "sugars": 3.4,
+            "fat": 5.8
+          },
+          "reasons": {
+            "sugars": null,
+            "fat": null
+          },
+          "response": "```json\n{\n  \"sugars\": {\n    \"value\": \"3.4\",\n    \"unit\": \"g\",\n    \"basis\": \"100g\"\n  },\n  \"fat\": {\n    \"value\": \"5.8\",\n    \"unit\": \"g\",\n    \"basis\": \"100g\"\n  }\n}\n```"
+        },
+        "qwen_ocr_header": {
+          "values": {
+            "sugars": null,
+            "fat": null
+          },
+          "ocr_header_candidates": []
+        },
+        "qwen_row_column": {
+          "values": {
+            "sugars": null,
+            "fat": null
+          },
+          "row_column_evidence": {
+            "sugars": null,
+            "fat": null
+          }
+        }
+      }
+    },
+    {
+      "product_id": "0810021671994",
+      "barcode": "810021671994",
+      "image_id": "local",
+      "image_url": "https://images.openfoodfacts.org/images/products/081/002/167/1994/nutrition_en.22.full.jpg",
+      "image": "data/photos/0810021671994.jpg",
+      "image_sha256": "e822eb2adc2e66767b81adadb7b1ce3d31ef834fe0e8dd389342c1487cd94b7b",
+      "category": "crackers",
+      "reference_origin": "openfoodfacts_structured_value_not_image_adjudicated",
+      "values_g": {
+        "SUGARS_100G": 21.7391304347826,
+        "FAT_100G": 21.7391304347826,
+        "FAT_SERVING": null,
+        "SUGARS_SERVING": null
+      },
+      "predictions": {
+        "qwen": {
+          "values": {
+            "sugars": 5.0,
+            "fat": 5.0
+          },
+          "reasons": {
+            "sugars": null,
+            "fat": null
+          },
+          "response": "```json\n{\n  \"sugars\": {\n    \"value\": 5,\n    \"unit\": \"g\",\n    \"basis\": \"100g\"\n  },\n  \"fat\": {\n    \"value\": 5,\n    \"unit\": \"g\",\n    \"basis\": \"100g\"\n  }\n}\n```"
+        },
+        "qwen_ocr_header": {
+          "values": {
+            "sugars": null,
+            "fat": null
+          },
+          "ocr_header_candidates": []
+        },
+        "qwen_row_column": {
+          "values": {
+            "sugars": null,
+            "fat": null
+          },
+          "row_column_evidence": {
+            "sugars": null,
+            "fat": null
+          }
+        }
+      }
+    },
+    {
+      "product_id": "6111162000839",
+      "barcode": "6111162000839",
+      "image_id": "local",
+      "image_url": "https://images.openfoodfacts.org/images/products/611/116/200/0839/nutrition_fr.54.full.jpg",
+      "image": "data/photos/6111162000839.jpg",
+      "image_sha256": "c31993bf94743967f54706781ebcb9d395068e9ee480750c0871678d0c924274",
+      "category": "jams",
+      "reference_origin": "openfoodfacts_structured_value_not_image_adjudicated",
+      "values_g": {
+        "SUGARS_100G": 63,
+        "FAT_100G": 0.3,
+        "FAT_SERVING": null,
+        "SUGARS_SERVING": null
+      },
+      "predictions": {
+        "qwen": {
+          "values": {
+            "sugars": 61.33,
+            "fat": 0.3
+          },
+          "reasons": {
+            "sugars": null,
+            "fat": null
+          },
+          "response": "```json\n{\n  \"sugars\": {\n    \"value\": \"61.33\",\n    \"unit\": \"g\",\n    \"basis\": \"100g\"\n  },\n  \"fat\": {\n    \"value\": \"0.30\",\n    \"unit\": \"g\",\n    \"basis\": \"100g\"\n  }\n}\n```"
+        },
+        "qwen_ocr_header": {
+          "values": {
+            "sugars": 61.33,
+            "fat": 0.3
+          },
+          "ocr_header_candidates": [
+            {
+              "token_index": 2,
+              "text": "pour 100g"
+            },
+            {
+              "token_index": 3,
+              "text": "100g"
+            }
+          ]
+        },
+        "qwen_row_column": {
+          "values": {
+            "sugars": null,
+            "fat": null
+          },
+          "row_column_evidence": {
+            "sugars": null,
+            "fat": null
+          }
+        }
+      }
+    },
+    {
+      "product_id": "6111184001074",
+      "barcode": "6111184001074",
+      "image_id": "local",
+      "image_url": "https://images.openfoodfacts.org/images/products/611/118/400/1074/nutrition_fr.21.full.jpg",
+      "image": "data/photos/6111184001074.jpg",
+      "image_sha256": "731eaad82c517083184ed30e4bcd891f0609b93f27c442bff1f0d6637512c8fb",
+      "category": "jams",
+      "reference_origin": "openfoodfacts_structured_value_not_image_adjudicated",
+      "values_g": {
+        "SUGARS_100G": 62,
+        "FAT_100G": 0.5,
+        "FAT_SERVING": null,
+        "SUGARS_SERVING": null
+      },
+      "predictions": {
+        "qwen": {
+          "values": {
+            "sugars": 63.0,
+            "fat": 0.5
+          },
+          "reasons": {
+            "sugars": null,
+            "fat": null
+          },
+          "response": "```json\n{\n  \"sugars\": {\n    \"value\": \"63\",\n    \"unit\": \"g\",\n    \"basis\": \"100g\"\n  },\n  \"fat\": {\n    \"value\": \"0.5\",\n    \"unit\": \"g\",\n    \"basis\": \"100g\"\n  }\n}\n```"
+        },
+        "qwen_ocr_header": {
+          "values": {
+            "sugars": 63.0,
+            "fat": 0.5
+          },
+          "ocr_header_candidates": [
+            {
+              "token_index": 4,
+              "text": "100 g"
+            }
+          ]
+        },
+        "qwen_row_column": {
+          "values": {
+            "sugars": null,
+            "fat": null
+          },
+          "row_column_evidence": {
+            "sugars": {
+              "value": 62.0,
+              "value_token": {
+                "width": 0.0660792909529766,
+                "text": "62",
+                "height": 0.07281553398058249,
+                "y": 0.25485436893203883,
+                "x": 0.8171806155205411
+              },
+              "label_token": {
+                "width": 0.2647067502731794,
+                "text": "azúcares/dont",
+                "y": 0.22199822198664337,
+                "x": 0.465147784223536,
+                "height": 0.09315799046488638
+              },
+              "header_token": {
+                "x": 0.8268171806167401,
+                "width": 0.10297356828193827,
+                "text": "100",
+                "y": 0.7936893203883495,
+                "height": 0.08252427184466016
+              }
+            },
+            "fat": null
+          }
+        }
+      }
+    },
+    {
+      "product_id": "6111162000822",
+      "barcode": "6111162000822",
+      "image_id": "local",
+      "image_url": "https://images.openfoodfacts.org/images/products/611/116/200/0822/nutrition_ar.17.full.jpg",
+      "image": "data/photos/6111162000822.jpg",
+      "image_sha256": "4a88e096a96164c0556521820bd4c06c4b1d58e4c7f6d67e06aa5e77421196c8",
+      "category": "jams",
+      "reference_origin": "openfoodfacts_structured_value_not_image_adjudicated",
+      "values_g": {
+        "SUGARS_100G": 61.33,
+        "FAT_100G": 0.3,
+        "FAT_SERVING": null,
+        "SUGARS_SERVING": null
+      },
+      "predictions": {
+        "qwen": {
+          "values": {
+            "sugars": 61.33,
+            "fat": 0.3
+          },
+          "reasons": {
+            "sugars": null,
+            "fat": null
+          },
+          "response": "```json\n{\n\" sugars\": {\n\"value\": \"61.33\",\n\"unit\": \"g\",\n\"basis\": \"100g\"\n},\n\" fat\": {\n\"value\": \"0.30\",\n\"unit\": \"g\",\n\"basis\": \"100g\"\n}\n}\n```"
+        },
+        "qwen_ocr_header": {
+          "values": {
+            "sugars": 61.33,
+            "fat": 0.3
+          },
+          "ocr_header_candidates": [
+            {
+              "token_index": 2,
+              "text": "pour 100g"
+            },
+            {
+              "token_index": 3,
+              "text": "100g §100/"
+            }
+          ]
+        },
+        "qwen_row_column": {
+          "values": {
+            "sugars": null,
+            "fat": null
+          },
+          "row_column_evidence": {
+            "sugars": null,
+            "fat": null
+          }
+        }
+      }
+    },
+    {
+      "product_id": "6111184000244",
+      "barcode": "6111184000244",
+      "image_id": "local",
+      "image_url": "https://images.openfoodfacts.org/images/products/611/118/400/0244/nutrition_fr.35.full.jpg",
+      "image": "data/photos/6111184000244.jpg",
+      "image_sha256": "806bd098c51bc978a7982f931a3bf4498b7cfd8400a2241f5d45e85a1158a7dd",
+      "category": "jams",
+      "reference_origin": "openfoodfacts_structured_value_not_image_adjudicated",
+      "values_g": {
+        "SUGARS_100G": 60,
+        "FAT_100G": 0.17,
+        "FAT_SERVING": null,
+        "SUGARS_SERVING": null
+      },
+      "predictions": {
+        "qwen": {
+          "values": {
+            "sugars": 60.0,
+            "fat": 0.17
+          },
+          "reasons": {
+            "sugars": null,
+            "fat": null
+          },
+          "response": "```json\n{\n  \"sugars\": {\n    \"value\": \"60\",\n    \"unit\": \"g\",\n    \"basis\": \"100g\"\n  },\n  \"fat\": {\n    \"value\": \"0.17\",\n    \"unit\": \"g\",\n    \"basis\": \"100g\"\n  }\n}\n```"
+        },
+        "qwen_ocr_header": {
+          "values": {
+            "sugars": null,
+            "fat": null
+          },
+          "ocr_header_candidates": []
+        },
+        "qwen_row_column": {
+          "values": {
+            "sugars": null,
+            "fat": null
+          },
+          "row_column_evidence": {
+            "sugars": null,
+            "fat": null
+          }
+        }
+      }
+    },
+    {
+      "product_id": "6111184001180",
+      "barcode": "6111184001180",
+      "image_id": "local",
+      "image_url": "https://images.openfoodfacts.org/images/products/611/118/400/1180/nutrition_fr.11.full.jpg",
+      "image": "data/photos/6111184001180.jpg",
+      "image_sha256": "dd04e45288310e6aed475af94761408a487c440c2c4fc1e3d72c2f70c330bb02",
+      "category": "jams",
+      "reference_origin": "openfoodfacts_structured_value_not_image_adjudicated",
+      "values_g": {
+        "SUGARS_100G": 60,
+        "FAT_100G": 0.16,
+        "FAT_SERVING": null,
+        "SUGARS_SERVING": null
+      },
+      "predictions": {
+        "qwen": {
+          "values": {
+            "sugars": 0.16,
+            "fat": 0.16
+          },
+          "reasons": {
+            "sugars": null,
+            "fat": null
+          },
+          "response": "```json\n{\n  \"sugars\": {\n    \"value\": \"0.16\",\n    \"unit\": \"g\",\n    \"basis\": \"100g\"\n  },\n  \"fat\": {\n    \"value\": \"0.16\",\n    \"unit\": \"g\",\n    \"basis\": \"100g\"\n  }\n}\n```"
+        },
+        "qwen_ocr_header": {
+          "values": {
+            "sugars": 0.16,
+            "fat": 0.16
+          },
+          "ocr_header_candidates": [
+            {
+              "token_index": 6,
+              "text": "100 g"
+            }
+          ]
+        },
+        "qwen_row_column": {
+          "values": {
+            "sugars": null,
+            "fat": 0.16
+          },
+          "row_column_evidence": {
+            "sugars": null,
+            "fat": {
+              "value": 0.16,
+              "value_token": {
+                "height": 0.09774436090225558,
+                "width": 0.07926828603711278,
+                "x": 0.5648954649835514,
+                "text": "0,16",
+                "y": 0.32706766917293234
+              },
+              "label_token": {
+                "x": 0.10104529611747137,
+                "width": 0.11149825783972125,
+                "text": "Lipides",
+                "height": 0.09774436090225558,
+                "y": 0.3421052624597208
+              },
+              "header_token": {
+                "text": "100",
+                "x": 0.587564180852598,
+                "y": 0.7262296037777884,
+                "width": 0.05875653921519419,
+                "height": 0.1444211113721804
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "product_id": "6111184000190",
+      "barcode": "6111184000190",
+      "image_id": "local",
+      "image_url": "https://images.openfoodfacts.org/images/products/611/118/400/0190/nutrition_fr.18.full.jpg",
+      "image": "data/photos/6111184000190.jpg",
+      "image_sha256": "ba30071cf37999a4f56dce0a19c02beda5b44d656f83b785c45739c44ede5239",
+      "category": "jams",
+      "reference_origin": "openfoodfacts_structured_value_not_image_adjudicated",
+      "values_g": {
+        "SUGARS_100G": 60,
+        "FAT_100G": 0,
+        "FAT_SERVING": null,
+        "SUGARS_SERVING": null
+      },
+      "predictions": {
+        "qwen": {
+          "values": {
+            "sugars": 63.0,
+            "fat": null
+          },
+          "reasons": {
+            "sugars": null,
+            "fat": "missing_value_or_100g_unit"
+          },
+          "response": "```json\n{\n  \"sugars\": {\n    \"value\": \"63\",\n    \"unit\": \"g\",\n    \"basis\": \"100g\"\n  },\n  \"fat\": {\n    \"value\": \"<0.5\",\n    \"unit\": \"g\",\n    \"basis\": \"100g\"\n  }\n}\n```"
+        },
+        "qwen_ocr_header": {
+          "values": {
+            "sugars": 63.0,
+            "fat": null
+          },
+          "ocr_header_candidates": [
+            {
+              "token_index": 5,
+              "text": "100 g"
+            }
+          ]
+        },
+        "qwen_row_column": {
+          "values": {
+            "sugars": null,
+            "fat": null
+          },
+          "row_column_evidence": {
+            "sugars": {
+              "value": 62.0,
+              "value_token": {
+                "y": 0.3353174603174603,
+                "width": 0.05769230769230771,
+                "x": 0.8163919421550672,
+                "height": 0.08333333333333337,
+                "text": "62"
+              },
+              "label_token": {
+                "x": 0.6892838746116794,
+                "text": "sucres)",
+                "width": 0.11909686078082082,
+                "height": 0.07346462824987987,
+                "y": 0.32721657827198514
+              },
+              "header_token": {
+                "width": 0.07692307692307698,
+                "y": 0.871031746031746,
+                "x": 0.8040293040903541,
+                "text": "100",
+                "height": 0.08333333333333337
+              }
+            },
+            "fat": null
+          }
+        }
+      }
+    },
+    {
+      "product_id": "6111021012201",
+      "barcode": "6111021012201",
+      "image_id": "local",
+      "image_url": "https://images.openfoodfacts.org/images/products/611/102/101/2201/nutrition_fr.26.full.jpg",
+      "image": "data/photos/6111021012201.jpg",
+      "image_sha256": "5e831407982451aa1e2f542f546fd2b41bd516e0225cf8d687edb7d37c391db8",
+      "category": "jams",
+      "reference_origin": "openfoodfacts_structured_value_not_image_adjudicated",
+      "values_g": {
+        "SUGARS_100G": 62,
+        "FAT_100G": 0,
+        "FAT_SERVING": null,
+        "SUGARS_SERVING": null
+      },
+      "predictions": {
+        "qwen": {
+          "values": {
+            "sugars": 62.0,
+            "fat": 0.0
+          },
+          "reasons": {
+            "sugars": null,
+            "fat": null
+          },
+          "response": "```json\n{\n  \"sugars\": {\n    \"value\": \"62\",\n    \"unit\": \"g\",\n    \"basis\": \"100g\"\n  },\n  \"fat\": {\n    \"value\": \"0\",\n    \"unit\": \"g\",\n    \"basis\": \"100g\"\n  }\n}\n```"
+        },
+        "qwen_ocr_header": {
+          "values": {
+            "sugars": 62.0,
+            "fat": 0.0
+          },
+          "ocr_header_candidates": [
+            {
+              "token_index": 6,
+              "text": "100 g"
+            }
+          ]
+        },
+        "qwen_row_column": {
+          "values": {
+            "sugars": null,
+            "fat": null
+          },
+          "row_column_evidence": {
+            "sugars": null,
+            "fat": null
+          }
+        }
+      }
+    },
+    {
+      "product_id": "8410175068453",
+      "barcode": "8410175068453",
+      "image_id": "local",
+      "image_url": "https://images.openfoodfacts.org/images/products/841/017/506/8453/nutrition_fr.26.full.jpg",
+      "image": "data/photos/8410175068453.jpg",
+      "image_sha256": "890f5ecc91601f800eb63edd70f46c9b33637250fd5bc1ff0a173b03e18f5daf",
+      "category": "jams",
+      "reference_origin": "openfoodfacts_structured_value_not_image_adjudicated",
+      "values_g": {
+        "SUGARS_100G": 3.2,
+        "FAT_100G": 0.2,
+        "FAT_SERVING": null,
+        "SUGARS_SERVING": null
+      },
+      "predictions": {
+        "qwen": {
+          "values": {
+            "sugars": 11.1,
+            "fat": 0.2
+          },
+          "reasons": {
+            "sugars": null,
+            "fat": null
+          },
+          "response": "```json\n{\n\" sugars\": {\n\"value\": \"11.1\",\n\"unit\": \"g\",\n\"basis\": \"100g\"\n},\n\"fat\": {\n\"value\": \"0.2\",\n\"unit\": \"g\",\n\"basis\": \"100g\"\n}\n}\n```"
+        },
+        "qwen_ocr_header": {
+          "values": {
+            "sugars": 11.1,
+            "fat": 0.2
+          },
+          "ocr_header_candidates": [
+            {
+              "token_index": 31,
+              "text": "nutricional 100g"
+            },
+            {
+              "token_index": 32,
+              "text": "100g 20g"
+            }
+          ]
+        },
+        "qwen_row_column": {
+          "values": {
+            "sugars": null,
+            "fat": 0.2
+          },
+          "row_column_evidence": {
+            "sugars": null,
+            "fat": {
+              "value": 0.2,
+              "value_token": {
+                "width": 0.09452160493827155,
+                "text": "0,2g",
+                "y": 0.6641666666666667,
+                "x": 0.6475694448379629,
+                "height": 0.05833333333333335
+              },
+              "label_token": {
+                "text": "Grasas",
+                "x": 0.28086419750200553,
+                "y": 0.6674999996792013,
+                "width": 0.09969409895531928,
+                "height": 0.04743196169535313
+              },
+              "header_token": {
+                "height": 0.0675,
+                "text": "100g",
+                "y": 0.8804166666666666,
+                "width": 0.09375,
+                "x": 0.6439043209876543
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "product_id": "3045320001587",
+      "barcode": "3045320001587",
+      "image_id": "local",
+      "image_url": "https://images.openfoodfacts.org/images/products/304/532/000/1587/nutrition_fr.93.full.jpg",
+      "image": "data/photos/3045320001587.jpg",
+      "image_sha256": "ea99288d25432ed00e5118bd72633d62e2c3bf9b32d8938eeef9bf8bc810f7a5",
+      "category": "jams",
+      "reference_origin": "openfoodfacts_structured_value_not_image_adjudicated",
+      "values_g": {
+        "SUGARS_100G": 59,
+        "FAT_100G": 0.1,
+        "FAT_SERVING": null,
+        "SUGARS_SERVING": null
+      },
+      "predictions": {
+        "qwen": {
+          "values": {
+            "sugars": 59.0,
+            "fat": 0.1
+          },
+          "reasons": {
+            "sugars": null,
+            "fat": null
+          },
+          "response": "```json\n{\n\" sugars\": {\n\"value\": \"59\",\n\"unit\": \"g\",\n\"basis\": \"100g\"\n},\n\"fat\": {\n\"value\": \"0.1\",\n\"unit\": \"g\",\n\"basis\": \"100g\"\n}\n}\n```"
+        },
+        "qwen_ocr_header": {
+          "values": {
+            "sugars": 59.0,
+            "fat": 0.1
+          },
+          "ocr_header_candidates": [
+            {
+              "token_index": 4,
+              "text": "100 g"
+            }
+          ]
+        },
+        "qwen_row_column": {
+          "values": {
+            "sugars": null,
+            "fat": null
+          },
+          "row_column_evidence": {
+            "sugars": null,
+            "fat": null
+          }
+        }
+      }
+    },
+    {
+      "product_id": "3560071501754",
+      "barcode": "3560071501754",
+      "image_id": "local",
+      "image_url": "https://images.openfoodfacts.org/images/products/356/007/150/1754/nutrition_fr.35.full.jpg",
+      "image": "data/photos/3560071501754.jpg",
+      "image_sha256": "2d35745f881469752b15308db8d05d6cb39be00c7aa728b0210b27cd080091d6",
+      "category": "jams",
+      "reference_origin": "openfoodfacts_structured_value_not_image_adjudicated",
+      "values_g": {
+        "SUGARS_100G": 53,
+        "FAT_100G": 0,
+        "FAT_SERVING": null,
+        "SUGARS_SERVING": null
+      },
+      "predictions": {
+        "qwen": {
+          "values": {
+            "sugars": 53.0,
+            "fat": 0.04
+          },
+          "reasons": {
+            "sugars": null,
+            "fat": null
+          },
+          "response": "```json\n{\n  \"sugars\": {\n    \"value\": \"53\",\n    \"unit\": \"g\",\n    \"basis\": \"100g\"\n  },\n  \"fat\": {\n    \"value\": \"0.04\",\n    \"unit\": \"g\",\n    \"basis\": \"100g\"\n  }\n}\n```"
+        },
+        "qwen_ocr_header": {
+          "values": {
+            "sugars": 53.0,
+            "fat": 0.04
+          },
+          "ocr_header_candidates": [
+            {
+              "token_index": 25,
+              "text": "100g"
+            }
+          ]
+        },
+        "qwen_row_column": {
+          "values": {
+            "sugars": 53.0,
+            "fat": null
+          },
+          "row_column_evidence": {
+            "sugars": {
+              "value": 53.0,
+              "value_token": {
+                "width": 0.05329360453287757,
+                "x": 0.7897281977023702,
+                "y": 0.3003204134366925,
+                "text": "53",
+                "height": 0.08152971733940972
+              },
+              "label_token": {
+                "y": 0.3042222222222222,
+                "text": "sucres",
+                "width": 0.13750000000000004,
+                "x": 0.21479166666666666,
+                "height": 0.07333333333333336
+              },
+              "header_token": {
+                "text": "100g",
+                "x": 0.799418604011628,
+                "height": 0.11046511501736123,
+                "y": 0.7005813959011628,
+                "width": 0.14825580851236975
+              }
+            },
+            "fat": null
+          }
+        }
+      }
+    },
+    {
+      "product_id": "3045320001525",
+      "barcode": "3045320001525",
+      "image_id": "local",
+      "image_url": "https://images.openfoodfacts.org/images/products/304/532/000/1525/nutrition_fr.63.full.jpg",
+      "image": "data/photos/3045320001525.jpg",
+      "image_sha256": "72494e15a98c29462b752aa5c8a435d0b2b611a1b9497cca939fc0f2a020ffa3",
+      "category": "jams",
+      "reference_origin": "openfoodfacts_structured_value_not_image_adjudicated",
+      "values_g": {
+        "SUGARS_100G": 59,
+        "FAT_100G": 0.1,
+        "FAT_SERVING": null,
+        "SUGARS_SERVING": null
+      },
+      "predictions": {
+        "qwen": {
+          "values": {
+            "sugars": 59.0,
+            "fat": 0.1
+          },
+          "reasons": {
+            "sugars": null,
+            "fat": null
+          },
+          "response": "```json\n{\n\" sugars\": {\n  \"value\": \"59\",\n  \"unit\": \"g\",\n  \"basis\": \"100g\"\n},\n\"fat\": {\n  \"value\": \"0.1\",\n  \"unit\": \"g\",\n  \"basis\": \"100g\"\n}\n}\n```"
+        },
+        "qwen_ocr_header": {
+          "values": {
+            "sugars": 59.0,
+            "fat": 0.1
+          },
+          "ocr_header_candidates": [
+            {
+              "token_index": 4,
+              "text": "100 g"
+            }
+          ]
+        },
+        "qwen_row_column": {
+          "values": {
+            "sugars": null,
+            "fat": 0.1
+          },
+          "row_column_evidence": {
+            "sugars": null,
+            "fat": {
+              "value": 0.1,
+              "value_token": {
+                "x": 0.807883523342803,
+                "text": "0,1",
+                "height": 0.07227138643067854,
+                "width": 0.10440340909090906,
+                "y": 0.6128318584070797
+              },
+              "label_token": {
+                "y": 0.6131806318586062,
+                "width": 0.28080959753556684,
+                "text": "Matières",
+                "x": 0.207405416029234,
+                "height": 0.07479732929781124
+              },
+              "header_token": {
+                "text": "100",
+                "y": 0.8558178869304194,
+                "height": 0.062358591760505955,
+                "x": 0.7379165859824656,
+                "width": 0.09054869413375854
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "product_id": "3608580823537",
+      "barcode": "3608580823537",
+      "image_id": "local",
+      "image_url": "https://images.openfoodfacts.org/images/products/360/858/082/3537/nutrition_fr.10.full.jpg",
+      "image": "data/photos/3608580823537.jpg",
+      "image_sha256": "4b06f9f1e499c3bb6b2d50dbd0633e52fbd77003d40aab1cff3e36f9863c0ab3",
+      "category": "jams",
+      "reference_origin": "openfoodfacts_structured_value_not_image_adjudicated",
+      "values_g": {
+        "SUGARS_100G": 39,
+        "FAT_100G": 0.2,
+        "FAT_SERVING": null,
+        "SUGARS_SERVING": null
+      },
+      "predictions": {
+        "qwen": {
+          "values": {
+            "sugars": 39.0,
+            "fat": 0.2
+          },
+          "reasons": {
+            "sugars": null,
+            "fat": null
+          },
+          "response": "```json\n{\n  \"sugars\": {\n    \"value\": 39,\n    \"unit\": \"g\",\n    \"basis\": \"100g\"\n  },\n  \"fat\": {\n    \"value\": 0.2,\n    \"unit\": \"g\",\n    \"basis\": \"100g\"\n  }\n}\n```"
+        },
+        "qwen_ocr_header": {
+          "values": {
+            "sugars": 39.0,
+            "fat": 0.2
+          },
+          "ocr_header_candidates": [
+            {
+              "token_index": 4,
+              "text": "100 g"
+            }
+          ]
+        },
+        "qwen_row_column": {
+          "values": {
+            "sugars": null,
+            "fat": null
+          },
+          "row_column_evidence": {
+            "sugars": null,
+            "fat": null
+          }
+        }
+      }
+    },
+    {
+      "product_id": "3329757003926",
+      "barcode": "3329757003926",
+      "image_id": "local",
+      "image_url": "https://images.openfoodfacts.org/images/products/332/975/700/3926/nutrition_fr.45.full.jpg",
+      "image": "data/photos/3329757003926.jpg",
+      "image_sha256": "eec49177749557a17bbe291e63c7deb616018d083ce0141bd676e11e29ad03c1",
+      "category": "jams",
+      "reference_origin": "openfoodfacts_structured_value_not_image_adjudicated",
+      "values_g": {
+        "SUGARS_100G": 20,
+        "FAT_100G": 0.5,
+        "FAT_SERVING": null,
+        "SUGARS_SERVING": null
+      },
+      "predictions": {
+        "qwen": {
+          "values": {
+            "sugars": 20.0,
+            "fat": 0.5
+          },
+          "reasons": {
+            "sugars": null,
+            "fat": null
+          },
+          "response": "```json\n{\n  \"sugars\": {\n    \"value\": \"20\",\n    \"unit\": \"g\",\n    \"basis\": \"100g\"\n  },\n  \"fat\": {\n    \"value\": \"0.5\",\n    \"unit\": \"g\",\n    \"basis\": \"100g\"\n  }\n}\n```"
+        },
+        "qwen_ocr_header": {
+          "values": {
+            "sugars": 20.0,
+            "fat": 0.5
+          },
+          "ocr_header_candidates": [
+            {
+              "token_index": 61,
+              "text": "100 g"
+            }
+          ]
+        },
+        "qwen_row_column": {
+          "values": {
+            "sugars": 20.0,
+            "fat": null
+          },
+          "row_column_evidence": {
+            "sugars": {
+              "value": 20.0,
+              "value_token": {
+                "y": 0.3602941176470588,
+                "height": 0.08333333333333337,
+                "x": 0.8609042559574468,
+                "width": 0.04521276595744683,
+                "text": "20"
+              },
+              "label_token": {
+                "x": 0.4452127522610604,
+                "y": 0.3602941176470588,
+                "height": 0.07352941176470595,
+                "text": "suikers",
+                "width": 0.11170211954319736
+              },
+              "header_token": {
+                "y": 0.8725490196078431,
+                "x": 0.8946808510638298,
+                "height": 0.05882352941176472,
+                "width": 0.057446808510638325,
+                "text": "100"
+              }
+            },
+            "fat": null
+          }
+        }
+      }
+    },
+    {
+      "product_id": "8076809545457",
+      "barcode": "8076809545457",
+      "image_id": "local",
+      "image_url": "https://images.openfoodfacts.org/images/products/807/680/954/5457/nutrition_fr.93.full.jpg",
+      "image": "data/photos/8076809545457.jpg",
+      "image_sha256": "ca38908b7b7f1d65d9e95424c334c76b46975d6d5287bf4b9dc8e123cbfd5e2e",
+      "category": "pasta",
+      "reference_origin": "openfoodfacts_structured_value_not_image_adjudicated",
+      "values_g": {
+        "SUGARS_100G": 0.4,
+        "FAT_100G": 1.5,
+        "FAT_SERVING": null,
+        "SUGARS_SERVING": null
+      },
+      "predictions": {
+        "qwen": {
+          "values": {
+            "sugars": 79.6,
+            "fat": 1.5
+          },
+          "reasons": {
+            "sugars": null,
+            "fat": null
+          },
+          "response": "```json\n{\n\" sugars\": {\n\"value\": \"79.6\",\n\"unit\": \"g\",\n\"basis\": \"100g\"\n},\n\"fat\": {\n\"value\": \"1.5\",\n\"unit\": \"g\",\n\"basis\": \"100g\"\n}\n}\n```"
+        },
+        "qwen_ocr_header": {
+          "values": {
+            "sugars": 79.6,
+            "fat": 1.5
+          },
+          "ocr_header_candidates": [
+            {
+              "token_index": 75,
+              "text": "100g"
+            }
+          ]
+        },
+        "qwen_row_column": {
+          "values": {
+            "sugars": null,
+            "fat": null
+          },
+          "row_column_evidence": {
+            "sugars": null,
+            "fat": null
+          }
+        }
+      }
+    },
+    {
+      "product_id": "8076809512268",
+      "barcode": "8076809512268",
+      "image_id": "local",
+      "image_url": "https://images.openfoodfacts.org/images/products/807/680/951/2268/nutrition_fr.214.full.jpg",
+      "image": "data/photos/8076809512268.jpg",
+      "image_sha256": "6861fc87b87a2dbbfbc492f06c7b761e2b3b9de48784dc62912089d02981d1a9",
+      "category": "pasta",
+      "reference_origin": "openfoodfacts_structured_value_not_image_adjudicated",
+      "values_g": {
+        "SUGARS_100G": 3.5,
+        "FAT_100G": 2,
+        "FAT_SERVING": null,
+        "SUGARS_SERVING": null
+      },
+      "predictions": {
+        "qwen": {
+          "values": {
+            "sugars": 71.0,
+            "fat": 2.0
+          },
+          "reasons": {
+            "sugars": null,
+            "fat": null
+          },
+          "response": "```json\n{\n  \"sugars\": {\n    \"value\": 71.0,\n    \"unit\": \"g\",\n    \"basis\": \"100g\"\n  },\n  \"fat\": {\n    \"value\": 2.0,\n    \"unit\": \"g\",\n    \"basis\": \"100g\"\n  }\n}\n```"
+        },
+        "qwen_ocr_header": {
+          "values": {
+            "sugars": 71.0,
+            "fat": 2.0
+          },
+          "ocr_header_candidates": [
+            {
+              "token_index": 114,
+              "text": "pour 100g"
+            },
+            {
+              "token_index": 115,
+              "text": "100g de"
+            },
+            {
+              "token_index": 177,
+              "text": "100g pasta"
+            },
+            {
+              "token_index": 232,
+              "text": "Tillredning: 100g"
+            },
+            {
+              "token_index": 233,
+              "text": "100g PASTA"
+            },
+            {
+              "token_index": 298,
+              "text": "Tilberedning: 100g"
+            },
+            {
+              "token_index": 299,
+              "text": "100g pasta"
+            },
+            {
+              "token_index": 355,
+              "text": "Naeringsinnhold 100g"
+            },
+            {
+              "token_index": 356,
+              "text": "100g"
+            }
+          ]
+        },
+        "qwen_row_column": {
+          "values": {
+            "sugars": null,
+            "fat": null
+          },
+          "row_column_evidence": {
+            "sugars": null,
+            "fat": null
+          }
+        }
+      }
+    },
+    {
+      "product_id": "8801073116467",
+      "barcode": "8801073116467",
+      "image_id": "local",
+      "image_url": "https://images.openfoodfacts.org/images/products/880/107/311/6467/nutrition_fr.71.full.jpg",
+      "image": "data/photos/8801073116467.jpg",
+      "image_sha256": "d2337a49f78119619135e73132a783dce8a0d9f69aa65ff09c36f86b0845777d",
+      "category": "pasta",
+      "reference_origin": "openfoodfacts_structured_value_not_image_adjudicated",
+      "values_g": {
+        "SUGARS_100G": 5,
+        "FAT_100G": 15,
+        "FAT_SERVING": null,
+        "SUGARS_SERVING": null
+      },
+      "predictions": {
+        "qwen": {
+          "values": {
+            "sugars": 5.0,
+            "fat": 15.0
+          },
+          "reasons": {
+            "sugars": null,
+            "fat": null
+          },
+          "response": "```json\n{\n\"sugars\": {\n\"value\": \"5.0\",\n\"unit\": \"g\",\n\"basis\": \"100g\"\n},\n\"fat\": {\n\"value\": \"15\",\n\"unit\": \"g\",\n\"basis\": \"100g\"\n}\n}\n```"
+        },
+        "qwen_ocr_header": {
+          "values": {
+            "sugars": 5.0,
+            "fat": 15.0
+          },
+          "ocr_header_candidates": [
+            {
+              "token_index": 115,
+              "text": "100 g"
+            }
+          ]
+        },
+        "qwen_row_column": {
+          "values": {
+            "sugars": 5.0,
+            "fat": 15.0
+          },
+          "row_column_evidence": {
+            "sugars": {
+              "value": 5.0,
+              "value_token": {
+                "text": "5,0",
+                "height": 0.060070671378091856,
+                "width": 0.031192660550458773,
+                "y": 0.3621908127208481,
+                "x": 0.9477064223328966
+              },
+              "label_token": {
+                "height": 0.06360424028268541,
+                "y": 0.3674911660777385,
+                "width": 0.045412844036697236,
+                "text": "Zucker",
+                "x": 0.22087155963302751
+              },
+              "header_token": {
+                "width": 0.03715596330275228,
+                "text": "100",
+                "x": 0.9305045875360419,
+                "y": 0.773851590106007,
+                "height": 0.06360424028268552
+              }
+            },
+            "fat": {
+              "value": 15.0,
+              "value_token": {
+                "x": 0.9467889910878113,
+                "width": 0.022018348623853212,
+                "text": "15",
+                "height": 0.05653710247349819,
+                "y": 0.5653710247349824
+              },
+              "label_token": {
+                "width": 0.044036697247706424,
+                "height": 0.0565371024734983,
+                "y": 0.5512367491166077,
+                "text": "/Grasa",
+                "x": 0.163302752293578
+              },
+              "header_token": {
+                "width": 0.03715596330275228,
+                "text": "100",
+                "x": 0.9305045875360419,
+                "y": 0.773851590106007,
+                "height": 0.06360424028268552
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "product_id": "4002359650178",
+      "barcode": "4002359650178",
+      "image_id": "local",
+      "image_url": "https://images.openfoodfacts.org/images/products/400/235/965/0178/nutrition_fr.110.full.jpg",
+      "image": "data/photos/4002359650178.jpg",
+      "image_sha256": "a74327477e93c2c28ea31593fce216ed4a7212744ad6a1edfdcaaa37bbbaa990",
+      "category": "pasta",
+      "reference_origin": "openfoodfacts_structured_value_not_image_adjudicated",
+      "values_g": {
+        "SUGARS_100G": 0.5,
+        "FAT_100G": 0.5,
+        "FAT_SERVING": null,
+        "SUGARS_SERVING": null
+      },
+      "predictions": {
+        "qwen": {
+          "values": {
+            "sugars": 0.17,
+            "fat": 0.7
+          },
+          "reasons": {
+            "sugars": null,
+            "fat": null
+          },
+          "response": "```json\n{\n\" sugars\": {\n\"value\": \"0.17\",\n\"unit\": \"g\",\n\"basis\": \"100g\"\n},\n\"fat\": {\n\"value\": \"0.7\",\n\"unit\": \"g\",\n\"basis\": \"100g\"\n}\n}\n```"
+        },
+        "qwen_ocr_header": {
+          "values": {
+            "sugars": 0.17,
+            "fat": 0.7
+          },
+          "ocr_header_candidates": [
+            {
+              "token_index": 29,
+              "text": "100g"
+            },
+            {
+              "token_index": 33,
+              "text": "100g"
+            },
+            {
+              "token_index": 37,
+              "text": "100g"
+            }
+          ]
+        },
+        "qwen_row_column": {
+          "values": {
+            "sugars": null,
+            "fat": null
+          },
+          "row_column_evidence": {
+            "sugars": null,
+            "fat": null
+          }
+        }
+      }
+    },
+    {
+      "product_id": "5285000397465",
+      "barcode": "5285000397465",
+      "image_id": "local",
+      "image_url": "https://images.openfoodfacts.org/images/products/528/500/039/7465/nutrition_ar.16.full.jpg",
+      "image": "data/photos/5285000397465.jpg",
+      "image_sha256": "912449f4167dbfc13a0326937efdecde31dab6ea115fc745a961870efea3c9db",
+      "category": "pasta",
+      "reference_origin": "openfoodfacts_structured_value_not_image_adjudicated",
+      "values_g": {
+        "SUGARS_100G": 1.3999999761581,
+        "FAT_100G": 15,
+        "FAT_SERVING": null,
+        "SUGARS_SERVING": null
+      },
+      "predictions": {
+        "qwen": {
+          "values": {
+            "sugars": 15.0,
+            "fat": 15.0
+          },
+          "reasons": {
+            "sugars": null,
+            "fat": null
+          },
+          "response": "```json\n{\n  \"sugars\": {\n    \"value\": 15,\n    \"unit\": \"g\",\n    \"basis\": \"100g\"\n  },\n  \"fat\": {\n    \"value\": 15,\n    \"unit\": \"g\",\n    \"basis\": \"100g\"\n  }\n}\n```"
+        },
+        "qwen_ocr_header": {
+          "values": {
+            "sugars": 15.0,
+            "fat": 15.0
+          },
+          "ocr_header_candidates": [
+            {
+              "token_index": 52,
+              "text": "Pour 100g"
+            },
+            {
+              "token_index": 53,
+              "text": "100g Pour"
+            }
+          ]
+        },
+        "qwen_row_column": {
+          "values": {
+            "sugars": null,
+            "fat": null
+          },
+          "row_column_evidence": {
+            "sugars": null,
+            "fat": null
+          }
+        }
+      }
+    },
+    {
+      "product_id": "8001250120342",
+      "barcode": "8001250120342",
+      "image_id": "local",
+      "image_url": "https://images.openfoodfacts.org/images/products/800/125/012/0342/nutrition_fr.101.full.jpg",
+      "image": "data/photos/8001250120342.jpg",
+      "image_sha256": "74442493a5b01cd36c819ef773806b896dee9305ad8389155474837d665ea4c8",
+      "category": "pasta",
+      "reference_origin": "openfoodfacts_structured_value_not_image_adjudicated",
+      "values_g": {
+        "SUGARS_100G": 3.4,
+        "FAT_100G": 1.5,
+        "FAT_SERVING": null,
+        "SUGARS_SERVING": null
+      },
+      "predictions": {
+        "qwen": {
+          "values": {
+            "sugars": 3.4,
+            "fat": 1.5
+          },
+          "reasons": {
+            "sugars": null,
+            "fat": null
+          },
+          "response": "```json\n{\n\" sugars\": {\n  \"value\": \"3.4\",\n  \"unit\": \"g\",\n  \"basis\": \"100g\"\n},\n\"fat\": {\n  \"value\": \"1.5\",\n  \"unit\": \"g\",\n  \"basis\": \"100g\"\n}\n}\n```"
+        },
+        "qwen_ocr_header": {
+          "values": {
+            "sugars": 3.4,
+            "fat": 1.5
+          },
+          "ocr_header_candidates": [
+            {
+              "token_index": 9,
+              "text": "per 100g"
+            },
+            {
+              "token_index": 10,
+              "text": "100g /"
+            },
+            {
+              "token_index": 15,
+              "text": "pour 100g"
+            },
+            {
+              "token_index": 16,
+              "text": "100g /"
+            },
+            {
+              "token_index": 20,
+              "text": "(e 100g"
+            },
+            {
+              "token_index": 21,
+              "text": "100g /"
+            },
+            {
+              "token_index": 26,
+              "text": "por 100g"
+            },
+            {
+              "token_index": 27,
+              "text": "100g /"
+            },
+            {
+              "token_index": 32,
+              "text": "por 100g"
+            },
+            {
+              "token_index": 33,
+              "text": "100g /"
+            },
+            {
+              "token_index": 37,
+              "text": "per 100g"
+            },
+            {
+              "token_index": 38,
+              "text": "100g /"
+            },
+            {
+              "token_index": 42,
+              "text": "for 100g"
+            },
+            {
+              "token_index": 43,
+              "text": "100g /"
+            },
+            {
+              "token_index": 47,
+              "text": "per 100g"
+            },
+            {
+              "token_index": 48,
+              "text": "100g"
+            }
+          ]
+        },
+        "qwen_row_column": {
+          "values": {
+            "sugars": 3.4,
+            "fat": 1.5
+          },
+          "row_column_evidence": {
+            "sugars": {
+              "value": 3.4,
+              "value_token": {
+                "text": "3,4",
+                "y": 0.3109808553170323,
+                "width": 0.0601941356920217,
+                "height": 0.038310129952202066,
+                "x": 0.9082920490894983
+              },
+              "label_token": {
+                "width": 0.09743534244903151,
+                "y": 0.3115372862286783,
+                "text": "Zucker",
+                "x": 0.8226372648863103,
+                "height": 0.03855205559169306
+              },
+              "header_token": {
+                "width": 0.06523972602739725,
+                "y": 0.9579337401918047,
+                "x": 0.8883561643835616,
+                "height": 0.05536181342632951,
+                "text": "100g"
+              }
+            },
+            "fat": {
+              "value": 1.5,
+              "value_token": {
+                "height": 0.049999998669678414,
+                "text": "1,5g",
+                "width": 0.0915032687252515,
+                "x": 0.9215686266884532,
+                "y": 0.6499999998611111
+              },
+              "label_token": {
+                "y": 0.644594987930004,
+                "width": 0.0948594916356752,
+                "text": "Grasas",
+                "height": 0.04155731533752283,
+                "x": 0.5709981524652008
+              },
+              "header_token": {
+                "width": 0.06523972602739725,
+                "y": 0.9579337401918047,
+                "x": 0.8883561643835616,
+                "height": 0.05536181342632951,
+                "text": "100g"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "product_id": "3229820762043",
+      "barcode": "3229820762043",
+      "image_id": "local",
+      "image_url": "https://images.openfoodfacts.org/images/products/322/982/076/2043/nutrition_fr.115.full.jpg",
+      "image": "data/photos/3229820762043.jpg",
+      "image_sha256": "a5d9059d6d67bdb2472ce34c2ba40d86dea01c6b7b246f3770c8b0d7a8a4d050",
+      "category": "pasta",
+      "reference_origin": "openfoodfacts_structured_value_not_image_adjudicated",
+      "values_g": {
+        "SUGARS_100G": 0.6,
+        "FAT_100G": 4.1,
+        "FAT_SERVING": null,
+        "SUGARS_SERVING": null
+      },
+      "predictions": {
+        "qwen": {
+          "values": {
+            "sugars": 10.0,
+            "fat": 3.5
+          },
+          "reasons": {
+            "sugars": null,
+            "fat": null
+          },
+          "response": "```json\n{\n  \"sugars\": {\n    \"value\": 10,\n    \"unit\": \"g\",\n    \"basis\": \"100g\"\n  },\n  \"fat\": {\n    \"value\": 3.5,\n    \"unit\": \"g\",\n    \"basis\": \"100g\"\n  }\n}\n```"
+        },
+        "qwen_ocr_header": {
+          "values": {
+            "sugars": 10.0,
+            "fat": 3.5
+          },
+          "ocr_header_candidates": [
+            {
+              "token_index": 4,
+              "text": "100 g"
+            }
+          ]
+        },
+        "qwen_row_column": {
+          "values": {
+            "sugars": null,
+            "fat": null
+          },
+          "row_column_evidence": {
+            "sugars": null,
+            "fat": null
+          }
+        }
+      }
+    }
+  ],
+  "gate_code_sha256": "4712722f60bc65ea224274ff4a90877459a4abc8b98036204eae2d785b7e0ab1"
+}

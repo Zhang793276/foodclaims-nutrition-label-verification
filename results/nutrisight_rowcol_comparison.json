@@ -1,0 +1,1452 @@
+{
+  "gate_code_sha256": "4712722f60bc65ea224274ff4a90877459a4abc8b98036204eae2d785b7e0ab1",
+  "replication_manifest_sha256": "402d3cd2e22a2e8276735ee5e06647c82dbc0360f53cee13a7d6a1ac9f57c72d",
+  "visual_audit_sha256": "7ef19e5fe3c40278bc9abf4a75af3198ce704b7868e982c2536b39a27889bc9a",
+  "official_mass_screen": {
+    "images": 145,
+    "methods": {
+      "qwen": {
+        "sugars": {
+          "coverage": {
+            "successes": 107,
+            "total": 110,
+            "rate": 0.9727272727272728,
+            "wilson_95": [
+              0.9228691583032443,
+              0.9906820301421276
+            ]
+          },
+          "within_0_5g_all": {
+            "successes": 44,
+            "total": 110,
+            "rate": 0.4,
+            "wilson_95": [
+              0.31331923819013874,
+              0.4934295488694941
+            ]
+          },
+          "within_0_5g_given_reading": {
+            "successes": 44,
+            "total": 107,
+            "rate": 0.411214953271028,
+            "wilson_95": [
+              0.3226373079367236,
+              0.5059466875993159
+            ]
+          },
+          "dual_coverage": {
+            "successes": 34,
+            "total": 35,
+            "rate": 0.9714285714285714,
+            "wilson_95": [
+              0.8546691276638632,
+              0.9949385081445556
+            ]
+          },
+          "dual_within_0_5g": {
+            "successes": 12,
+            "total": 35,
+            "rate": 0.34285714285714286,
+            "wilson_95": [
+              0.20831694987048957,
+              0.5084805048600374
+            ]
+          },
+          "matches_serving_not_mass": {
+            "successes": 0,
+            "total": 28,
+            "rate": 0.0,
+            "wilson_95": [
+              1.3877787807814457e-17,
+              0.12064330476584563
+            ]
+          },
+          "threshold_correct_all": {
+            "sugar_free": {
+              "successes": 93,
+              "total": 110,
+              "rate": 0.8454545454545455,
+              "wilson_95": [
+                0.7663816228679399,
+                0.9012134763806012
+              ]
+            },
+            "low_sugar": {
+              "successes": 80,
+              "total": 110,
+              "rate": 0.7272727272727273,
+              "wilson_95": [
+                0.6374341513147903,
+                0.8017731508224077
+              ]
+            }
+          }
+        },
+        "fat": {
+          "coverage": {
+            "successes": 120,
+            "total": 123,
+            "rate": 0.975609756097561,
+            "wilson_95": [
+              0.9307404043771317,
+              0.9916709356358664
+            ]
+          },
+          "within_0_5g_all": {
+            "successes": 100,
+            "total": 123,
+            "rate": 0.8130081300813008,
+            "wilson_95": [
+              0.7350154100623674,
+              0.8720416256726826
+            ]
+          },
+          "within_0_5g_given_reading": {
+            "successes": 100,
+            "total": 120,
+            "rate": 0.8333333333333334,
+            "wilson_95": [
+              0.7565471860673773,
+              0.8894400363201539
+            ]
+          },
+          "dual_coverage": {
+            "successes": 38,
+            "total": 39,
+            "rate": 0.9743589743589743,
+            "wilson_95": [
+              0.8681900983014993,
+              0.99545929689901
+            ]
+          },
+          "dual_within_0_5g": {
+            "successes": 32,
+            "total": 39,
+            "rate": 0.8205128205128205,
+            "wilson_95": [
+              0.6733195433811838,
+              0.9102273452678089
+            ]
+          },
+          "matches_serving_not_mass": {
+            "successes": 1,
+            "total": 36,
+            "rate": 0.027777777777777776,
+            "wilson_95": [
+              0.004920407139810443,
+              0.14169718653273855
+            ]
+          },
+          "threshold_correct_all": {
+            "fat_free": {
+              "successes": 120,
+              "total": 123,
+              "rate": 0.975609756097561,
+              "wilson_95": [
+                0.9307404043771317,
+                0.9916709356358664
+              ]
+            },
+            "low_fat": {
+              "successes": 114,
+              "total": 123,
+              "rate": 0.926829268292683,
+              "wilson_95": [
+                0.8667753915986173,
+                0.9610296571309965
+              ]
+            }
+          }
+        }
+      },
+      "qwen_ocr_header": {
+        "sugars": {
+          "coverage": {
+            "successes": 97,
+            "total": 110,
+            "rate": 0.8818181818181818,
+            "wilson_95": [
+              0.8082495498597607,
+              0.9296187177307321
+            ]
+          },
+          "within_0_5g_all": {
+            "successes": 38,
+            "total": 110,
+            "rate": 0.34545454545454546,
+            "wilson_95": [
+              0.26316391993562394,
+              0.4381751146110813
+            ]
+          },
+          "within_0_5g_given_reading": {
+            "successes": 38,
+            "total": 97,
+            "rate": 0.3917525773195876,
+            "wilson_95": [
+              0.30051291976315325,
+              0.4912393987218457
+            ]
+          },
+          "dual_coverage": {
+            "successes": 30,
+            "total": 35,
+            "rate": 0.8571428571428571,
+            "wilson_95": [
+              0.7062444591340484,
+              0.9373976892056628
+            ]
+          },
+          "dual_within_0_5g": {
+            "successes": 8,
+            "total": 35,
+            "rate": 0.22857142857142856,
+            "wilson_95": [
+              0.12065879834191687,
+              0.3901731689199025
+            ]
+          },
+          "matches_serving_not_mass": {
+            "successes": 0,
+            "total": 28,
+            "rate": 0.0,
+            "wilson_95": [
+              1.3877787807814457e-17,
+              0.12064330476584563
+            ]
+          },
+          "threshold_correct_all": {
+            "sugar_free": {
+              "successes": 84,
+              "total": 110,
+              "rate": 0.7636363636363637,
+              "wilson_95": [
+                0.6761922754696253,
+                0.8332881950095244
+              ]
+            },
+            "low_sugar": {
+              "successes": 74,
+              "total": 110,
+              "rate": 0.6727272727272727,
+              "wilson_95": [
+                0.5805088757294906,
+                0.7532886738947798
+              ]
+            }
+          }
+        },
+        "fat": {
+          "coverage": {
+            "successes": 113,
+            "total": 123,
+            "rate": 0.9186991869918699,
+            "wilson_95": [
+              0.8567962057556093,
+              0.955241127760107
+            ]
+          },
+          "within_0_5g_all": {
+            "successes": 94,
+            "total": 123,
+            "rate": 0.7642276422764228,
+            "wilson_95": [
+              0.6819219808902864,
+              0.8305287635613793
+            ]
+          },
+          "within_0_5g_given_reading": {
+            "successes": 94,
+            "total": 113,
+            "rate": 0.831858407079646,
+            "wilson_95": [
+              0.75226276400192,
+              0.8896326792507666
+            ]
+          },
+          "dual_coverage": {
+            "successes": 35,
+            "total": 39,
+            "rate": 0.8974358974358975,
+            "wilson_95": [
+              0.7642114553714348,
+              0.9593866865533163
+            ]
+          },
+          "dual_within_0_5g": {
+            "successes": 30,
+            "total": 39,
+            "rate": 0.7692307692307693,
+            "wilson_95": [
+              0.6166374277165825,
+              0.8735419587485715
+            ]
+          },
+          "matches_serving_not_mass": {
+            "successes": 1,
+            "total": 36,
+            "rate": 0.027777777777777776,
+            "wilson_95": [
+              0.004920407139810443,
+              0.14169718653273855
+            ]
+          },
+          "threshold_correct_all": {
+            "fat_free": {
+              "successes": 113,
+              "total": 123,
+              "rate": 0.9186991869918699,
+              "wilson_95": [
+                0.8567962057556093,
+                0.955241127760107
+              ]
+            },
+            "low_fat": {
+              "successes": 107,
+              "total": 123,
+              "rate": 0.8699186991869918,
+              "wilson_95": [
+                0.799111622531477,
+                0.9183194197008547
+              ]
+            }
+          }
+        }
+      },
+      "qwen_row_column": {
+        "sugars": {
+          "coverage": {
+            "successes": 18,
+            "total": 110,
+            "rate": 0.16363636363636364,
+            "wilson_95": [
+              0.10608807657526535,
+              0.2438851162616814
+            ]
+          },
+          "within_0_5g_all": {
+            "successes": 17,
+            "total": 110,
+            "rate": 0.15454545454545454,
+            "wilson_95": [
+              0.09878652361939873,
+              0.23361837713206013
+            ]
+          },
+          "within_0_5g_given_reading": {
+            "successes": 17,
+            "total": 18,
+            "rate": 0.9444444444444444,
+            "wilson_95": [
+              0.7424269921812741,
+              0.990124809021697
+            ]
+          },
+          "dual_coverage": {
+            "successes": 6,
+            "total": 35,
+            "rate": 0.17142857142857143,
+            "wilson_95": [
+              0.08102640053701589,
+              0.3268228229904496
+            ]
+          },
+          "dual_within_0_5g": {
+            "successes": 6,
+            "total": 35,
+            "rate": 0.17142857142857143,
+            "wilson_95": [
+              0.08102640053701589,
+              0.3268228229904496
+            ]
+          },
+          "matches_serving_not_mass": {
+            "successes": 0,
+            "total": 28,
+            "rate": 0.0,
+            "wilson_95": [
+              1.3877787807814457e-17,
+              0.12064330476584563
+            ]
+          },
+          "threshold_correct_all": {
+            "sugar_free": {
+              "successes": 16,
+              "total": 110,
+              "rate": 0.14545454545454545,
+              "wilson_95": [
+                0.09155921975527695,
+                0.22327738891069396
+              ]
+            },
+            "low_sugar": {
+              "successes": 17,
+              "total": 110,
+              "rate": 0.15454545454545454,
+              "wilson_95": [
+                0.09878652361939873,
+                0.23361837713206013
+              ]
+            }
+          }
+        },
+        "fat": {
+          "coverage": {
+            "successes": 27,
+            "total": 123,
+            "rate": 0.21951219512195122,
+            "wilson_95": [
+              0.15547502878939956,
+              0.3005387963311399
+            ]
+          },
+          "within_0_5g_all": {
+            "successes": 27,
+            "total": 123,
+            "rate": 0.21951219512195122,
+            "wilson_95": [
+              0.15547502878939956,
+              0.3005387963311399
+            ]
+          },
+          "within_0_5g_given_reading": {
+            "successes": 27,
+            "total": 27,
+            "rate": 1.0,
+            "wilson_95": [
+              0.8754449702581328,
+              0.9999999999999998
+            ]
+          },
+          "dual_coverage": {
+            "successes": 14,
+            "total": 39,
+            "rate": 0.358974358974359,
+            "wilson_95": [
+              0.22742085458992867,
+              0.5158185144045146
+            ]
+          },
+          "dual_within_0_5g": {
+            "successes": 14,
+            "total": 39,
+            "rate": 0.358974358974359,
+            "wilson_95": [
+              0.22742085458992867,
+              0.5158185144045146
+            ]
+          },
+          "matches_serving_not_mass": {
+            "successes": 0,
+            "total": 36,
+            "rate": 0.0,
+            "wilson_95": [
+              0,
+              0.09641862859446367
+            ]
+          },
+          "threshold_correct_all": {
+            "fat_free": {
+              "successes": 27,
+              "total": 123,
+              "rate": 0.21951219512195122,
+              "wilson_95": [
+                0.15547502878939956,
+                0.3005387963311399
+              ]
+            },
+            "low_fat": {
+              "successes": 27,
+              "total": 123,
+              "rate": 0.21951219512195122,
+              "wilson_95": [
+                0.15547502878939956,
+                0.3005387963311399
+              ]
+            }
+          }
+        }
+      }
+    },
+    "changes_vs_direct": {
+      "sugars": {
+        "qwen_ocr_header": {
+          "direct_correct": 44,
+          "direct_incorrect": 63,
+          "correct_filtered": 6,
+          "incorrect_filtered": 4
+        },
+        "qwen_row_column": {
+          "direct_correct": 44,
+          "direct_incorrect": 63,
+          "incorrect_filtered": 62,
+          "correct_filtered": 27
+        }
+      },
+      "fat": {
+        "qwen_ocr_header": {
+          "direct_correct": 100,
+          "direct_incorrect": 20,
+          "incorrect_filtered": 1,
+          "correct_filtered": 6
+        },
+        "qwen_row_column": {
+          "direct_correct": 100,
+          "correct_filtered": 73,
+          "direct_incorrect": 20,
+          "incorrect_filtered": 20
+        }
+      }
+    }
+  },
+  "official_volume_only": {
+    "images": 20,
+    "mass_predictions": {
+      "qwen": 20,
+      "qwen_ocr_header": 0,
+      "qwen_row_column": 0
+    }
+  },
+  "replication_database_reference": {
+    "images": 54,
+    "methods": {
+      "qwen": {
+        "sugars": {
+          "coverage": {
+            "successes": 50,
+            "total": 53,
+            "rate": 0.9433962264150944,
+            "wilson_95": [
+              0.8462979168981911,
+              0.9805633385150642
+            ]
+          },
+          "within_0_5g_all": {
+            "successes": 21,
+            "total": 53,
+            "rate": 0.39622641509433965,
+            "wilson_95": [
+              0.27589406738001676,
+              0.5305852132679447
+            ]
+          },
+          "within_0_5g_given_reading": {
+            "successes": 21,
+            "total": 50,
+            "rate": 0.42,
+            "wilson_95": [
+              0.2937500335471198,
+              0.5576655823142176
+            ]
+          },
+          "dual_coverage": {
+            "successes": 0,
+            "total": 0,
+            "rate": null,
+            "wilson_95": null
+          },
+          "dual_within_0_5g": {
+            "successes": 0,
+            "total": 0,
+            "rate": null,
+            "wilson_95": null
+          },
+          "matches_serving_not_mass": {
+            "successes": 0,
+            "total": 0,
+            "rate": null,
+            "wilson_95": null
+          },
+          "threshold_correct_all": {
+            "sugar_free": {
+              "successes": 45,
+              "total": 53,
+              "rate": 0.8490566037735849,
+              "wilson_95": [
+                0.7294575072380466,
+                0.9214758214915374
+              ]
+            },
+            "low_sugar": {
+              "successes": 35,
+              "total": 53,
+              "rate": 0.660377358490566,
+              "wilson_95": [
+                0.5259478663754829,
+                0.7731296089867581
+              ]
+            }
+          }
+        },
+        "fat": {
+          "coverage": {
+            "successes": 51,
+            "total": 54,
+            "rate": 0.9444444444444444,
+            "wilson_95": [
+              0.8489278568183386,
+              0.9809267315453091
+            ]
+          },
+          "within_0_5g_all": {
+            "successes": 39,
+            "total": 54,
+            "rate": 0.7222222222222222,
+            "wilson_95": [
+              0.5910955707120475,
+              0.8238317234697763
+            ]
+          },
+          "within_0_5g_given_reading": {
+            "successes": 39,
+            "total": 51,
+            "rate": 0.7647058823529411,
+            "wilson_95": [
+              0.632377748398347,
+              0.8599505116553716
+            ]
+          },
+          "dual_coverage": {
+            "successes": 0,
+            "total": 0,
+            "rate": null,
+            "wilson_95": null
+          },
+          "dual_within_0_5g": {
+            "successes": 0,
+            "total": 0,
+            "rate": null,
+            "wilson_95": null
+          },
+          "matches_serving_not_mass": {
+            "successes": 0,
+            "total": 0,
+            "rate": null,
+            "wilson_95": null
+          },
+          "threshold_correct_all": {
+            "fat_free": {
+              "successes": 49,
+              "total": 54,
+              "rate": 0.9074074074074074,
+              "wilson_95": [
+                0.8009011740903732,
+                0.9597988652429706
+              ]
+            },
+            "low_fat": {
+              "successes": 49,
+              "total": 54,
+              "rate": 0.9074074074074074,
+              "wilson_95": [
+                0.8009011740903732,
+                0.9597988652429706
+              ]
+            }
+          }
+        }
+      },
+      "qwen_ocr_header": {
+        "sugars": {
+          "coverage": {
+            "successes": 42,
+            "total": 53,
+            "rate": 0.7924528301886793,
+            "wilson_95": [
+              0.6654225529835207,
+              0.8799540197358604
+            ]
+          },
+          "within_0_5g_all": {
+            "successes": 17,
+            "total": 53,
+            "rate": 0.32075471698113206,
+            "wilson_95": [
+              0.2109221407913507,
+              0.4548147985096737
+            ]
+          },
+          "within_0_5g_given_reading": {
+            "successes": 17,
+            "total": 42,
+            "rate": 0.40476190476190477,
+            "wilson_95": [
+              0.27042861147481323,
+              0.5550568724996064
+            ]
+          },
+          "dual_coverage": {
+            "successes": 0,
+            "total": 0,
+            "rate": null,
+            "wilson_95": null
+          },
+          "dual_within_0_5g": {
+            "successes": 0,
+            "total": 0,
+            "rate": null,
+            "wilson_95": null
+          },
+          "matches_serving_not_mass": {
+            "successes": 0,
+            "total": 0,
+            "rate": null,
+            "wilson_95": null
+          },
+          "threshold_correct_all": {
+            "sugar_free": {
+              "successes": 38,
+              "total": 53,
+              "rate": 0.7169811320754716,
+              "wilson_95": [
+                0.5842971358358297,
+                0.8203370955366142
+              ]
+            },
+            "low_sugar": {
+              "successes": 29,
+              "total": 53,
+              "rate": 0.5471698113207547,
+              "wilson_95": [
+                0.414539754871058,
+                0.6734242084707774
+              ]
+            }
+          }
+        },
+        "fat": {
+          "coverage": {
+            "successes": 43,
+            "total": 54,
+            "rate": 0.7962962962962963,
+            "wilson_95": [
+              0.6709769331166456,
+              0.8822594591257861
+            ]
+          },
+          "within_0_5g_all": {
+            "successes": 36,
+            "total": 54,
+            "rate": 0.6666666666666666,
+            "wilson_95": [
+              0.5336096360112935,
+              0.7775858346250742
+            ]
+          },
+          "within_0_5g_given_reading": {
+            "successes": 36,
+            "total": 43,
+            "rate": 0.8372093023255814,
+            "wilson_95": [
+              0.7002759410625283,
+              0.91883372652938
+            ]
+          },
+          "dual_coverage": {
+            "successes": 0,
+            "total": 0,
+            "rate": null,
+            "wilson_95": null
+          },
+          "dual_within_0_5g": {
+            "successes": 0,
+            "total": 0,
+            "rate": null,
+            "wilson_95": null
+          },
+          "matches_serving_not_mass": {
+            "successes": 0,
+            "total": 0,
+            "rate": null,
+            "wilson_95": null
+          },
+          "threshold_correct_all": {
+            "fat_free": {
+              "successes": 41,
+              "total": 54,
+              "rate": 0.7592592592592593,
+              "wilson_95": [
+                0.6305247581649721,
+                0.8535570850471558
+              ]
+            },
+            "low_fat": {
+              "successes": 42,
+              "total": 54,
+              "rate": 0.7777777777777778,
+              "wilson_95": [
+                0.6506132834036111,
+                0.8680458343236688
+              ]
+            }
+          }
+        }
+      },
+      "qwen_row_column": {
+        "sugars": {
+          "coverage": {
+            "successes": 9,
+            "total": 53,
+            "rate": 0.16981132075471697,
+            "wilson_95": [
+              0.09199945379618975,
+              0.2922528028109605
+            ]
+          },
+          "within_0_5g_all": {
+            "successes": 7,
+            "total": 53,
+            "rate": 0.1320754716981132,
+            "wilson_95": [
+              0.06547853284463252,
+              0.24840255308904924
+            ]
+          },
+          "within_0_5g_given_reading": {
+            "successes": 7,
+            "total": 9,
+            "rate": 0.7777777777777778,
+            "wilson_95": [
+              0.45258896910698887,
+              0.9367748928821533
+            ]
+          },
+          "dual_coverage": {
+            "successes": 0,
+            "total": 0,
+            "rate": null,
+            "wilson_95": null
+          },
+          "dual_within_0_5g": {
+            "successes": 0,
+            "total": 0,
+            "rate": null,
+            "wilson_95": null
+          },
+          "matches_serving_not_mass": {
+            "successes": 0,
+            "total": 0,
+            "rate": null,
+            "wilson_95": null
+          },
+          "threshold_correct_all": {
+            "sugar_free": {
+              "successes": 9,
+              "total": 53,
+              "rate": 0.16981132075471697,
+              "wilson_95": [
+                0.09199945379618975,
+                0.2922528028109605
+              ]
+            },
+            "low_sugar": {
+              "successes": 8,
+              "total": 53,
+              "rate": 0.1509433962264151,
+              "wilson_95": [
+                0.07852417850846262,
+                0.27054249276195336
+              ]
+            }
+          }
+        },
+        "fat": {
+          "coverage": {
+            "successes": 15,
+            "total": 54,
+            "rate": 0.2777777777777778,
+            "wilson_95": [
+              0.1761682765302237,
+              0.40890442928795256
+            ]
+          },
+          "within_0_5g_all": {
+            "successes": 13,
+            "total": 54,
+            "rate": 0.24074074074074073,
+            "wilson_95": [
+              0.14644291495284428,
+              0.36947524183502795
+            ]
+          },
+          "within_0_5g_given_reading": {
+            "successes": 13,
+            "total": 15,
+            "rate": 0.8666666666666667,
+            "wilson_95": [
+              0.6211801716767764,
+              0.9626387408969346
+            ]
+          },
+          "dual_coverage": {
+            "successes": 0,
+            "total": 0,
+            "rate": null,
+            "wilson_95": null
+          },
+          "dual_within_0_5g": {
+            "successes": 0,
+            "total": 0,
+            "rate": null,
+            "wilson_95": null
+          },
+          "matches_serving_not_mass": {
+            "successes": 0,
+            "total": 0,
+            "rate": null,
+            "wilson_95": null
+          },
+          "threshold_correct_all": {
+            "fat_free": {
+              "successes": 15,
+              "total": 54,
+              "rate": 0.2777777777777778,
+              "wilson_95": [
+                0.1761682765302237,
+                0.40890442928795256
+              ]
+            },
+            "low_fat": {
+              "successes": 15,
+              "total": 54,
+              "rate": 0.2777777777777778,
+              "wilson_95": [
+                0.1761682765302237,
+                0.40890442928795256
+              ]
+            }
+          }
+        }
+      }
+    },
+    "changes_vs_direct": {
+      "sugars": {
+        "qwen_ocr_header": {
+          "direct_correct": 21,
+          "direct_incorrect": 29,
+          "incorrect_filtered": 4,
+          "correct_filtered": 4
+        },
+        "qwen_row_column": {
+          "direct_correct": 21,
+          "correct_filtered": 14,
+          "direct_incorrect": 29,
+          "incorrect_filtered": 27
+        }
+      },
+      "fat": {
+        "qwen_ocr_header": {
+          "direct_correct": 39,
+          "direct_incorrect": 12,
+          "incorrect_filtered": 5,
+          "correct_filtered": 3
+        },
+        "qwen_row_column": {
+          "direct_correct": 39,
+          "correct_filtered": 26,
+          "direct_incorrect": 12,
+          "incorrect_filtered": 10
+        }
+      }
+    }
+  },
+  "replication_single_visual_audit": {
+    "images": 10,
+    "methods": {
+      "qwen": {
+        "sugars": {
+          "coverage": {
+            "successes": 9,
+            "total": 10,
+            "rate": 0.9,
+            "wilson_95": [
+              0.5958499732047615,
+              0.9821237869049271
+            ]
+          },
+          "within_0_5g_all": {
+            "successes": 5,
+            "total": 10,
+            "rate": 0.5,
+            "wilson_95": [
+              0.236593090512564,
+              0.7634069094874361
+            ]
+          },
+          "within_0_5g_given_reading": {
+            "successes": 5,
+            "total": 9,
+            "rate": 0.5555555555555556,
+            "wilson_95": [
+              0.26665129349549305,
+              0.8112214789023355
+            ]
+          },
+          "dual_coverage": {
+            "successes": 6,
+            "total": 7,
+            "rate": 0.8571428571428571,
+            "wilson_95": [
+              0.4868721707256811,
+              0.9743203756552565
+            ]
+          },
+          "dual_within_0_5g": {
+            "successes": 2,
+            "total": 7,
+            "rate": 0.2857142857142857,
+            "wilson_95": [
+              0.08221892400405678,
+              0.6410655481673808
+            ]
+          },
+          "matches_serving_not_mass": {
+            "successes": 0,
+            "total": 6,
+            "rate": 0.0,
+            "wilson_95": [
+              2.7755575615628914e-17,
+              0.3903342879021653
+            ]
+          },
+          "threshold_correct_all": {
+            "sugar_free": {
+              "successes": 9,
+              "total": 10,
+              "rate": 0.9,
+              "wilson_95": [
+                0.5958499732047615,
+                0.9821237869049271
+              ]
+            },
+            "low_sugar": {
+              "successes": 7,
+              "total": 10,
+              "rate": 0.7,
+              "wilson_95": [
+                0.39677814746114537,
+                0.8922087325936989
+              ]
+            }
+          }
+        },
+        "fat": {
+          "coverage": {
+            "successes": 9,
+            "total": 9,
+            "rate": 1.0,
+            "wilson_95": [
+              0.7008549515804559,
+              1
+            ]
+          },
+          "within_0_5g_all": {
+            "successes": 7,
+            "total": 9,
+            "rate": 0.7777777777777778,
+            "wilson_95": [
+              0.45258896910698887,
+              0.9367748928821533
+            ]
+          },
+          "within_0_5g_given_reading": {
+            "successes": 7,
+            "total": 9,
+            "rate": 0.7777777777777778,
+            "wilson_95": [
+              0.45258896910698887,
+              0.9367748928821533
+            ]
+          },
+          "dual_coverage": {
+            "successes": 7,
+            "total": 7,
+            "rate": 1.0,
+            "wilson_95": [
+              0.6456695649333126,
+              1
+            ]
+          },
+          "dual_within_0_5g": {
+            "successes": 6,
+            "total": 7,
+            "rate": 0.8571428571428571,
+            "wilson_95": [
+              0.4868721707256811,
+              0.9743203756552565
+            ]
+          },
+          "matches_serving_not_mass": {
+            "successes": 1,
+            "total": 7,
+            "rate": 0.14285714285714285,
+            "wilson_95": [
+              0.02567962434474355,
+              0.5131278292743189
+            ]
+          },
+          "threshold_correct_all": {
+            "fat_free": {
+              "successes": 8,
+              "total": 9,
+              "rate": 0.8888888888888888,
+              "wilson_95": [
+                0.5650002944233439,
+                0.9801091123614551
+              ]
+            },
+            "low_fat": {
+              "successes": 8,
+              "total": 9,
+              "rate": 0.8888888888888888,
+              "wilson_95": [
+                0.5650002944233439,
+                0.9801091123614551
+              ]
+            }
+          }
+        }
+      },
+      "qwen_ocr_header": {
+        "sugars": {
+          "coverage": {
+            "successes": 9,
+            "total": 10,
+            "rate": 0.9,
+            "wilson_95": [
+              0.5958499732047615,
+              0.9821237869049271
+            ]
+          },
+          "within_0_5g_all": {
+            "successes": 5,
+            "total": 10,
+            "rate": 0.5,
+            "wilson_95": [
+              0.236593090512564,
+              0.7634069094874361
+            ]
+          },
+          "within_0_5g_given_reading": {
+            "successes": 5,
+            "total": 9,
+            "rate": 0.5555555555555556,
+            "wilson_95": [
+              0.26665129349549305,
+              0.8112214789023355
+            ]
+          },
+          "dual_coverage": {
+            "successes": 6,
+            "total": 7,
+            "rate": 0.8571428571428571,
+            "wilson_95": [
+              0.4868721707256811,
+              0.9743203756552565
+            ]
+          },
+          "dual_within_0_5g": {
+            "successes": 2,
+            "total": 7,
+            "rate": 0.2857142857142857,
+            "wilson_95": [
+              0.08221892400405678,
+              0.6410655481673808
+            ]
+          },
+          "matches_serving_not_mass": {
+            "successes": 0,
+            "total": 6,
+            "rate": 0.0,
+            "wilson_95": [
+              2.7755575615628914e-17,
+              0.3903342879021653
+            ]
+          },
+          "threshold_correct_all": {
+            "sugar_free": {
+              "successes": 9,
+              "total": 10,
+              "rate": 0.9,
+              "wilson_95": [
+                0.5958499732047615,
+                0.9821237869049271
+              ]
+            },
+            "low_sugar": {
+              "successes": 7,
+              "total": 10,
+              "rate": 0.7,
+              "wilson_95": [
+                0.39677814746114537,
+                0.8922087325936989
+              ]
+            }
+          }
+        },
+        "fat": {
+          "coverage": {
+            "successes": 9,
+            "total": 9,
+            "rate": 1.0,
+            "wilson_95": [
+              0.7008549515804559,
+              1
+            ]
+          },
+          "within_0_5g_all": {
+            "successes": 7,
+            "total": 9,
+            "rate": 0.7777777777777778,
+            "wilson_95": [
+              0.45258896910698887,
+              0.9367748928821533
+            ]
+          },
+          "within_0_5g_given_reading": {
+            "successes": 7,
+            "total": 9,
+            "rate": 0.7777777777777778,
+            "wilson_95": [
+              0.45258896910698887,
+              0.9367748928821533
+            ]
+          },
+          "dual_coverage": {
+            "successes": 7,
+            "total": 7,
+            "rate": 1.0,
+            "wilson_95": [
+              0.6456695649333126,
+              1
+            ]
+          },
+          "dual_within_0_5g": {
+            "successes": 6,
+            "total": 7,
+            "rate": 0.8571428571428571,
+            "wilson_95": [
+              0.4868721707256811,
+              0.9743203756552565
+            ]
+          },
+          "matches_serving_not_mass": {
+            "successes": 1,
+            "total": 7,
+            "rate": 0.14285714285714285,
+            "wilson_95": [
+              0.02567962434474355,
+              0.5131278292743189
+            ]
+          },
+          "threshold_correct_all": {
+            "fat_free": {
+              "successes": 8,
+              "total": 9,
+              "rate": 0.8888888888888888,
+              "wilson_95": [
+                0.5650002944233439,
+                0.9801091123614551
+              ]
+            },
+            "low_fat": {
+              "successes": 8,
+              "total": 9,
+              "rate": 0.8888888888888888,
+              "wilson_95": [
+                0.5650002944233439,
+                0.9801091123614551
+              ]
+            }
+          }
+        }
+      },
+      "qwen_row_column": {
+        "sugars": {
+          "coverage": {
+            "successes": 1,
+            "total": 10,
+            "rate": 0.1,
+            "wilson_95": [
+              0.017876213095072896,
+              0.4041500267952385
+            ]
+          },
+          "within_0_5g_all": {
+            "successes": 1,
+            "total": 10,
+            "rate": 0.1,
+            "wilson_95": [
+              0.017876213095072896,
+              0.4041500267952385
+            ]
+          },
+          "within_0_5g_given_reading": {
+            "successes": 1,
+            "total": 1,
+            "rate": 1.0,
+            "wilson_95": [
+              0.20654931437723745,
+              1
+            ]
+          },
+          "dual_coverage": {
+            "successes": 0,
+            "total": 7,
+            "rate": 0.0,
+            "wilson_95": [
+              5.551115123125783e-17,
+              0.35433043506668743
+            ]
+          },
+          "dual_within_0_5g": {
+            "successes": 0,
+            "total": 7,
+            "rate": 0.0,
+            "wilson_95": [
+              5.551115123125783e-17,
+              0.35433043506668743
+            ]
+          },
+          "matches_serving_not_mass": {
+            "successes": 0,
+            "total": 6,
+            "rate": 0.0,
+            "wilson_95": [
+              2.7755575615628914e-17,
+              0.3903342879021653
+            ]
+          },
+          "threshold_correct_all": {
+            "sugar_free": {
+              "successes": 1,
+              "total": 10,
+              "rate": 0.1,
+              "wilson_95": [
+                0.017876213095072896,
+                0.4041500267952385
+              ]
+            },
+            "low_sugar": {
+              "successes": 1,
+              "total": 10,
+              "rate": 0.1,
+              "wilson_95": [
+                0.017876213095072896,
+                0.4041500267952385
+              ]
+            }
+          }
+        },
+        "fat": {
+          "coverage": {
+            "successes": 2,
+            "total": 9,
+            "rate": 0.2222222222222222,
+            "wilson_95": [
+              0.06322510711784671,
+              0.5474110308930111
+            ]
+          },
+          "within_0_5g_all": {
+            "successes": 2,
+            "total": 9,
+            "rate": 0.2222222222222222,
+            "wilson_95": [
+              0.06322510711784671,
+              0.5474110308930111
+            ]
+          },
+          "within_0_5g_given_reading": {
+            "successes": 2,
+            "total": 2,
+            "rate": 1.0,
+            "wilson_95": [
+              0.34238022750665303,
+              1
+            ]
+          },
+          "dual_coverage": {
+            "successes": 2,
+            "total": 7,
+            "rate": 0.2857142857142857,
+            "wilson_95": [
+              0.08221892400405678,
+              0.6410655481673808
+            ]
+          },
+          "dual_within_0_5g": {
+            "successes": 2,
+            "total": 7,
+            "rate": 0.2857142857142857,
+            "wilson_95": [
+              0.08221892400405678,
+              0.6410655481673808
+            ]
+          },
+          "matches_serving_not_mass": {
+            "successes": 0,
+            "total": 7,
+            "rate": 0.0,
+            "wilson_95": [
+              5.551115123125783e-17,
+              0.35433043506668743
+            ]
+          },
+          "threshold_correct_all": {
+            "fat_free": {
+              "successes": 2,
+              "total": 9,
+              "rate": 0.2222222222222222,
+              "wilson_95": [
+                0.06322510711784671,
+                0.5474110308930111
+              ]
+            },
+            "low_fat": {
+              "successes": 2,
+              "total": 9,
+              "rate": 0.2222222222222222,
+              "wilson_95": [
+                0.06322510711784671,
+                0.5474110308930111
+              ]
+            }
+          }
+        }
+      }
+    },
+    "changes_vs_direct": {
+      "sugars": {
+        "qwen_ocr_header": {
+          "direct_incorrect": 4,
+          "direct_correct": 5
+        },
+        "qwen_row_column": {
+          "direct_incorrect": 4,
+          "incorrect_filtered": 4,
+          "direct_correct": 5,
+          "correct_filtered": 4
+        }
+      },
+      "fat": {
+        "qwen_ocr_header": {
+          "direct_correct": 7,
+          "direct_incorrect": 2
+        },
+        "qwen_row_column": {
+          "direct_correct": 7,
+          "correct_filtered": 5,
+          "direct_incorrect": 2,
+          "incorrect_filtered": 2
+        }
+      }
+    },
+    "database_agreement": {
+      "exact_visual_references": 19,
+      "paired_database_and_visual_values": 18,
+      "pairs_within_0_5g": 16,
+      "missing_in_database": 1
+    }
+  }
+}

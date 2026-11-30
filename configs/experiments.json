@@ -1,0 +1,83 @@
+{
+  "official_dataset": {
+    "repository": "openfoodfacts/nutrient-detection-layout",
+    "revision": "7d3245ca596f0c8f41dc740ca0fa5987b1e0fd4d",
+    "test_parquet": "data/download/test-00000-of-00001.parquet",
+    "test_sha256": "b4da7395d741da899349d56a07d95558e404729730d3a97043fe1d5ff0d7863e",
+    "images": 199
+  },
+  "models": {
+    "qwen": {
+      "repository": "mlx-community/Qwen3-VL-2B-Instruct-4bit",
+      "revision": "9c4f5209e57b31f4b9dfba735de3fb983739c9cc",
+      "path": "checkpoints/qwen",
+      "weights_sha256": "4750d95a2162829e127a94e83ac350d498d02070aab216c4687da48804a06ffb",
+      "temperature": 0.0,
+      "max_tokens": 160,
+      "max_image_edge_pixels": 1400,
+      "random_seed": null
+    },
+    "nutrisight": {
+      "repository": "openfoodfacts/nutrition-extractor",
+      "revision": "4c28d479f332339ffc367d9aae66036a4583127c",
+      "path": "checkpoints/nutrisight",
+      "weights_sha256": "3f81a1228baf9eb80cebba31650adbaa161dd31dfa4ca315dc5802150cacc8ca",
+      "max_text_tokens": 512,
+      "random_seed": null
+    }
+  },
+  "layout_training": {
+    "supplement": "data/nutrisight_layout_training.jsonl",
+    "initialization": "fixed zeros",
+    "split": "deterministic product-name hash",
+    "full_batch_steps": 900,
+    "learning_rate": 0.6,
+    "l2": 0.002,
+    "supplement_candidate_weights": [
+      0.1,
+      0.25,
+      0.5,
+      1.0
+    ],
+    "random_seed": null,
+    "dev_floor_grid": [
+      0.3,
+      0.4,
+      0.5,
+      0.6,
+      0.7,
+      0.8
+    ],
+    "dev_margin_grid": [
+      0.025,
+      0.05,
+      0.1,
+      0.15
+    ]
+  },
+  "evaluation": {
+    "numeric_tolerance_g": 0.5,
+    "row_col_horizontal_tolerance": 0.075,
+    "row_col_vertical_minimum": 0.012,
+    "row_col_vertical_height_fraction": 0.55
+  },
+  "cohorts": {
+    "official_prediction_files": [
+      "results/nutrisight_official_test_qwen.json",
+      "results/nutrisight_official_test_nutrisight.json"
+    ],
+    "official_inventory": "data/nutrisight_test_inventory.jsonl",
+    "basis_screen": "data/nutrisight_test_basis_screen.jsonl",
+    "replication": "data/nutrisight_rowcol_replication.jsonl",
+    "replication_visual_audit": "data/nutrisight_rowcol_replication_visual_audit.jsonl",
+    "retail": "data/retail_zh_regression_v2.jsonl"
+  },
+  "claim_baseline_training": {
+    "initialization": "fixed zeros",
+    "full_batch_steps": 600,
+    "learning_rate": 0.35,
+    "l2": 0.001,
+    "ocr_example_weight": 0.25,
+    "random_seed": null
+  }
+}

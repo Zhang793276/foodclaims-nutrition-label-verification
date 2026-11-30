@@ -1,0 +1,10 @@
+cohort,method,scorable,returned,correct,unsupported_mass_outputs
+official_mass_screen,qwen,233,227,144,20
+official_mass_screen,qwen_ocr_header,233,210,132,0
+official_mass_screen,qwen_row_column,233,45,44,0
+replication_database_reference,qwen,107,101,60,
+replication_database_reference,qwen_ocr_header,107,85,53,
+replication_database_reference,qwen_row_column,107,24,20,
+chinese_retail,qwen,11,11,4,3
+chinese_retail,qwen_ocr_header,11,11,4,0
+chinese_retail,qwen_row_column,11,2,2,0

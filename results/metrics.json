@@ -1,0 +1,1104 @@
+{
+  "dataset": {
+    "products": 306,
+    "images_ocr": 302,
+    "images_with_value": 193,
+    "splits": {
+      "train": {
+        "products": 207,
+        "labels": {
+          "refuted": 610,
+          "supported": 210,
+          "insufficient": 8
+        }
+      },
+      "dev": {
+        "products": 43,
+        "labels": {
+          "refuted": 137,
+          "supported": 35
+        }
+      },
+      "test": {
+        "products": 56,
+        "labels": {
+          "refuted": 160,
+          "supported": 62,
+          "insufficient": 2
+        }
+      }
+    }
+  },
+  "dev": {
+    "text": {
+      "n": 172,
+      "accuracy": 0.6337209302325582,
+      "macro_f1": 0.5984138161064374,
+      "coverage": 1.0,
+      "resolved_accuracy": 0.6337209302325582,
+      "per_class": {
+        "supported": {
+          "support": 35,
+          "precision": 0.3372093023255814,
+          "recall": 0.8285714285714286,
+          "f1": 0.4793388429752066
+        },
+        "refuted": {
+          "support": 137,
+          "precision": 0.9302325581395349,
+          "recall": 0.583941605839416,
+          "f1": 0.7174887892376681
+        },
+        "insufficient": {
+          "support": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0
+        }
+      },
+      "confusion": {
+        "supported": {
+          "supported": 29,
+          "refuted": 6,
+          "insufficient": 0
+        },
+        "refuted": {
+          "supported": 57,
+          "refuted": 80,
+          "insufficient": 0
+        },
+        "insufficient": {
+          "supported": 0,
+          "refuted": 0,
+          "insufficient": 0
+        }
+      }
+    },
+    "table": {
+      "n": 172,
+      "accuracy": 1.0,
+      "macro_f1": 1.0,
+      "coverage": 1.0,
+      "resolved_accuracy": 1.0,
+      "per_class": {
+        "supported": {
+          "support": 35,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "refuted": {
+          "support": 137,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "insufficient": {
+          "support": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0
+        }
+      },
+      "confusion": {
+        "supported": {
+          "supported": 35,
+          "refuted": 0,
+          "insufficient": 0
+        },
+        "refuted": {
+          "supported": 0,
+          "refuted": 137,
+          "insufficient": 0
+        },
+        "insufficient": {
+          "supported": 0,
+          "refuted": 0,
+          "insufficient": 0
+        }
+      }
+    },
+    "image": {
+      "n": 172,
+      "accuracy": 0.627906976744186,
+      "macro_f1": 0.7085752756038037,
+      "coverage": 0.6511627906976745,
+      "resolved_accuracy": 0.9642857142857143,
+      "per_class": {
+        "supported": {
+          "support": 35,
+          "precision": 1.0,
+          "recall": 0.45714285714285713,
+          "f1": 0.6274509803921569
+        },
+        "refuted": {
+          "support": 137,
+          "precision": 0.9583333333333334,
+          "recall": 0.6715328467153284,
+          "f1": 0.7896995708154506
+        },
+        "insufficient": {
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0,
+          "f1": 0.0
+        }
+      },
+      "confusion": {
+        "supported": {
+          "supported": 16,
+          "refuted": 4,
+          "insufficient": 15
+        },
+        "refuted": {
+          "supported": 0,
+          "refuted": 92,
+          "insufficient": 45
+        },
+        "insufficient": {
+          "supported": 0,
+          "refuted": 0,
+          "insufficient": 0
+        }
+      }
+    },
+    "fusion": {
+      "n": 172,
+      "accuracy": 1.0,
+      "macro_f1": 1.0,
+      "coverage": 1.0,
+      "resolved_accuracy": 1.0,
+      "per_class": {
+        "supported": {
+          "support": 35,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "refuted": {
+          "support": 137,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "insufficient": {
+          "support": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0
+        }
+      },
+      "confusion": {
+        "supported": {
+          "supported": 35,
+          "refuted": 0,
+          "insufficient": 0
+        },
+        "refuted": {
+          "supported": 0,
+          "refuted": 137,
+          "insufficient": 0
+        },
+        "insufficient": {
+          "supported": 0,
+          "refuted": 0,
+          "insufficient": 0
+        }
+      }
+    },
+    "rule_table": {
+      "n": 172,
+      "accuracy": 1.0,
+      "macro_f1": 1.0,
+      "coverage": 1.0,
+      "resolved_accuracy": 1.0,
+      "per_class": {
+        "supported": {
+          "support": 35,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "refuted": {
+          "support": 137,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "insufficient": {
+          "support": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0
+        }
+      },
+      "confusion": {
+        "supported": {
+          "supported": 35,
+          "refuted": 0,
+          "insufficient": 0
+        },
+        "refuted": {
+          "supported": 0,
+          "refuted": 137,
+          "insufficient": 0
+        },
+        "insufficient": {
+          "supported": 0,
+          "refuted": 0,
+          "insufficient": 0
+        }
+      }
+    },
+    "rule_fusion": {
+      "n": 172,
+      "accuracy": 1.0,
+      "macro_f1": 1.0,
+      "coverage": 1.0,
+      "resolved_accuracy": 1.0,
+      "per_class": {
+        "supported": {
+          "support": 35,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "refuted": {
+          "support": 137,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "insufficient": {
+          "support": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0
+        }
+      },
+      "confusion": {
+        "supported": {
+          "supported": 35,
+          "refuted": 0,
+          "insufficient": 0
+        },
+        "refuted": {
+          "supported": 0,
+          "refuted": 137,
+          "insufficient": 0
+        },
+        "insufficient": {
+          "supported": 0,
+          "refuted": 0,
+          "insufficient": 0
+        }
+      }
+    }
+  },
+  "test": {
+    "text": {
+      "n": 224,
+      "accuracy": 0.59375,
+      "macro_f1": 0.3839587559161595,
+      "coverage": 1.0,
+      "resolved_accuracy": 0.59375,
+      "per_class": {
+        "supported": {
+          "support": 62,
+          "precision": 0.375,
+          "recall": 0.6774193548387096,
+          "f1": 0.4827586206896552
+        },
+        "refuted": {
+          "support": 160,
+          "precision": 0.8125,
+          "recall": 0.56875,
+          "f1": 0.6691176470588235
+        },
+        "insufficient": {
+          "support": 2,
+          "precision": 0,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      },
+      "confusion": {
+        "supported": {
+          "supported": 42,
+          "refuted": 20,
+          "insufficient": 0
+        },
+        "refuted": {
+          "supported": 69,
+          "refuted": 91,
+          "insufficient": 0
+        },
+        "insufficient": {
+          "supported": 1,
+          "refuted": 1,
+          "insufficient": 0
+        }
+      }
+    },
+    "table": {
+      "n": 224,
+      "accuracy": 1.0,
+      "macro_f1": 1.0,
+      "coverage": 0.9910714285714286,
+      "resolved_accuracy": 1.0,
+      "per_class": {
+        "supported": {
+          "support": 62,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "refuted": {
+          "support": 160,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "insufficient": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        }
+      },
+      "confusion": {
+        "supported": {
+          "supported": 62,
+          "refuted": 0,
+          "insufficient": 0
+        },
+        "refuted": {
+          "supported": 0,
+          "refuted": 160,
+          "insufficient": 0
+        },
+        "insufficient": {
+          "supported": 0,
+          "refuted": 0,
+          "insufficient": 2
+        }
+      }
+    },
+    "image": {
+      "n": 224,
+      "accuracy": 0.45089285714285715,
+      "macro_f1": 0.4056311982840756,
+      "coverage": 0.45535714285714285,
+      "resolved_accuracy": 0.9705882352941176,
+      "per_class": {
+        "supported": {
+          "support": 62,
+          "precision": 0.96,
+          "recall": 0.3870967741935484,
+          "f1": 0.5517241379310345
+        },
+        "refuted": {
+          "support": 160,
+          "precision": 0.974025974025974,
+          "recall": 0.46875,
+          "f1": 0.6329113924050633
+        },
+        "insufficient": {
+          "support": 2,
+          "precision": 0.01639344262295082,
+          "recall": 1.0,
+          "f1": 0.03225806451612903
+        }
+      },
+      "confusion": {
+        "supported": {
+          "supported": 24,
+          "refuted": 2,
+          "insufficient": 36
+        },
+        "refuted": {
+          "supported": 1,
+          "refuted": 75,
+          "insufficient": 84
+        },
+        "insufficient": {
+          "supported": 0,
+          "refuted": 0,
+          "insufficient": 2
+        }
+      }
+    },
+    "fusion": {
+      "n": 224,
+      "accuracy": 1.0,
+      "macro_f1": 1.0,
+      "coverage": 0.9910714285714286,
+      "resolved_accuracy": 1.0,
+      "per_class": {
+        "supported": {
+          "support": 62,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "refuted": {
+          "support": 160,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "insufficient": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        }
+      },
+      "confusion": {
+        "supported": {
+          "supported": 62,
+          "refuted": 0,
+          "insufficient": 0
+        },
+        "refuted": {
+          "supported": 0,
+          "refuted": 160,
+          "insufficient": 0
+        },
+        "insufficient": {
+          "supported": 0,
+          "refuted": 0,
+          "insufficient": 2
+        }
+      }
+    },
+    "rule_table": {
+      "n": 224,
+      "accuracy": 1.0,
+      "macro_f1": 1.0,
+      "coverage": 0.9910714285714286,
+      "resolved_accuracy": 1.0,
+      "per_class": {
+        "supported": {
+          "support": 62,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "refuted": {
+          "support": 160,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "insufficient": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        }
+      },
+      "confusion": {
+        "supported": {
+          "supported": 62,
+          "refuted": 0,
+          "insufficient": 0
+        },
+        "refuted": {
+          "supported": 0,
+          "refuted": 160,
+          "insufficient": 0
+        },
+        "insufficient": {
+          "supported": 0,
+          "refuted": 0,
+          "insufficient": 2
+        }
+      }
+    },
+    "rule_fusion": {
+      "n": 224,
+      "accuracy": 1.0,
+      "macro_f1": 1.0,
+      "coverage": 0.9910714285714286,
+      "resolved_accuracy": 1.0,
+      "per_class": {
+        "supported": {
+          "support": 62,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "refuted": {
+          "support": 160,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "insufficient": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        }
+      },
+      "confusion": {
+        "supported": {
+          "supported": 62,
+          "refuted": 0,
+          "insufficient": 0
+        },
+        "refuted": {
+          "supported": 0,
+          "refuted": 160,
+          "insufficient": 0
+        },
+        "insufficient": {
+          "supported": 0,
+          "refuted": 0,
+          "insufficient": 2
+        }
+      }
+    }
+  },
+  "test_half_masked_table": {
+    "text": {
+      "n": 222,
+      "accuracy": 0.5990990990990991,
+      "macro_f1": 0.5785679244075678,
+      "coverage": 1.0,
+      "resolved_accuracy": 0.5990990990990991,
+      "per_class": {
+        "supported": {
+          "support": 62,
+          "precision": 0.3783783783783784,
+          "recall": 0.6774193548387096,
+          "f1": 0.48554913294797686
+        },
+        "refuted": {
+          "support": 160,
+          "precision": 0.8198198198198198,
+          "recall": 0.56875,
+          "f1": 0.6715867158671587
+        },
+        "insufficient": {
+          "support": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0
+        }
+      },
+      "confusion": {
+        "supported": {
+          "supported": 42,
+          "refuted": 20,
+          "insufficient": 0
+        },
+        "refuted": {
+          "supported": 69,
+          "refuted": 91,
+          "insufficient": 0
+        },
+        "insufficient": {
+          "supported": 0,
+          "refuted": 0,
+          "insufficient": 0
+        }
+      }
+    },
+    "table": {
+      "n": 222,
+      "accuracy": 0.36936936936936937,
+      "macro_f1": 0.5591847400052261,
+      "coverage": 0.36936936936936937,
+      "resolved_accuracy": 1.0,
+      "per_class": {
+        "supported": {
+          "support": 62,
+          "precision": 1.0,
+          "recall": 0.43548387096774194,
+          "f1": 0.6067415730337079
+        },
+        "refuted": {
+          "support": 160,
+          "precision": 1.0,
+          "recall": 0.34375,
+          "f1": 0.5116279069767442
+        },
+        "insufficient": {
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0,
+          "f1": 0.0
+        }
+      },
+      "confusion": {
+        "supported": {
+          "supported": 27,
+          "refuted": 0,
+          "insufficient": 35
+        },
+        "refuted": {
+          "supported": 0,
+          "refuted": 55,
+          "insufficient": 105
+        },
+        "insufficient": {
+          "supported": 0,
+          "refuted": 0,
+          "insufficient": 0
+        }
+      }
+    },
+    "image": {
+      "n": 222,
+      "accuracy": 0.44594594594594594,
+      "macro_f1": 0.5923177651680489,
+      "coverage": 0.4594594594594595,
+      "resolved_accuracy": 0.9705882352941176,
+      "per_class": {
+        "supported": {
+          "support": 62,
+          "precision": 0.96,
+          "recall": 0.3870967741935484,
+          "f1": 0.5517241379310345
+        },
+        "refuted": {
+          "support": 160,
+          "precision": 0.974025974025974,
+          "recall": 0.46875,
+          "f1": 0.6329113924050633
+        },
+        "insufficient": {
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0,
+          "f1": 0.0
+        }
+      },
+      "confusion": {
+        "supported": {
+          "supported": 24,
+          "refuted": 2,
+          "insufficient": 36
+        },
+        "refuted": {
+          "supported": 1,
+          "refuted": 75,
+          "insufficient": 84
+        },
+        "insufficient": {
+          "supported": 0,
+          "refuted": 0,
+          "insufficient": 0
+        }
+      }
+    },
+    "fusion": {
+      "n": 222,
+      "accuracy": 0.6666666666666666,
+      "macro_f1": 0.8068181818181819,
+      "coverage": 0.6756756756756757,
+      "resolved_accuracy": 0.9866666666666667,
+      "per_class": {
+        "supported": {
+          "support": 62,
+          "precision": 0.9782608695652174,
+          "recall": 0.7258064516129032,
+          "f1": 0.8333333333333334
+        },
+        "refuted": {
+          "support": 160,
+          "precision": 0.9903846153846154,
+          "recall": 0.64375,
+          "f1": 0.7803030303030303
+        },
+        "insufficient": {
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0,
+          "f1": 0.0
+        }
+      },
+      "confusion": {
+        "supported": {
+          "supported": 45,
+          "refuted": 1,
+          "insufficient": 16
+        },
+        "refuted": {
+          "supported": 1,
+          "refuted": 103,
+          "insufficient": 56
+        },
+        "insufficient": {
+          "supported": 0,
+          "refuted": 0,
+          "insufficient": 0
+        }
+      }
+    },
+    "rule_table": {
+      "n": 222,
+      "accuracy": 0.36936936936936937,
+      "macro_f1": 0.5591847400052261,
+      "coverage": 0.36936936936936937,
+      "resolved_accuracy": 1.0,
+      "per_class": {
+        "supported": {
+          "support": 62,
+          "precision": 1.0,
+          "recall": 0.43548387096774194,
+          "f1": 0.6067415730337079
+        },
+        "refuted": {
+          "support": 160,
+          "precision": 1.0,
+          "recall": 0.34375,
+          "f1": 0.5116279069767442
+        },
+        "insufficient": {
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0,
+          "f1": 0.0
+        }
+      },
+      "confusion": {
+        "supported": {
+          "supported": 27,
+          "refuted": 0,
+          "insufficient": 35
+        },
+        "refuted": {
+          "supported": 0,
+          "refuted": 55,
+          "insufficient": 105
+        },
+        "insufficient": {
+          "supported": 0,
+          "refuted": 0,
+          "insufficient": 0
+        }
+      }
+    },
+    "rule_fusion": {
+      "n": 222,
+      "accuracy": 0.6666666666666666,
+      "macro_f1": 0.8068181818181819,
+      "coverage": 0.6756756756756757,
+      "resolved_accuracy": 0.9866666666666667,
+      "per_class": {
+        "supported": {
+          "support": 62,
+          "precision": 0.9782608695652174,
+          "recall": 0.7258064516129032,
+          "f1": 0.8333333333333334
+        },
+        "refuted": {
+          "support": 160,
+          "precision": 0.9903846153846154,
+          "recall": 0.64375,
+          "f1": 0.7803030303030303
+        },
+        "insufficient": {
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0,
+          "f1": 0.0
+        }
+      },
+      "confusion": {
+        "supported": {
+          "supported": 45,
+          "refuted": 1,
+          "insufficient": 16
+        },
+        "refuted": {
+          "supported": 1,
+          "refuted": 103,
+          "insufficient": 56
+        },
+        "insufficient": {
+          "supported": 0,
+          "refuted": 0,
+          "insufficient": 0
+        }
+      }
+    }
+  },
+  "test_half_masked_products": 35,
+  "test_masked_table": {
+    "text": {
+      "n": 222,
+      "accuracy": 0.5990990990990991,
+      "macro_f1": 0.5785679244075678,
+      "coverage": 1.0,
+      "resolved_accuracy": 0.5990990990990991,
+      "per_class": {
+        "supported": {
+          "support": 62,
+          "precision": 0.3783783783783784,
+          "recall": 0.6774193548387096,
+          "f1": 0.48554913294797686
+        },
+        "refuted": {
+          "support": 160,
+          "precision": 0.8198198198198198,
+          "recall": 0.56875,
+          "f1": 0.6715867158671587
+        },
+        "insufficient": {
+          "support": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0
+        }
+      },
+      "confusion": {
+        "supported": {
+          "supported": 42,
+          "refuted": 20,
+          "insufficient": 0
+        },
+        "refuted": {
+          "supported": 69,
+          "refuted": 91,
+          "insufficient": 0
+        },
+        "insufficient": {
+          "supported": 0,
+          "refuted": 0,
+          "insufficient": 0
+        }
+      }
+    },
+    "table": {
+      "n": 222,
+      "accuracy": 0.0,
+      "macro_f1": 0.0,
+      "coverage": 0.0,
+      "resolved_accuracy": null,
+      "per_class": {
+        "supported": {
+          "support": 62,
+          "precision": 0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "refuted": {
+          "support": 160,
+          "precision": 0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "insufficient": {
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0,
+          "f1": 0.0
+        }
+      },
+      "confusion": {
+        "supported": {
+          "supported": 0,
+          "refuted": 0,
+          "insufficient": 62
+        },
+        "refuted": {
+          "supported": 0,
+          "refuted": 0,
+          "insufficient": 160
+        },
+        "insufficient": {
+          "supported": 0,
+          "refuted": 0,
+          "insufficient": 0
+        }
+      }
+    },
+    "image": {
+      "n": 222,
+      "accuracy": 0.44594594594594594,
+      "macro_f1": 0.5923177651680489,
+      "coverage": 0.4594594594594595,
+      "resolved_accuracy": 0.9705882352941176,
+      "per_class": {
+        "supported": {
+          "support": 62,
+          "precision": 0.96,
+          "recall": 0.3870967741935484,
+          "f1": 0.5517241379310345
+        },
+        "refuted": {
+          "support": 160,
+          "precision": 0.974025974025974,
+          "recall": 0.46875,
+          "f1": 0.6329113924050633
+        },
+        "insufficient": {
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0,
+          "f1": 0.0
+        }
+      },
+      "confusion": {
+        "supported": {
+          "supported": 24,
+          "refuted": 2,
+          "insufficient": 36
+        },
+        "refuted": {
+          "supported": 1,
+          "refuted": 75,
+          "insufficient": 84
+        },
+        "insufficient": {
+          "supported": 0,
+          "refuted": 0,
+          "insufficient": 0
+        }
+      }
+    },
+    "fusion": {
+      "n": 222,
+      "accuracy": 0.44594594594594594,
+      "macro_f1": 0.5923177651680489,
+      "coverage": 0.4594594594594595,
+      "resolved_accuracy": 0.9705882352941176,
+      "per_class": {
+        "supported": {
+          "support": 62,
+          "precision": 0.96,
+          "recall": 0.3870967741935484,
+          "f1": 0.5517241379310345
+        },
+        "refuted": {
+          "support": 160,
+          "precision": 0.974025974025974,
+          "recall": 0.46875,
+          "f1": 0.6329113924050633
+        },
+        "insufficient": {
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0,
+          "f1": 0.0
+        }
+      },
+      "confusion": {
+        "supported": {
+          "supported": 24,
+          "refuted": 2,
+          "insufficient": 36
+        },
+        "refuted": {
+          "supported": 1,
+          "refuted": 75,
+          "insufficient": 84
+        },
+        "insufficient": {
+          "supported": 0,
+          "refuted": 0,
+          "insufficient": 0
+        }
+      }
+    },
+    "rule_table": {
+      "n": 222,
+      "accuracy": 0.0,
+      "macro_f1": 0.0,
+      "coverage": 0.0,
+      "resolved_accuracy": null,
+      "per_class": {
+        "supported": {
+          "support": 62,
+          "precision": 0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "refuted": {
+          "support": 160,
+          "precision": 0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "insufficient": {
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0,
+          "f1": 0.0
+        }
+      },
+      "confusion": {
+        "supported": {
+          "supported": 0,
+          "refuted": 0,
+          "insufficient": 62
+        },
+        "refuted": {
+          "supported": 0,
+          "refuted": 0,
+          "insufficient": 160
+        },
+        "insufficient": {
+          "supported": 0,
+          "refuted": 0,
+          "insufficient": 0
+        }
+      }
+    },
+    "rule_fusion": {
+      "n": 222,
+      "accuracy": 0.44594594594594594,
+      "macro_f1": 0.5923177651680489,
+      "coverage": 0.4594594594594595,
+      "resolved_accuracy": 0.9705882352941176,
+      "per_class": {
+        "supported": {
+          "support": 62,
+          "precision": 0.96,
+          "recall": 0.3870967741935484,
+          "f1": 0.5517241379310345
+        },
+        "refuted": {
+          "support": 160,
+          "precision": 0.974025974025974,
+          "recall": 0.46875,
+          "f1": 0.6329113924050633
+        },
+        "insufficient": {
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0,
+          "f1": 0.0
+        }
+      },
+      "confusion": {
+        "supported": {
+          "supported": 24,
+          "refuted": 2,
+          "insufficient": 36
+        },
+        "refuted": {
+          "supported": 1,
+          "refuted": 75,
+          "insufficient": 84
+        },
+        "insufficient": {
+          "supported": 0,
+          "refuted": 0,
+          "insufficient": 0
+        }
+      }
+    }
+  },
+  "test_ocr_paired": {
+    "claims": 102,
+    "product_nutrients": 51,
+    "products": 33,
+    "within_0_5g": 0.803921568627451,
+    "mean_absolute_error_g_per_100g": 1.9098039215686275
+  }
+}

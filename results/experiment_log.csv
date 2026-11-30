@@ -1,0 +1,8 @@
+run_id,phase,cohort,method,runtime,configuration,artifact,status
+E01,training,local product splits,lightweight baseline,CPU,deterministic native Python,metrics.json,completed
+E02,training,local plus official train,layout ranker,CPU,900 steps and dev-only calibration,layout_evaluation_expanded.json,completed
+E03,diagnostic,Chinese pilot,Qwen strict JSON,Apple MLX,initial strict decoding with format-related abstention,public_baseline_qwen_strict_json.json,completed weaker run
+E04,inference,NutriSight official test,NutriSight,Apple CPU,official OCR and pinned weights,nutrisight_official_test_nutrisight.json,completed
+E05,inference,NutriSight official test,Qwen direct and header,Apple MLX,temperature zero and saved response reparsing,nutrisight_official_test_qwen.json,completed
+E06,ablation,official test and local product holdout,Qwen row-column,Apple MLX and CPU OCR checks,fixed row and column tolerances,nutrisight_rowcol_comparison.json,completed with coverage loss
+E07,replication,Chinese retail development,Qwen three settings,Apple MLX and Apple Vision OCR,11 core and 3 basis challenges,nutrition_cross_source_retail_results.json,completed

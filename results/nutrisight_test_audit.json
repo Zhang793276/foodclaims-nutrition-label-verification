@@ -1,0 +1,128 @@
+{
+  "dataset": "openfoodfacts/nutrient-detection-layout",
+  "source_revision": "7d3245ca596f0c8f41dc740ca0fa5987b1e0fd4d",
+  "official_train_rows": 2884,
+  "official_train_unique_barcodes": 2884,
+  "official_test_rows": 199,
+  "official_test_unique_barcodes": 199,
+  "official_test_no_nutrition_table": 0,
+  "official_train_test_barcode_overlap": [],
+  "official_train_test_image_url_overlap": [],
+  "local_catalog_test_barcode_overlap": [],
+  "official_test_with_tables": {
+    "images": 199,
+    "products": 199,
+    "sugars": {
+      "mass_tag_present": 184,
+      "serving_tag_present": 70,
+      "both_tags_present": 60,
+      "mass_exact": 149,
+      "serving_exact": 62,
+      "serving_exact_mass_unlabeled": 9,
+      "dual_exact": 50,
+      "dual_different": 47,
+      "threshold_flip_if_columns_swapped": {
+        "sugar_free": 5,
+        "low_sugar": 8
+      },
+      "mass_status": {
+        "non_exact_or_unparsed": 33,
+        "exact": 149,
+        "unlabeled": 15,
+        "outside_range": 2
+      },
+      "serving_status": {
+        "unlabeled": 129,
+        "exact": 62,
+        "non_exact_or_unparsed": 8
+      }
+    },
+    "fat": {
+      "mass_tag_present": 187,
+      "serving_tag_present": 70,
+      "both_tags_present": 59,
+      "mass_exact": 158,
+      "serving_exact": 65,
+      "serving_exact_mass_unlabeled": 10,
+      "dual_exact": 50,
+      "dual_different": 48,
+      "threshold_flip_if_columns_swapped": {
+        "fat_free": 4,
+        "low_fat": 10
+      },
+      "mass_status": {
+        "exact": 158,
+        "unlabeled": 12,
+        "non_exact_or_unparsed": 27,
+        "conflicting_values": 1,
+        "outside_range": 1
+      },
+      "serving_status": {
+        "unlabeled": 129,
+        "exact": 65,
+        "non_exact_or_unparsed": 5
+      }
+    },
+    "both_nutrients_exact_100g": 130,
+    "either_nutrient_exact_100g": 177,
+    "either_nutrient_dual_exact": 57
+  },
+  "test_with_tables_after_barcode_and_url_exclusions": {
+    "images": 199,
+    "products": 199,
+    "sugars": {
+      "mass_tag_present": 184,
+      "serving_tag_present": 70,
+      "both_tags_present": 60,
+      "mass_exact": 149,
+      "serving_exact": 62,
+      "serving_exact_mass_unlabeled": 9,
+      "dual_exact": 50,
+      "dual_different": 47,
+      "threshold_flip_if_columns_swapped": {
+        "sugar_free": 5,
+        "low_sugar": 8
+      },
+      "mass_status": {
+        "non_exact_or_unparsed": 33,
+        "exact": 149,
+        "unlabeled": 15,
+        "outside_range": 2
+      },
+      "serving_status": {
+        "unlabeled": 129,
+        "exact": 62,
+        "non_exact_or_unparsed": 8
+      }
+    },
+    "fat": {
+      "mass_tag_present": 187,
+      "serving_tag_present": 70,
+      "both_tags_present": 59,
+      "mass_exact": 158,
+      "serving_exact": 65,
+      "serving_exact_mass_unlabeled": 10,
+      "dual_exact": 50,
+      "dual_different": 48,
+      "threshold_flip_if_columns_swapped": {
+        "fat_free": 4,
+        "low_fat": 10
+      },
+      "mass_status": {
+        "exact": 158,
+        "unlabeled": 12,
+        "non_exact_or_unparsed": 27,
+        "conflicting_values": 1,
+        "outside_range": 1
+      },
+      "serving_status": {
+        "unlabeled": 129,
+        "exact": 65,
+        "non_exact_or_unparsed": 5
+      }
+    },
+    "both_nutrients_exact_100g": 130,
+    "either_nutrient_exact_100g": 177,
+    "either_nutrient_dual_exact": 57
+  }
+}

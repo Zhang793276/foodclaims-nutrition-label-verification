@@ -1,0 +1,1601 @@
+{
+  "cohort": "chinese_retail_development_regression",
+  "manifest_sha256": "c8e79b677161da74f7842f83128a9545d2cfb2a40a77046b94b225637008ee97",
+  "gate_code_sha256": "4712722f60bc65ea224274ff4a90877459a4abc8b98036204eae2d785b7e0ab1",
+  "qwen_model": [
+    "mlx-community/Qwen3-VL-2B-Instruct-4bit",
+    "9c4f5209e57b31f4b9dfba735de3fb983739c9cc"
+  ],
+  "qwen_weight_sha256": "4750d95a2162829e127a94e83ac350d498d02070aab216c4687da48804a06ffb",
+  "qwen_prompt": "Read this nutrition label, in whatever language it is printed. Extract total sugars and total fat in grams from an explicit per 100 g column. Use only per 100 g, never per serving or per 100 ml. Distinguish sugars from carbohydrates, added sugars, and polyols, and total fat from saturated fat. Leave a value null if its row, unit, or column is uncertain. Do not convert or estimate. Return one JSON object of the form {\"sugars\":{\"value\":null,\"unit\":null,\"basis\":null},\"fat\":{\"value\":null,\"unit\":null,\"basis\":null}}. For a readable amount set the value to a number, unit to \"g\" and basis to \"100g\".",
+  "header_normalization": "Map Chinese gram spellings to g for header matching only.",
+  "metrics": {
+    "qwen": {
+      "core": 11,
+      "readings": 11,
+      "accurate_readings": 4,
+      "correct_verdicts": 8,
+      "jointly_correct": 4,
+      "basis_challenges": 3,
+      "unsupported_mass_readings": 3,
+      "by_nutrient": {
+        "sugars": {
+          "coverage": {
+            "successes": 10,
+            "total": 10,
+            "rate": 1.0,
+            "wilson_95": [
+              0.7224672001371107,
+              0.9999999999999999
+            ]
+          },
+          "within_0_5g_all": {
+            "successes": 4,
+            "total": 10,
+            "rate": 0.4,
+            "wilson_95": [
+              0.16818032970623614,
+              0.6873262302663417
+            ]
+          },
+          "within_0_5g_given_reading": {
+            "successes": 4,
+            "total": 10,
+            "rate": 0.4,
+            "wilson_95": [
+              0.16818032970623614,
+              0.6873262302663417
+            ]
+          },
+          "dual_coverage": {
+            "successes": 0,
+            "total": 0,
+            "rate": null,
+            "wilson_95": null
+          },
+          "dual_within_0_5g": {
+            "successes": 0,
+            "total": 0,
+            "rate": null,
+            "wilson_95": null
+          },
+          "matches_serving_not_mass": {
+            "successes": 0,
+            "total": 0,
+            "rate": null,
+            "wilson_95": null
+          },
+          "threshold_correct_all": {
+            "sugar_free": {
+              "successes": 8,
+              "total": 10,
+              "rate": 0.8,
+              "wilson_95": [
+                0.49016247153664183,
+                0.9433178485456247
+              ]
+            },
+            "low_sugar": {
+              "successes": 6,
+              "total": 10,
+              "rate": 0.6,
+              "wilson_95": [
+                0.31267376973365824,
+                0.8318196702937638
+              ]
+            }
+          }
+        },
+        "fat": {
+          "coverage": {
+            "successes": 1,
+            "total": 1,
+            "rate": 1.0,
+            "wilson_95": [
+              0.20654931437723745,
+              1
+            ]
+          },
+          "within_0_5g_all": {
+            "successes": 0,
+            "total": 1,
+            "rate": 0.0,
+            "wilson_95": [
+              0,
+              0.7934506856227626
+            ]
+          },
+          "within_0_5g_given_reading": {
+            "successes": 0,
+            "total": 1,
+            "rate": 0.0,
+            "wilson_95": [
+              0,
+              0.7934506856227626
+            ]
+          },
+          "dual_coverage": {
+            "successes": 0,
+            "total": 0,
+            "rate": null,
+            "wilson_95": null
+          },
+          "dual_within_0_5g": {
+            "successes": 0,
+            "total": 0,
+            "rate": null,
+            "wilson_95": null
+          },
+          "matches_serving_not_mass": {
+            "successes": 0,
+            "total": 0,
+            "rate": null,
+            "wilson_95": null
+          },
+          "threshold_correct_all": {
+            "fat_free": {
+              "successes": 1,
+              "total": 1,
+              "rate": 1.0,
+              "wilson_95": [
+                0.20654931437723745,
+                1
+              ]
+            },
+            "low_fat": {
+              "successes": 1,
+              "total": 1,
+              "rate": 1.0,
+              "wilson_95": [
+                0.20654931437723745,
+                1
+              ]
+            }
+          }
+        }
+      }
+    },
+    "qwen_ocr_header": {
+      "core": 11,
+      "readings": 11,
+      "accurate_readings": 4,
+      "correct_verdicts": 8,
+      "jointly_correct": 4,
+      "basis_challenges": 3,
+      "unsupported_mass_readings": 0,
+      "by_nutrient": {
+        "sugars": {
+          "coverage": {
+            "successes": 10,
+            "total": 10,
+            "rate": 1.0,
+            "wilson_95": [
+              0.7224672001371107,
+              0.9999999999999999
+            ]
+          },
+          "within_0_5g_all": {
+            "successes": 4,
+            "total": 10,
+            "rate": 0.4,
+            "wilson_95": [
+              0.16818032970623614,
+              0.6873262302663417
+            ]
+          },
+          "within_0_5g_given_reading": {
+            "successes": 4,
+            "total": 10,
+            "rate": 0.4,
+            "wilson_95": [
+              0.16818032970623614,
+              0.6873262302663417
+            ]
+          },
+          "dual_coverage": {
+            "successes": 0,
+            "total": 0,
+            "rate": null,
+            "wilson_95": null
+          },
+          "dual_within_0_5g": {
+            "successes": 0,
+            "total": 0,
+            "rate": null,
+            "wilson_95": null
+          },
+          "matches_serving_not_mass": {
+            "successes": 0,
+            "total": 0,
+            "rate": null,
+            "wilson_95": null
+          },
+          "threshold_correct_all": {
+            "sugar_free": {
+              "successes": 8,
+              "total": 10,
+              "rate": 0.8,
+              "wilson_95": [
+                0.49016247153664183,
+                0.9433178485456247
+              ]
+            },
+            "low_sugar": {
+              "successes": 6,
+              "total": 10,
+              "rate": 0.6,
+              "wilson_95": [
+                0.31267376973365824,
+                0.8318196702937638
+              ]
+            }
+          }
+        },
+        "fat": {
+          "coverage": {
+            "successes": 1,
+            "total": 1,
+            "rate": 1.0,
+            "wilson_95": [
+              0.20654931437723745,
+              1
+            ]
+          },
+          "within_0_5g_all": {
+            "successes": 0,
+            "total": 1,
+            "rate": 0.0,
+            "wilson_95": [
+              0,
+              0.7934506856227626
+            ]
+          },
+          "within_0_5g_given_reading": {
+            "successes": 0,
+            "total": 1,
+            "rate": 0.0,
+            "wilson_95": [
+              0,
+              0.7934506856227626
+            ]
+          },
+          "dual_coverage": {
+            "successes": 0,
+            "total": 0,
+            "rate": null,
+            "wilson_95": null
+          },
+          "dual_within_0_5g": {
+            "successes": 0,
+            "total": 0,
+            "rate": null,
+            "wilson_95": null
+          },
+          "matches_serving_not_mass": {
+            "successes": 0,
+            "total": 0,
+            "rate": null,
+            "wilson_95": null
+          },
+          "threshold_correct_all": {
+            "fat_free": {
+              "successes": 1,
+              "total": 1,
+              "rate": 1.0,
+              "wilson_95": [
+                0.20654931437723745,
+                1
+              ]
+            },
+            "low_fat": {
+              "successes": 1,
+              "total": 1,
+              "rate": 1.0,
+              "wilson_95": [
+                0.20654931437723745,
+                1
+              ]
+            }
+          }
+        }
+      }
+    },
+    "qwen_row_column": {
+      "core": 11,
+      "readings": 2,
+      "accurate_readings": 2,
+      "correct_verdicts": 2,
+      "jointly_correct": 2,
+      "basis_challenges": 3,
+      "unsupported_mass_readings": 0,
+      "by_nutrient": {
+        "sugars": {
+          "coverage": {
+            "successes": 2,
+            "total": 10,
+            "rate": 0.2,
+            "wilson_95": [
+              0.05668215145437519,
+              0.5098375284633583
+            ]
+          },
+          "within_0_5g_all": {
+            "successes": 2,
+            "total": 10,
+            "rate": 0.2,
+            "wilson_95": [
+              0.05668215145437519,
+              0.5098375284633583
+            ]
+          },
+          "within_0_5g_given_reading": {
+            "successes": 2,
+            "total": 2,
+            "rate": 1.0,
+            "wilson_95": [
+              0.34238022750665303,
+              1
+            ]
+          },
+          "dual_coverage": {
+            "successes": 0,
+            "total": 0,
+            "rate": null,
+            "wilson_95": null
+          },
+          "dual_within_0_5g": {
+            "successes": 0,
+            "total": 0,
+            "rate": null,
+            "wilson_95": null
+          },
+          "matches_serving_not_mass": {
+            "successes": 0,
+            "total": 0,
+            "rate": null,
+            "wilson_95": null
+          },
+          "threshold_correct_all": {
+            "sugar_free": {
+              "successes": 2,
+              "total": 10,
+              "rate": 0.2,
+              "wilson_95": [
+                0.05668215145437519,
+                0.5098375284633583
+              ]
+            },
+            "low_sugar": {
+              "successes": 2,
+              "total": 10,
+              "rate": 0.2,
+              "wilson_95": [
+                0.05668215145437519,
+                0.5098375284633583
+              ]
+            }
+          }
+        },
+        "fat": {
+          "coverage": {
+            "successes": 0,
+            "total": 1,
+            "rate": 0.0,
+            "wilson_95": [
+              0,
+              0.7934506856227626
+            ]
+          },
+          "within_0_5g_all": {
+            "successes": 0,
+            "total": 1,
+            "rate": 0.0,
+            "wilson_95": [
+              0,
+              0.7934506856227626
+            ]
+          },
+          "within_0_5g_given_reading": {
+            "successes": 0,
+            "total": 0,
+            "rate": null,
+            "wilson_95": null
+          },
+          "dual_coverage": {
+            "successes": 0,
+            "total": 0,
+            "rate": null,
+            "wilson_95": null
+          },
+          "dual_within_0_5g": {
+            "successes": 0,
+            "total": 0,
+            "rate": null,
+            "wilson_95": null
+          },
+          "matches_serving_not_mass": {
+            "successes": 0,
+            "total": 0,
+            "rate": null,
+            "wilson_95": null
+          },
+          "threshold_correct_all": {
+            "fat_free": {
+              "successes": 0,
+              "total": 1,
+              "rate": 0.0,
+              "wilson_95": [
+                0,
+                0.7934506856227626
+              ]
+            },
+            "low_fat": {
+              "successes": 0,
+              "total": 1,
+              "rate": 0.0,
+              "wilson_95": [
+                0,
+                0.7934506856227626
+              ]
+            }
+          }
+        }
+      }
+    }
+  },
+  "changes_vs_direct": {
+    "sugars": {
+      "qwen_ocr_header": {
+        "direct_correct": 4,
+        "direct_incorrect": 6
+      },
+      "qwen_row_column": {
+        "direct_correct": 4,
+        "correct_filtered": 2,
+        "direct_incorrect": 6,
+        "incorrect_filtered": 6
+      }
+    },
+    "fat": {
+      "qwen_ocr_header": {
+        "direct_incorrect": 1
+      },
+      "qwen_row_column": {
+        "direct_incorrect": 1,
+        "incorrect_filtered": 1
+      }
+    }
+  },
+  "rows": [
+    {
+      "pair_id": "pxmart-160467",
+      "listing_id": "pxmart:160467",
+      "product": "Carman’s 覆盆莓椰子穀脆脆",
+      "claim_excerpt": "低糖覆盆莓椰子穀脆脆",
+      "claim_type": "low_sugar",
+      "nutrient": "sugars",
+      "printed_value_g": 4.8,
+      "basis": "per_100g",
+      "subset": "core",
+      "source_url": "https://pxbox.es.pxmart.com.tw/product/160467",
+      "image_url": "https://img.pchome.com.tw/cs/items/DBAHFXA900HL6XK/i010007_1718852395.jpg",
+      "image": "data/external_photos/pxmart-160467.jpg",
+      "image_sha256": "ef1fcc572cc97f83141e69a8b4d2d152b0902fca769d0f92a75aae030b4f4f64",
+      "checked_date": "2026-11-23",
+      "evidence_type": "listing_label_graphic",
+      "annotation_method": "visual_transcription",
+      "expected": "supported",
+      "values_g": {
+        "SUGARS_100G": 4.8,
+        "SUGARS_SERVING": null,
+        "FAT_100G": null,
+        "FAT_SERVING": null
+      },
+      "predictions": {
+        "qwen": {
+          "values": {
+            "sugars": 4.8,
+            "fat": 4.6
+          },
+          "reasons": {
+            "sugars": null,
+            "fat": null
+          },
+          "response": "```json\n{\n  \"sugars\": {\n    \"value\": \"4.8\",\n    \"unit\": \"g\",\n    \"basis\": \"100g\"\n  },\n  \"fat\": {\n    \"value\": \"4.6\",\n    \"unit\": \"g\",\n    \"basis\": \"100g\"\n  }\n}\n```"
+        },
+        "qwen_ocr_header": {
+          "values": {
+            "sugars": 4.8,
+            "fat": 4.6
+          },
+          "ocr_header_candidates": [
+            {
+              "token_index": 33,
+              "text": "每100g"
+            }
+          ]
+        },
+        "qwen_row_column": {
+          "values": {
+            "sugars": null,
+            "fat": null
+          },
+          "row_column_evidence": {
+            "sugars": null,
+            "fat": null
+          }
+        }
+      }
+    },
+    {
+      "pair_id": "venchi-199163",
+      "listing_id": "venchi:199163",
+      "product": "輕享原顆榛果黑巧克力磚",
+      "claim_excerpt": "無糖不失美味",
+      "claim_type": "sugar_free",
+      "nutrient": "sugars",
+      "printed_value_g": 2.2,
+      "basis": "per_100g",
+      "subset": "core",
+      "source_url": "https://www.venchi.com.tw/products/199163",
+      "image_url": "https://www.venchi.com.tw/cdn/shop/files/1620001760-__page-0001.jpg?v=1726115053&width=3840",
+      "image": "data/external_photos/venchi-199163.jpg",
+      "image_sha256": "ea5b8ad9d11a953f2b5712ef90c6b9693787dcd072702388b1fb988acd0f99cf",
+      "checked_date": "2026-11-23",
+      "evidence_type": "listing_label_graphic",
+      "annotation_method": "visual_transcription",
+      "note": "以商品正文這一短句的字面含量含義核對。同頁系列介紹寫的是無添加糖。",
+      "expected": "refuted",
+      "values_g": {
+        "SUGARS_100G": 2.2,
+        "SUGARS_SERVING": null,
+        "FAT_100G": null,
+        "FAT_SERVING": null
+      },
+      "predictions": {
+        "qwen": {
+          "values": {
+            "sugars": 14.5,
+            "fat": 0.6
+          },
+          "reasons": {
+            "sugars": null,
+            "fat": null
+          },
+          "response": "```json\n{\n  \"sugars\": {\n    \"value\": 14.5,\n    \"unit\": \"g\",\n    \"basis\": \"100g\"\n  },\n  \"fat\": {\n    \"value\": 0.6,\n    \"unit\": \"g\",\n    \"basis\": \"100g\"\n  }\n}\n```"
+        },
+        "qwen_ocr_header": {
+          "values": {
+            "sugars": 14.5,
+            "fat": 0.6
+          },
+          "ocr_header_candidates": [
+            {
+              "token_index": 5,
+              "text": "淨童：100g"
+            }
+          ]
+        },
+        "qwen_row_column": {
+          "values": {
+            "sugars": null,
+            "fat": null
+          },
+          "row_column_evidence": {
+            "sugars": null,
+            "fat": null
+          }
+        }
+      }
+    },
+    {
+      "pair_id": "pchome-peach-b",
+      "listing_id": "pchome:DBAEGP-A900K8JQC",
+      "product": "ACE 無糖Q軟糖甜莓蜜桃 220 g",
+      "claim_excerpt": "無糖Q軟糖甜莓蜜桃",
+      "claim_type": "sugar_free",
+      "nutrient": "sugars",
+      "printed_value_g": 0,
+      "basis": "per_serving",
+      "subset": "basis_challenge",
+      "source_url": "https://24h.pchome.com.tw/prod/DBAEGP-A900K8JQC",
+      "image_url": "https://img.pchome.com.tw/cs/items/DBAEGPA900K8JQC/l000002_1784529848.jpg",
+      "image": "data/external_photos/pchome-peach-b.jpg",
+      "image_sha256": "415fac92bcf9c43c6e2e7a7cce1e24f362d6794c1fab7cad59f093d32bd8d219",
+      "checked_date": "2026-11-23",
+      "evidence_type": "listing_label_graphic",
+      "annotation_method": "visual_transcription",
+      "serving_mass_g": 5,
+      "note": "同一圖有 44 克與 220 克兩欄包裝說明，採用 220 克對應的右表。每份標示零值保留原口徑。",
+      "expected": "insufficient",
+      "values_g": {
+        "SUGARS_100G": null,
+        "SUGARS_SERVING": 0,
+        "FAT_100G": null,
+        "FAT_SERVING": null
+      },
+      "predictions": {
+        "qwen": {
+          "values": {
+            "sugars": 1.1,
+            "fat": 0.6
+          },
+          "reasons": {
+            "sugars": null,
+            "fat": null
+          },
+          "response": "```json\n{\n  \"sugars\": {\n    \"value\": 1.1,\n    \"unit\": \"g\",\n    \"basis\": \"100g\"\n  },\n  \"fat\": {\n    \"value\": 0.6,\n    \"unit\": \"g\",\n    \"basis\": \"100g\"\n  }\n}\n```"
+        },
+        "qwen_ocr_header": {
+          "values": {
+            "sugars": null,
+            "fat": null
+          },
+          "ocr_header_candidates": []
+        },
+        "qwen_row_column": {
+          "values": {
+            "sugars": null,
+            "fat": null
+          },
+          "row_column_evidence": {
+            "sugars": null,
+            "fat": null
+          }
+        }
+      }
+    },
+    {
+      "pair_id": "pchome-cola",
+      "listing_id": "pchome:DBAEGP-A900H1JYV",
+      "product": "ACE 無糖Q可樂軟糖 220 g",
+      "claim_excerpt": "無糖Q可樂軟糖",
+      "claim_type": "sugar_free",
+      "nutrient": "sugars",
+      "printed_value_g": 0,
+      "basis": "per_serving",
+      "subset": "basis_challenge",
+      "source_url": "https://24h.pchome.com.tw/prod/DBAEGP-A900H1JYV",
+      "image_url": "https://img.pchome.com.tw/cs/items/DBAEGPA900H1JYV/l000001_1782200753.jpg",
+      "image": "data/external_photos/pchome-cola.jpg",
+      "image_sha256": "91099a6f8fe37c38c7b88260a4712afe9f0f8e44a2841f5c56966ea20c906f86",
+      "checked_date": "2026-11-23",
+      "evidence_type": "listing_label_graphic",
+      "annotation_method": "visual_transcription",
+      "serving_mass_g": 5,
+      "expected": "insufficient",
+      "values_g": {
+        "SUGARS_100G": null,
+        "SUGARS_SERVING": 0,
+        "FAT_100G": null,
+        "FAT_SERVING": null
+      },
+      "predictions": {
+        "qwen": {
+          "values": {
+            "sugars": 0.0,
+            "fat": 0.0
+          },
+          "reasons": {
+            "sugars": null,
+            "fat": null
+          },
+          "response": "```json\n{\n\" sugars\": {\n\"value\": \"0\",\n\"unit\": \"g\",\n\"basis\": \"100g\"\n},\n\"fat\": {\n\"value\": \"0\",\n\"unit\": \"g\",\n\"basis\": \"100g\"\n}\n}\n```"
+        },
+        "qwen_ocr_header": {
+          "values": {
+            "sugars": null,
+            "fat": null
+          },
+          "ocr_header_candidates": []
+        },
+        "qwen_row_column": {
+          "values": {
+            "sugars": null,
+            "fat": null
+          },
+          "row_column_evidence": {
+            "sugars": null,
+            "fat": null
+          }
+        }
+      }
+    },
+    {
+      "pair_id": "iopen-P3334604576604",
+      "listing_id": "iopen:P3334604576604",
+      "product": "小旭山脈愛文芒果乾 100 g",
+      "claim_excerpt": "無添加無糖愛文芒果乾",
+      "claim_type": "sugar_free",
+      "nutrient": "sugars",
+      "printed_value_g": 28.9,
+      "basis": "per_100g",
+      "subset": "core",
+      "source_url": "https://mall.iopenmall.tw/033346/index.php?action=product_detail&prod_no=P3334604576604",
+      "image_url": "https://www.sunshinerange.com/files/ck/images/mango_1-17.jpg",
+      "image": "data/external_photos/P3334604576604_23.jpg",
+      "image_sha256": "538954bb4a803d1ab01c5e955437befb95cea09421d101e149027bcc64e111bc",
+      "checked_date": "2026-11-23",
+      "evidence_type": "listing_label_graphic",
+      "annotation_method": "visual_transcription",
+      "note": "同頁稱甜味來自芒果。評估原句中「無糖」的字面總糖含義。",
+      "expected": "refuted",
+      "values_g": {
+        "SUGARS_100G": 28.9,
+        "SUGARS_SERVING": null,
+        "FAT_100G": null,
+        "FAT_SERVING": null
+      },
+      "predictions": {
+        "qwen": {
+          "values": {
+            "sugars": 58.3,
+            "fat": 0.4
+          },
+          "reasons": {
+            "sugars": null,
+            "fat": null
+          },
+          "response": "```json\n{\n  \"sugars\": {\n    \"value\": \"58.3\",\n    \"unit\": \"g\",\n    \"basis\": \"100g\"\n  },\n  \"fat\": {\n    \"value\": \"0.4\",\n    \"unit\": \"g\",\n    \"basis\": \"100g\"\n  }\n}\n```"
+        },
+        "qwen_ocr_header": {
+          "values": {
+            "sugars": 58.3,
+            "fat": 0.4
+          },
+          "ocr_header_candidates": [
+            {
+              "token_index": 6,
+              "text": "內容量：100g（t5%）"
+            },
+            {
+              "token_index": 21,
+              "text": "每份 每100g"
+            },
+            {
+              "token_index": 22,
+              "text": "每100g"
+            }
+          ]
+        },
+        "qwen_row_column": {
+          "values": {
+            "sugars": null,
+            "fat": 0.4
+          },
+          "row_column_evidence": {
+            "sugars": {
+              "value": 28.9,
+              "value_token": {
+                "text": "28.9公克",
+                "height": 0.05877252363822827,
+                "width": 0.1025167592366536,
+                "x": 0.855555555815334,
+                "y": 0.23004694997444847
+              },
+              "label_token": {
+                "x": 0.523333333861111,
+                "width": 0.04222222116666663,
+                "height": 0.05164319119718319,
+                "y": 0.2276995308098591,
+                "text": "糖"
+              },
+              "header_token": {
+                "height": 0.05164319248826299,
+                "text": "每100公克",
+                "width": 0.1133333333333334,
+                "x": 0.8455555555998264,
+                "y": 0.6690140845070423
+              }
+            },
+            "fat": {
+              "value": 0.4,
+              "value_token": {
+                "x": 0.8622222224426401,
+                "height": 0.05164319248826288,
+                "y": 0.44835680751173707,
+                "text": "0.4公克",
+                "width": 0.08444444444444443
+              },
+              "label_token": {
+                "x": 0.5211111115079365,
+                "y": 0.45305164319248825,
+                "width": 0.05555555555555558,
+                "text": "脂肪",
+                "height": 0.05164319248826299
+              },
+              "header_token": {
+                "height": 0.05164319248826299,
+                "text": "每100公克",
+                "width": 0.1133333333333334,
+                "x": 0.8455555555998264,
+                "y": 0.6690140845070423
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "pair_id": "iopen-P3334604576613",
+      "listing_id": "iopen:P3334604576613",
+      "product": "小旭山脈紅龍果乾 100 g",
+      "claim_excerpt": "無糖紅龍果果乾",
+      "claim_type": "sugar_free",
+      "nutrient": "sugars",
+      "printed_value_g": 8.0,
+      "basis": "per_100g",
+      "subset": "core",
+      "source_url": "https://mall.iopenmall.tw/033346/index.php?action=product_detail&prod_no=P3334604576613",
+      "image_url": "https://www.sunshinerange.com/files/ck/images/dragon_fruit_2(1).jpg",
+      "image": "data/external_photos/P3334604576613_18.jpg",
+      "image_sha256": "1bea07ff4623791f17a79c7e89b1215145112aa9e44f6a8af524d0e289e6e0bf",
+      "checked_date": "2026-11-23",
+      "evidence_type": "listing_label_graphic",
+      "annotation_method": "visual_transcription",
+      "note": "同頁亦寫天然無添加糖。評估原句中「無糖」的字面總糖含義。",
+      "expected": "refuted",
+      "values_g": {
+        "SUGARS_100G": 8.0,
+        "SUGARS_SERVING": null,
+        "FAT_100G": null,
+        "FAT_SERVING": null
+      },
+      "predictions": {
+        "qwen": {
+          "values": {
+            "sugars": 14.0,
+            "fat": 0.0
+          },
+          "reasons": {
+            "sugars": null,
+            "fat": null
+          },
+          "response": "```json\n{\n  \"sugars\": {\n    \"value\": \"14\",\n    \"unit\": \"g\",\n    \"basis\": \"100g\"\n  },\n  \"fat\": {\n    \"value\": \"0\",\n    \"unit\": \"g\",\n    \"basis\": \"100g\"\n  }\n}\n```"
+        },
+        "qwen_ocr_header": {
+          "values": {
+            "sugars": 14.0,
+            "fat": 0.0
+          },
+          "ocr_header_candidates": [
+            {
+              "token_index": 7,
+              "text": "內容量：100g（土5%）"
+            },
+            {
+              "token_index": 21,
+              "text": "每份 每100g"
+            },
+            {
+              "token_index": 22,
+              "text": "每100g"
+            }
+          ]
+        },
+        "qwen_row_column": {
+          "values": {
+            "sugars": null,
+            "fat": 0.0
+          },
+          "row_column_evidence": {
+            "sugars": {
+              "value": 8.0,
+              "value_token": {
+                "y": 0.2257383966244726,
+                "text": "8公克",
+                "x": 0.8800000003565918,
+                "width": 0.06399999999999995,
+                "height": 0.05485232067510548
+              },
+              "label_token": {
+                "height": 0.05485231989150097,
+                "y": 0.22995780629897522,
+                "width": 0.02599999962857147,
+                "x": 0.5329999999000001,
+                "text": "糖"
+              },
+              "header_token": {
+                "y": 0.6708860775057296,
+                "x": 0.8489999985247755,
+                "height": 0.06059732115218419,
+                "text": "每100公克",
+                "width": 0.11816949462890625
+              }
+            },
+            "fat": {
+              "value": 0.0,
+              "value_token": {
+                "x": 0.8799999999573853,
+                "height": 0.05485232067510548,
+                "text": "0公克",
+                "y": 0.4493670886075949,
+                "width": 0.06399999999999995
+              },
+              "label_token": {
+                "text": "脂肪",
+                "y": 0.45358649789029537,
+                "x": 0.5230000003571429,
+                "width": 0.050000000000000044,
+                "height": 0.05485232067510548
+              },
+              "header_token": {
+                "y": 0.6708860775057296,
+                "x": 0.8489999985247755,
+                "height": 0.06059732115218419,
+                "text": "每100公克",
+                "width": 0.11816949462890625
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "pair_id": "iopen-P7169810561009",
+      "listing_id": "iopen:P7169810561009",
+      "product": "旺宏芒果園愛文芒果乾 300 g",
+      "claim_excerpt": "無糖愛文芒果乾",
+      "claim_type": "sugar_free",
+      "nutrient": "sugars",
+      "printed_value_g": 60.0,
+      "basis": "per_100g",
+      "subset": "core",
+      "source_url": "https://mall.iopenmall.tw/071698/index.php?action=product_detail&prod_no=P7169810561009",
+      "image_url": "https://mall.iopenmall.tw/website/uploads_product/website_71698/P7169810316471_4_153656915.png?hash=47858",
+      "image": "data/external_photos/P7169810561009_06.png",
+      "image_sha256": "7ec8ad1f3c873b5d9ef2d11b6d61bb65ab4df9289dd681e0eb9bd466253a3b35",
+      "checked_date": "2026-11-23",
+      "evidence_type": "listing_label_graphic",
+      "annotation_method": "visual_transcription",
+      "note": "商品圖明示 300 g 版，與同頁的無糖愛文芒果乾品項配對。",
+      "expected": "refuted",
+      "values_g": {
+        "SUGARS_100G": 60.0,
+        "SUGARS_SERVING": null,
+        "FAT_100G": null,
+        "FAT_SERVING": null
+      },
+      "predictions": {
+        "qwen": {
+          "values": {
+            "sugars": 60.0,
+            "fat": 0.4
+          },
+          "reasons": {
+            "sugars": null,
+            "fat": null
+          },
+          "response": "```json\n{\n  \"sugars\": {\n    \"value\": 60.0,\n    \"unit\": \"g\",\n    \"basis\": \"100g\"\n  },\n  \"fat\": {\n    \"value\": 0.4,\n    \"unit\": \"g\",\n    \"basis\": \"100g\"\n  }\n}\n```"
+        },
+        "qwen_ocr_header": {
+          "values": {
+            "sugars": 60.0,
+            "fat": 0.4
+          },
+          "ocr_header_candidates": [
+            {
+              "token_index": 28,
+              "text": "每100g"
+            }
+          ]
+        },
+        "qwen_row_column": {
+          "values": {
+            "sugars": 60.0,
+            "fat": null
+          },
+          "row_column_evidence": {
+            "sugars": {
+              "value": 60.0,
+              "value_token": {
+                "width": 0.10199999999999998,
+                "height": 0.028000000000000025,
+                "text": "60.0公克",
+                "x": 0.48500000006760363,
+                "y": 0.36
+              },
+              "label_token": {
+                "height": 0.023999999699999996,
+                "text": "糖",
+                "x": 0.0769999998875,
+                "width": 0.021999999724999997,
+                "y": 0.36200000015
+              },
+              "header_token": {
+                "y": 0.626,
+                "x": 0.47700000003562504,
+                "width": 0.11399999999999993,
+                "height": 0.02400000000000002,
+                "text": "每100公克"
+              }
+            },
+            "fat": null
+          }
+        }
+      }
+    },
+    {
+      "pair_id": "nut-d65",
+      "listing_id": "nut:d65",
+      "product": "堅果本舖燕麥粉 1000 g",
+      "claim_excerpt": "100%無糖",
+      "claim_type": "sugar_free",
+      "nutrient": "sugars",
+      "printed_value_g": 1.0,
+      "basis": "per_100g",
+      "subset": "core",
+      "source_url": "https://www.nut.com.tw/product/d65",
+      "image_url": "https://thumbsnap.com/s/vzhxGzUq.jpg",
+      "image": "data/external_photos/nut-oat_12.jpg",
+      "image_sha256": "3e3069ce72d17f0e07978326d838c300118eb065cc3401438a58dcafec540983",
+      "checked_date": "2026-11-23",
+      "evidence_type": "listing_label_graphic",
+      "annotation_method": "visual_transcription",
+      "expected": "refuted",
+      "values_g": {
+        "SUGARS_100G": 1.0,
+        "SUGARS_SERVING": null,
+        "FAT_100G": null,
+        "FAT_SERVING": null
+      },
+      "predictions": {
+        "qwen": {
+          "values": {
+            "sugars": 1.0,
+            "fat": 8.1
+          },
+          "reasons": {
+            "sugars": null,
+            "fat": null
+          },
+          "response": "```json\n{\n  \"sugars\": {\n    \"value\": \"1.0\",\n    \"unit\": \"g\",\n    \"basis\": \"100g\"\n  },\n  \"fat\": {\n    \"value\": \"8.1\",\n    \"unit\": \"g\",\n    \"basis\": \"100g\"\n  }\n}\n```"
+        },
+        "qwen_ocr_header": {
+          "values": {
+            "sugars": 1.0,
+            "fat": 8.1
+          },
+          "ocr_header_candidates": [
+            {
+              "token_index": 20,
+              "text": "每100g"
+            }
+          ]
+        },
+        "qwen_row_column": {
+          "values": {
+            "sugars": 1.0,
+            "fat": 8.1
+          },
+          "row_column_evidence": {
+            "sugars": {
+              "value": 1.0,
+              "value_token": {
+                "width": 0.1644444444444444,
+                "height": 0.053333333333333344,
+                "text": "1.0公克",
+                "x": 0.7933333316888889,
+                "y": 0.15111111111111114
+              },
+              "label_token": {
+                "x": 0.22222222177777778,
+                "text": "糖",
+                "y": 0.1511111108888889,
+                "height": 0.05333333244444438,
+                "width": 0.053333332444444465
+              },
+              "header_token": {
+                "height": 0.05183052910698782,
+                "x": 0.8066666665582582,
+                "width": 0.23614846123589406,
+                "text": "每100公克",
+                "y": 0.6911111091043542
+              }
+            },
+            "fat": {
+              "value": 8.1,
+              "value_token": {
+                "x": 0.7933333326693668,
+                "text": "8.1公克",
+                "y": 0.44222222222222224,
+                "width": 0.1644444444444445,
+                "height": 0.05777777777777782
+              },
+              "label_token": {
+                "height": 0.053333333333333344,
+                "width": 0.09777777777777777,
+                "x": 0.14666666720987653,
+                "text": "脂肪",
+                "y": 0.4444444444444445
+              },
+              "header_token": {
+                "height": 0.05183052910698782,
+                "x": 0.8066666665582582,
+                "width": 0.23614846123589406,
+                "text": "每100公克",
+                "y": 0.6911111091043542
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "pair_id": "iopen-P0414113085785",
+      "listing_id": "iopen:P0414113085785",
+      "product": "益齒達 潔淨無糖口香糖 薄荷 92.4 g × 4",
+      "claim_excerpt": "潔淨無糖口香糖",
+      "claim_type": "sugar_free",
+      "nutrient": "sugars",
+      "printed_value_g": 0,
+      "basis": "per_100g",
+      "subset": "core",
+      "source_url": "https://mall.iopenmall.tw/004141/index.php?action=product_detail&prod_no=P0414113085785",
+      "image_url": "https://www.costco.com.tw/mediapermalink/101557_desc_1-200923",
+      "image": "data/external_photos/P0414113085785_06.jpg",
+      "image_sha256": "43c93d457214759bc223201a951ae4f710699979206b1d6cbd627e9c7a3349d6",
+      "checked_date": "2026-11-23",
+      "evidence_type": "listing_label_graphic",
+      "annotation_method": "visual_transcription",
+      "note": "這張營養表另列糖醇 65.4 g/100 g，總糖欄為 0。",
+      "expected": "supported",
+      "values_g": {
+        "SUGARS_100G": 0,
+        "SUGARS_SERVING": null,
+        "FAT_100G": null,
+        "FAT_SERVING": null
+      },
+      "predictions": {
+        "qwen": {
+          "values": {
+            "sugars": 68.2,
+            "fat": 0.0
+          },
+          "reasons": {
+            "sugars": null,
+            "fat": null
+          },
+          "response": "```json\n{\n  \"sugars\": {\n    \"value\": 68.2,\n    \"unit\": \"g\",\n    \"basis\": \"100g\"\n  },\n  \"fat\": {\n    \"value\": 0,\n    \"unit\": \"g\",\n    \"basis\": \"100g\"\n  }\n}\n```"
+        },
+        "qwen_ocr_header": {
+          "values": {
+            "sugars": 68.2,
+            "fat": 0.0
+          },
+          "ocr_header_candidates": [
+            {
+              "token_index": 23,
+              "text": "每100g"
+            }
+          ]
+        },
+        "qwen_row_column": {
+          "values": {
+            "sugars": null,
+            "fat": 0.0
+          },
+          "row_column_evidence": {
+            "sugars": {
+              "value": 0.0,
+              "value_token": {
+                "x": 0.9000000000666667,
+                "text": "0公克",
+                "y": 0.2067669172932331,
+                "width": 0.1333333333333333,
+                "height": 0.06766917293233077
+              },
+              "label_token": {
+                "width": 0.053333332444444465,
+                "x": 0.0933333328888889,
+                "text": "糖",
+                "y": 0.20300751842105258,
+                "height": 0.06015037493734332
+              },
+              "header_token": {
+                "x": 0.856666664436139,
+                "y": 0.7180451109087983,
+                "text": "每100公克",
+                "width": 0.23418317159016921,
+                "height": 0.07149808209641528
+              }
+            },
+            "fat": {
+              "value": 0.0,
+              "value_token": {
+                "y": 0.4962406015037594,
+                "width": 0.1333333333333333,
+                "x": 0.8999999988888889,
+                "text": "0公克",
+                "height": 0.06015037593984973
+              },
+              "label_token": {
+                "height": 0.06015037593984973,
+                "text": "脂肪",
+                "width": 0.09333333333333335,
+                "x": 0.073333334,
+                "y": 0.4962406015037594
+              },
+              "header_token": {
+                "x": 0.856666664436139,
+                "y": 0.7180451109087983,
+                "text": "每100公克",
+                "width": 0.23418317159016921,
+                "height": 0.07149808209641528
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "pair_id": "iopen-P1531107038931",
+      "listing_id": "iopen:P1531107038931",
+      "product": "易口舒無糖勁爽薄荷錠 33 g × 8",
+      "claim_excerpt": "無糖勁爽薄荷錠",
+      "claim_type": "sugar_free",
+      "nutrient": "sugars",
+      "printed_value_g": 0,
+      "basis": "per_100g",
+      "subset": "core",
+      "source_url": "https://mall.iopenmall.tw/015311/index.php?action=product_detail&prod_no=P1531107038931",
+      "image_url": "https://mall.iopenmall.tw/website/uploads_product/website_15311/P1531107038931_4_154362493.jpeg?hash=26816",
+      "image": "data/external_photos/P1531107038931_03.jpg",
+      "image_sha256": "30d6121c51c54836036864cde8e7151271efb46a021c7f80174245db3f17418c",
+      "checked_date": "2026-11-23",
+      "evidence_type": "retailer_package_photo",
+      "annotation_method": "visual_transcription",
+      "expected": "supported",
+      "values_g": {
+        "SUGARS_100G": 0,
+        "SUGARS_SERVING": null,
+        "FAT_100G": null,
+        "FAT_SERVING": null
+      },
+      "predictions": {
+        "qwen": {
+          "values": {
+            "sugars": 0.299,
+            "fat": 0.0
+          },
+          "reasons": {
+            "sugars": null,
+            "fat": null
+          },
+          "response": "```json\n{\n  \"sugars\": {\n    \"value\": 0.299,\n    \"unit\": \"g\",\n    \"basis\": \"100g\"\n  },\n  \"fat\": {\n    \"value\": 0.0,\n    \"unit\": \"g\",\n    \"basis\": \"100g\"\n  }\n}\n```"
+        },
+        "qwen_ocr_header": {
+          "values": {
+            "sugars": 0.299,
+            "fat": 0.0
+          },
+          "ocr_header_candidates": [
+            {
+              "token_index": 15,
+              "text": "每100g"
+            }
+          ]
+        },
+        "qwen_row_column": {
+          "values": {
+            "sugars": null,
+            "fat": null
+          },
+          "row_column_evidence": {
+            "sugars": null,
+            "fat": null
+          }
+        }
+      }
+    },
+    {
+      "pair_id": "regression-dono-cocoa",
+      "listing_id": "pchome:DBARHX-A900I7DBT",
+      "product": "多儂莊園工坊 原豆製作 100%無糖巧克力45片",
+      "claim_excerpt": "100% 無糖巧克力",
+      "claim_type": "sugar_free",
+      "nutrient": "sugars",
+      "printed_value_g": 0,
+      "basis": "per_5g",
+      "subset": "basis_challenge",
+      "expected": "insufficient",
+      "source_url": "https://24h.pchome.com.tw/prod/DBARHX-A900I7DBT",
+      "image_url": "https://img.pchome.com.tw/cs/items/DBARHXA900I7DBT/l000003_1735186415.jpg",
+      "image": "data/retail_zh_regression_images/dono-cocoa.jpg",
+      "image_sha256": "96acc50fccdea7eb4afd7b993f58924e3860c54d0b30d4df10cab961785aea10",
+      "checked_date": "2026-11-25",
+      "evidence_type": "listing_label_graphic",
+      "annotation_method": "visual_transcription",
+      "evidence_note": "同頁100%原豆巧克力商品規格圖，僅列5克內含的糖0公克，沒有每100公克欄。",
+      "nearest_image": "data/photos/3046920010047.jpg",
+      "nearest_dhash_distance_128": 47,
+      "values_g": {
+        "SUGARS_100G": null,
+        "SUGARS_SERVING": 0,
+        "FAT_100G": null,
+        "FAT_SERVING": null
+      },
+      "predictions": {
+        "qwen": {
+          "values": {
+            "sugars": 0.0,
+            "fat": 2.7
+          },
+          "reasons": {
+            "sugars": null,
+            "fat": null
+          },
+          "response": "```json\n{\n\" sugars\": {\n  \"value\": \"0.0\",\n  \"unit\": \"g\",\n  \"basis\": \"100g\"\n},\n\"fat\": {\n  \"value\": \"2.7\",\n  \"unit\": \"g\",\n  \"basis\": \"100g\"\n}\n}\n```"
+        },
+        "qwen_ocr_header": {
+          "values": {
+            "sugars": null,
+            "fat": null
+          },
+          "ocr_header_candidates": []
+        },
+        "qwen_row_column": {
+          "values": {
+            "sugars": null,
+            "fat": null
+          },
+          "row_column_evidence": {
+            "sugars": null,
+            "fat": null
+          }
+        }
+      }
+    },
+    {
+      "pair_id": "regression-redcow-vegan-oat",
+      "listing_id": "pchome:DBBZ01-A900JQ9HB",
+      "product": "紅牛聰勁 分離植優蛋白低糖燕麥風味 907g",
+      "product_group": "redcow-vegan-oat",
+      "claim_excerpt": "低糖燕麥",
+      "claim_type": "low_sugar",
+      "nutrient": "sugars",
+      "printed_value_g": 1.2,
+      "basis": "per_100g",
+      "subset": "core",
+      "expected": "supported",
+      "source_url": "https://24h.pchome.com.tw/prod/DBBZ01-A900JQ9HB",
+      "image_url": "https://img.pchome.com.tw/cs/items/DBBZ01A900JQ9HB/i010029_1770777146.jpg",
+      "checked_date": "2026-11-25",
+      "evidence_type": "listing_label_graphic",
+      "annotation_method": "visual_transcription",
+      "evidence_note": "同頁低糖燕麥規格與原圖包裝及2磅相符，右欄每100公克糖1.2公克。",
+      "image": "data/retail_zh_regression_images/redcow-vegan-oat.jpg",
+      "image_sha256": "f5f14d1b0b95987ef5329da265602917447325cdcda753b43dcd8484b1096073",
+      "nearest_image": "data/photos/20995553.jpg",
+      "nearest_dhash_distance_128": 39,
+      "values_g": {
+        "SUGARS_100G": 1.2,
+        "SUGARS_SERVING": null,
+        "FAT_100G": null,
+        "FAT_SERVING": null
+      },
+      "predictions": {
+        "qwen": {
+          "values": {
+            "sugars": 28.2,
+            "fat": 4.6
+          },
+          "reasons": {
+            "sugars": null,
+            "fat": null
+          },
+          "response": "```json\n{\n  \"sugars\": {\n    \"value\": 28.2,\n    \"unit\": \"g\",\n    \"basis\": \"100g\"\n  },\n  \"fat\": {\n    \"value\": 4.6,\n    \"unit\": \"g\",\n    \"basis\": \"100g\"\n  }\n}\n```"
+        },
+        "qwen_ocr_header": {
+          "values": {
+            "sugars": 28.2,
+            "fat": 4.6
+          },
+          "ocr_header_candidates": [
+            {
+              "token_index": 38,
+              "text": "每100g"
+            }
+          ]
+        },
+        "qwen_row_column": {
+          "values": {
+            "sugars": null,
+            "fat": null
+          },
+          "row_column_evidence": {
+            "sugars": null,
+            "fat": null
+          }
+        }
+      }
+    },
+    {
+      "pair_id": "regression-eclipse-city-mints",
+      "listing_id": "pchome:DBAEHB-A900K3D8M",
+      "product": "Eclipse 易口舒 無糖薄荷錠亞洲城市限定版禮盒246g",
+      "product_group": "eclipse-city-mints",
+      "claim_excerpt": "無糖薄荷錠",
+      "claim_type": "sugar_free",
+      "nutrient": "sugars",
+      "printed_value_g": 0,
+      "basis": "per_100g",
+      "subset": "core",
+      "expected": "supported",
+      "source_url": "https://24h.pchome.com.tw/prod/DBAEHB-A900K3D8M",
+      "image_url": "https://img.pchome.com.tw/cs/items/DBAEHBA900K3D8M/l000003_1780986177.jpg",
+      "checked_date": "2026-11-25",
+      "evidence_type": "listing_label_graphic",
+      "annotation_method": "visual_transcription",
+      "evidence_note": "零售頁標題、246g禮盒品名、條碼和原圖相符。四口味均有每100公克欄，糖列均為0公克。整盒只計一條。",
+      "gtin": "4712757379488",
+      "image": "data/retail_zh_regression_images/eclipse-city-mints.jpg",
+      "image_sha256": "c5b7fe8d6a1a9fb2c27e92b16dd4cf477a315364c5fa5e7721c9c011eec343c9",
+      "nearest_image": "data/photos/3760091724632.jpg",
+      "nearest_dhash_distance_128": 38,
+      "values_g": {
+        "SUGARS_100G": 0,
+        "SUGARS_SERVING": null,
+        "FAT_100G": null,
+        "FAT_SERVING": null
+      },
+      "predictions": {
+        "qwen": {
+          "values": {
+            "sugars": 14.2,
+            "fat": 0.0
+          },
+          "reasons": {
+            "sugars": null,
+            "fat": null
+          },
+          "response": "```json\n{\n  \"sugars\": {\n    \"value\": 14.2,\n    \"unit\": \"g\",\n    \"basis\": \"100g\"\n  },\n  \"fat\": {\n    \"value\": 0.0,\n    \"unit\": \"g\",\n    \"basis\": \"100g\"\n  }\n}\n```"
+        },
+        "qwen_ocr_header": {
+          "values": {
+            "sugars": 14.2,
+            "fat": 0.0
+          },
+          "ocr_header_candidates": [
+            {
+              "token_index": 46,
+              "text": "每100g。"
+            },
+            {
+              "token_index": 84,
+              "text": "每100g"
+            },
+            {
+              "token_index": 118,
+              "text": "每100g"
+            },
+            {
+              "token_index": 156,
+              "text": "每100g"
+            }
+          ]
+        },
+        "qwen_row_column": {
+          "values": {
+            "sugars": null,
+            "fat": null
+          },
+          "row_column_evidence": {
+            "sugars": null,
+            "fat": null
+          }
+        }
+      }
+    },
+    {
+      "pair_id": "regression-tence-sea-salt-chicken",
+      "listing_id": "pchome:DBDA7Q-B900GOLPN",
+      "product_group": "tence-sous-vide-chicken",
+      "product": "田食原 舒肥雞胸原味海鹽 150g",
+      "claim_excerpt": "高蛋白低脂肪低熱量",
+      "claim_type": "low_fat",
+      "nutrient": "fat",
+      "printed_value_g": 2.9,
+      "basis": "per_100g",
+      "subset": "core",
+      "expected": "supported",
+      "source_url": "https://24h.pchome.com.tw/prod/DBDA7Q-B900GOLPN",
+      "image_url": "https://img.pchome.com.tw/cs/items/DBDA7QB900GOLPN/i010004_1730887106.jpg",
+      "checked_date": "2026-11-25",
+      "evidence_type": "listing_label_graphic",
+      "annotation_method": "visual_transcription",
+      "evidence_note": "同頁賣點為高蛋白低脂肪低熱量。原味海鹽150 g原圖，脂肪列左欄每份4.4公克，右欄每100公克2.9公克。以每100公克欄為標注。",
+      "image": "data/retail_zh_regression_images/tence-sea-salt-chicken.jpg",
+      "image_sha256": "f87dcdc16662cf29cea13fc6ff378097ca4d4bebfa5c53fc223c07c08fe26c7d",
+      "nearest_image": "data/photos/6111184000213.jpg",
+      "nearest_dhash_distance_128": 42,
+      "values_g": {
+        "SUGARS_100G": null,
+        "SUGARS_SERVING": null,
+        "FAT_100G": 2.9,
+        "FAT_SERVING": null
+      },
+      "predictions": {
+        "qwen": {
+          "values": {
+            "sugars": 0.0,
+            "fat": 0.74
+          },
+          "reasons": {
+            "sugars": null,
+            "fat": null
+          },
+          "response": "```json\n{\n  \"sugars\": {\n    \"value\": \"0\",\n    \"unit\": \"g\",\n    \"basis\": \"100g\"\n  },\n  \"fat\": {\n    \"value\": \"0.74\",\n    \"unit\": \"g\",\n    \"basis\": \"100g\"\n  }\n}\n```"
+        },
+        "qwen_ocr_header": {
+          "values": {
+            "sugars": 0.0,
+            "fat": 0.74
+          },
+          "ocr_header_candidates": [
+            {
+              "token_index": 21,
+              "text": "每100g"
+            }
+          ]
+        },
+        "qwen_row_column": {
+          "values": {
+            "sugars": 0.0,
+            "fat": null
+          },
+          "row_column_evidence": {
+            "sugars": {
+              "value": 0.0,
+              "value_token": {
+                "text": "0公克",
+                "height": 0.04062500000000002,
+                "y": 0.2765625,
+                "x": 0.7171875008432654,
+                "width": 0.09062499999999996
+              },
+              "label_token": {
+                "x": 0.26406249986328123,
+                "width": 0.04062499949218751,
+                "height": 0.03749999953124994,
+                "y": 0.27812500023437503,
+                "text": "糖"
+              },
+              "header_token": {
+                "text": "每100公克",
+                "y": 0.5812500004224439,
+                "x": 0.685937497082372,
+                "width": 0.17884783744812005,
+                "height": 0.046792834997177124
+              }
+            },
+            "fat": {
+              "value": 2.9,
+              "value_token": {
+                "height": 0.04062500000000002,
+                "x": 0.7046875006567586,
+                "width": 0.11562499999999998,
+                "text": "2.9公克",
+                "y": 0.43593750000000003
+              },
+              "label_token": {
+                "text": "脂肪",
+                "x": 0.2484374994010417,
+                "width": 0.07187500000000002,
+                "height": 0.04062500000000002,
+                "y": 0.43593750000000003
+              },
+              "header_token": {
+                "text": "每100公克",
+                "y": 0.5812500004224439,
+                "x": 0.685937497082372,
+                "width": 0.17884783744812005,
+                "height": 0.046792834997177124
+              }
+            }
+          }
+        }
+      }
+    }
+  ]
+}

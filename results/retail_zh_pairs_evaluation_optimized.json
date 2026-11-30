@@ -1,0 +1,941 @@
+{
+  "version": "zh-paired-v1",
+  "model_sha256": "95416b4432f81e52d6dcfc149eea2619e480b2e7e10185a61f3413b590b497fa",
+  "subsets": {
+    "core": 8,
+    "scope_challenge": 7,
+    "basis_challenge": 2
+  },
+  "core_scores": {
+    "rules": {
+      "n": 8,
+      "decided": 0,
+      "correct": 0,
+      "values_within_0_5g": 0,
+      "coverage": 0.0,
+      "accuracy_among_decided": null,
+      "correct_over_all": 0.0
+    },
+    "ranker": {
+      "n": 8,
+      "decided": 4,
+      "correct": 3,
+      "values_within_0_5g": 3,
+      "coverage": 0.5,
+      "accuracy_among_decided": 0.75,
+      "correct_over_all": 0.375
+    },
+    "hybrid": {
+      "n": 8,
+      "decided": 4,
+      "correct": 3,
+      "values_within_0_5g": 3,
+      "coverage": 0.5,
+      "accuracy_among_decided": 0.75,
+      "correct_over_all": 0.375
+    },
+    "zh_strict": {
+      "n": 8,
+      "decided": 6,
+      "correct": 6,
+      "values_within_0_5g": 6,
+      "coverage": 0.75,
+      "accuracy_among_decided": 1.0,
+      "correct_over_all": 0.75
+    }
+  },
+  "challenge_expected_abstentions": {
+    "rules": 9,
+    "ranker": 9,
+    "hybrid": 9,
+    "zh_strict": 9
+  },
+  "evaluation_use": "regression_on_inspected_examples",
+  "rows": [
+    {
+      "pair_id": "pxmart-160467",
+      "listing_id": "pxmart:160467",
+      "product": "Carman’s 覆盆莓椰子穀脆脆",
+      "claim_excerpt": "低糖覆盆莓椰子穀脆脆",
+      "claim_type": "low_sugar",
+      "nutrient": "sugars",
+      "printed_value_g": 4.8,
+      "basis": "per_100g",
+      "subset": "core",
+      "source_url": "https://pxbox.es.pxmart.com.tw/product/160467",
+      "image_url": "https://img.pchome.com.tw/cs/items/DBAHFXA900HL6XK/i010007_1718852395.jpg",
+      "image": "data/external_photos/pxmart-160467.jpg",
+      "image_sha256": "ef1fcc572cc97f83141e69a8b4d2d152b0902fca769d0f92a75aae030b4f4f64",
+      "checked_date": "2026-11-23",
+      "evidence_type": "listing_label_graphic",
+      "annotation_method": "visual_transcription",
+      "expected": "supported",
+      "parsed_claims": [
+        "low_sugar"
+      ],
+      "predicted_nutrient": "sugars",
+      "predictions": {
+        "rules": {
+          "value": null,
+          "verdict": "insufficient"
+        },
+        "ranker": {
+          "value": 17.2,
+          "verdict": "refuted"
+        },
+        "hybrid": {
+          "value": 17.2,
+          "verdict": "refuted"
+        },
+        "zh_strict": {
+          "value": 4.8,
+          "nutrient": "sugars",
+          "verdict": "supported"
+        }
+      },
+      "ranker_evidence": {
+        "value": 17.2,
+        "value_token": {
+          "text": "17.2公克",
+          "y": 0.5400000005647445,
+          "height": 0.02422019195556635,
+          "x": 0.8839999986641458,
+          "width": 0.08273032379150391
+        },
+        "label_token": {
+          "x": 0.5906666669066667,
+          "width": 0.02399999951999998,
+          "text": "糖",
+          "y": 0.5693333334666666,
+          "height": 0.02399999951999998
+        },
+        "header_token": {
+          "x": 0.8746666650029857,
+          "y": 0.7946666656072101,
+          "height": 0.026863722483317032,
+          "text": "每100公克",
+          "width": 0.10138500976562503
+        },
+        "unit_tokens": [],
+        "inline_unit": "公克",
+        "features": [
+          1.0,
+          1.0,
+          0.0,
+          1.0,
+          0.0,
+          0.03733333464464028,
+          0.4512820446449551,
+          0.2546666650424656,
+          0.3333333333333333,
+          0.75,
+          0.25
+        ],
+        "score": 0.8304483431592549
+      }
+    },
+    {
+      "pair_id": "venchi-199163",
+      "listing_id": "venchi:199163",
+      "product": "輕享原顆榛果黑巧克力磚",
+      "claim_excerpt": "無糖不失美味",
+      "claim_type": "sugar_free",
+      "nutrient": "sugars",
+      "printed_value_g": 2.2,
+      "basis": "per_100g",
+      "subset": "core",
+      "source_url": "https://www.venchi.com.tw/products/199163",
+      "image_url": "https://www.venchi.com.tw/cdn/shop/files/1620001760-__page-0001.jpg?v=1726115053&width=3840",
+      "image": "data/external_photos/venchi-199163.jpg",
+      "image_sha256": "ea5b8ad9d11a953f2b5712ef90c6b9693787dcd072702388b1fb988acd0f99cf",
+      "checked_date": "2026-11-23",
+      "evidence_type": "listing_label_graphic",
+      "annotation_method": "visual_transcription",
+      "note": "以商品正文這一短句的字面含量含義核對。同頁系列介紹寫的是無添加糖。",
+      "expected": "refuted",
+      "parsed_claims": [
+        "sugar_free"
+      ],
+      "predicted_nutrient": "sugars",
+      "predictions": {
+        "rules": {
+          "value": null,
+          "verdict": "insufficient"
+        },
+        "ranker": {
+          "value": null,
+          "verdict": "insufficient"
+        },
+        "hybrid": {
+          "value": null,
+          "verdict": "insufficient"
+        },
+        "zh_strict": {
+          "value": null,
+          "nutrient": "sugars",
+          "verdict": "insufficient"
+        }
+      },
+      "ranker_evidence": null
+    },
+    {
+      "pair_id": "venchi-121035",
+      "listing_id": "venchi:121035",
+      "product": "輕享牛奶巧克力薄片",
+      "claim_excerpt": "無添加糖",
+      "claim_type": "no_added_sugar",
+      "nutrient": "sugars",
+      "printed_value_g": 9.9,
+      "basis": "per_100g",
+      "subset": "scope_challenge",
+      "source_url": "https://www.venchi.com.tw/products/121035",
+      "image_url": "https://www.venchi.com.tw/cdn/shop/files/1620001764-__page-0001.jpg?v=1726115156&width=3840",
+      "image": "data/external_photos/venchi-121035.jpg",
+      "image_sha256": "c376d8dae1cb4065a2055ef75fad6535090ee82a4bd9985cb334cc8578a3a0f0",
+      "checked_date": "2026-11-23",
+      "evidence_type": "listing_label_graphic",
+      "annotation_method": "visual_transcription",
+      "expected": "insufficient",
+      "parsed_claims": [],
+      "predicted_nutrient": null,
+      "predictions": {
+        "rules": {
+          "value": null,
+          "verdict": "insufficient"
+        },
+        "ranker": {
+          "value": null,
+          "verdict": "insufficient"
+        },
+        "hybrid": {
+          "value": null,
+          "verdict": "insufficient"
+        },
+        "zh_strict": {
+          "value": null,
+          "nutrient": null,
+          "verdict": "insufficient"
+        }
+      },
+      "ranker_evidence": null
+    },
+    {
+      "pair_id": "venchi-121057",
+      "listing_id": "venchi:121057",
+      "product": "輕享黑巧克力片",
+      "claim_excerpt": "無添加糖",
+      "claim_type": "no_added_sugar",
+      "nutrient": "sugars",
+      "printed_value_g": 2.0,
+      "basis": "per_100g",
+      "subset": "scope_challenge",
+      "source_url": "https://www.venchi.com.tw/products/121057",
+      "image_url": "https://www.venchi.com.tw/cdn/shop/files/121057__75__Bar_page-0001.jpg?v=1725507993&width=3840",
+      "image": "data/external_photos/venchi-121057.jpg",
+      "image_sha256": "94be528b367e3eef99b832bab566f4900e05b05c64cd66f9b476f28ee2c15df4",
+      "checked_date": "2026-11-23",
+      "evidence_type": "listing_label_graphic",
+      "annotation_method": "visual_transcription",
+      "expected": "insufficient",
+      "parsed_claims": [],
+      "predicted_nutrient": null,
+      "predictions": {
+        "rules": {
+          "value": null,
+          "verdict": "insufficient"
+        },
+        "ranker": {
+          "value": null,
+          "verdict": "insufficient"
+        },
+        "hybrid": {
+          "value": null,
+          "verdict": "insufficient"
+        },
+        "zh_strict": {
+          "value": null,
+          "nutrient": null,
+          "verdict": "insufficient"
+        }
+      },
+      "ranker_evidence": null
+    },
+    {
+      "pair_id": "venchi-121033",
+      "listing_id": "venchi:121033",
+      "product": "輕享原顆榛果粒牛奶巧克力片",
+      "claim_excerpt": "無添加糖",
+      "claim_type": "no_added_sugar",
+      "nutrient": "sugars",
+      "printed_value_g": 8.4,
+      "basis": "per_100g",
+      "subset": "scope_challenge",
+      "source_url": "https://www.venchi.com.tw/products/121033?variant=45602785329367",
+      "image_url": "https://www.venchi.com.tw/cdn/shop/files/121033__Bar_page-0001.jpg?v=1725507447&width=3840",
+      "image": "data/external_photos/venchi-121033.jpg",
+      "image_sha256": "44c3226ecb72dc7756b78ba45f31ec00f6d6b3700cbff5e8723cb3ca3214ba77",
+      "checked_date": "2026-11-23",
+      "evidence_type": "listing_label_graphic",
+      "annotation_method": "visual_transcription",
+      "expected": "insufficient",
+      "parsed_claims": [],
+      "predicted_nutrient": null,
+      "predictions": {
+        "rules": {
+          "value": null,
+          "verdict": "insufficient"
+        },
+        "ranker": {
+          "value": null,
+          "verdict": "insufficient"
+        },
+        "hybrid": {
+          "value": null,
+          "verdict": "insufficient"
+        },
+        "zh_strict": {
+          "value": null,
+          "nutrient": null,
+          "verdict": "insufficient"
+        }
+      },
+      "ranker_evidence": null
+    },
+    {
+      "pair_id": "venchi-199164",
+      "listing_id": "venchi:199164",
+      "product": "輕享原顆榛果牛奶巧克力磚",
+      "claim_excerpt": "無添加糖",
+      "claim_type": "no_added_sugar",
+      "nutrient": "sugars",
+      "printed_value_g": 9.1,
+      "basis": "per_100g",
+      "subset": "scope_challenge",
+      "source_url": "https://www.venchi.com.tw/products/199164",
+      "image_url": "https://www.venchi.com.tw/cdn/shop/files/1620001761-__page-0001.jpg?v=1726115080&width=3840",
+      "image": "data/external_photos/venchi-199164.jpg",
+      "image_sha256": "7afe03a7b15e83db220b9801605513f170e01c2a37381fbee91e2656235125fb",
+      "checked_date": "2026-11-23",
+      "evidence_type": "listing_label_graphic",
+      "annotation_method": "visual_transcription",
+      "expected": "insufficient",
+      "parsed_claims": [],
+      "predicted_nutrient": null,
+      "predictions": {
+        "rules": {
+          "value": null,
+          "verdict": "insufficient"
+        },
+        "ranker": {
+          "value": null,
+          "verdict": "insufficient"
+        },
+        "hybrid": {
+          "value": null,
+          "verdict": "insufficient"
+        },
+        "zh_strict": {
+          "value": null,
+          "nutrient": null,
+          "verdict": "insufficient"
+        }
+      },
+      "ranker_evidence": null
+    },
+    {
+      "pair_id": "pchome-peach-b",
+      "listing_id": "pchome:DBAEGP-A900K8JQC",
+      "product": "ACE 無糖Q軟糖甜莓蜜桃 220 g",
+      "claim_excerpt": "無糖Q軟糖甜莓蜜桃",
+      "claim_type": "sugar_free",
+      "nutrient": "sugars",
+      "printed_value_g": 0,
+      "basis": "per_serving",
+      "subset": "basis_challenge",
+      "source_url": "https://24h.pchome.com.tw/prod/DBAEGP-A900K8JQC",
+      "image_url": "https://img.pchome.com.tw/cs/items/DBAEGPA900K8JQC/l000002_1784529848.jpg",
+      "image": "data/external_photos/pchome-peach-b.jpg",
+      "image_sha256": "415fac92bcf9c43c6e2e7a7cce1e24f362d6794c1fab7cad59f093d32bd8d219",
+      "checked_date": "2026-11-23",
+      "evidence_type": "listing_label_graphic",
+      "annotation_method": "visual_transcription",
+      "serving_mass_g": 5,
+      "note": "同一圖有 44 克與 220 克兩欄包裝說明，採用 220 克對應的右表。每份標示零值保留原口徑。",
+      "expected": "insufficient",
+      "parsed_claims": [
+        "sugar_free"
+      ],
+      "predicted_nutrient": "sugars",
+      "predictions": {
+        "rules": {
+          "value": null,
+          "verdict": "insufficient"
+        },
+        "ranker": {
+          "value": null,
+          "verdict": "insufficient"
+        },
+        "hybrid": {
+          "value": null,
+          "verdict": "insufficient"
+        },
+        "zh_strict": {
+          "value": null,
+          "nutrient": "sugars",
+          "verdict": "insufficient"
+        }
+      },
+      "ranker_evidence": null
+    },
+    {
+      "pair_id": "pchome-cola",
+      "listing_id": "pchome:DBAEGP-A900H1JYV",
+      "product": "ACE 無糖Q可樂軟糖 220 g",
+      "claim_excerpt": "無糖Q可樂軟糖",
+      "claim_type": "sugar_free",
+      "nutrient": "sugars",
+      "printed_value_g": 0,
+      "basis": "per_serving",
+      "subset": "basis_challenge",
+      "source_url": "https://24h.pchome.com.tw/prod/DBAEGP-A900H1JYV",
+      "image_url": "https://img.pchome.com.tw/cs/items/DBAEGPA900H1JYV/l000001_1782200753.jpg",
+      "image": "data/external_photos/pchome-cola.jpg",
+      "image_sha256": "91099a6f8fe37c38c7b88260a4712afe9f0f8e44a2841f5c56966ea20c906f86",
+      "checked_date": "2026-11-23",
+      "evidence_type": "listing_label_graphic",
+      "annotation_method": "visual_transcription",
+      "serving_mass_g": 5,
+      "expected": "insufficient",
+      "parsed_claims": [
+        "sugar_free"
+      ],
+      "predicted_nutrient": "sugars",
+      "predictions": {
+        "rules": {
+          "value": null,
+          "verdict": "insufficient"
+        },
+        "ranker": {
+          "value": null,
+          "verdict": "insufficient"
+        },
+        "hybrid": {
+          "value": null,
+          "verdict": "insufficient"
+        },
+        "zh_strict": {
+          "value": null,
+          "nutrient": "sugars",
+          "verdict": "insufficient"
+        }
+      },
+      "ranker_evidence": null
+    },
+    {
+      "pair_id": "taoli-mango",
+      "listing_id": "taoli:mango-dried",
+      "product": "白堊園愛文芒果乾",
+      "claim_excerpt": "無添加糖愛文芒果乾",
+      "claim_type": "no_added_sugar",
+      "nutrient": "sugars",
+      "printed_value_g": 67.7,
+      "basis": "per_100g",
+      "subset": "scope_challenge",
+      "source_url": "https://taolilife.com/products/mango-dried",
+      "image_url": "https://taolilife.com/product/mango/back.webp",
+      "image": "data/external_photos/taoli-mango.webp",
+      "image_sha256": "c0039aebfe6c512a3e4bfae9d464c5908614f0d148aa97e60ade8c7a1633ed6e",
+      "checked_date": "2026-11-23",
+      "evidence_type": "retailer_package_photo",
+      "annotation_method": "visual_transcription",
+      "expected": "insufficient",
+      "parsed_claims": [],
+      "predicted_nutrient": null,
+      "predictions": {
+        "rules": {
+          "value": null,
+          "verdict": "insufficient"
+        },
+        "ranker": {
+          "value": null,
+          "verdict": "insufficient"
+        },
+        "hybrid": {
+          "value": null,
+          "verdict": "insufficient"
+        },
+        "zh_strict": {
+          "value": null,
+          "nutrient": null,
+          "verdict": "insufficient"
+        }
+      },
+      "ranker_evidence": null
+    },
+    {
+      "pair_id": "taoli-roselle",
+      "listing_id": "taoli:roselle-dried",
+      "product": "日日好菓洛神花乾",
+      "claim_excerpt": "減糖洛神花乾",
+      "claim_type": "reduced_sugar",
+      "nutrient": "sugars",
+      "printed_value_g": 32,
+      "basis": "per_serving",
+      "subset": "scope_challenge",
+      "source_url": "https://taolilife.com/products/roselle-dried",
+      "image_url": "https://taolilife.com/product/roselle/back.webp",
+      "image": "data/external_photos/taoli-roselle.webp",
+      "image_sha256": "7ed021d79890b13e73928034571472859eb518daca941c8da738b5b404b613fe",
+      "checked_date": "2026-11-23",
+      "evidence_type": "retailer_package_photo",
+      "annotation_method": "visual_transcription",
+      "serving_mass_g": 60,
+      "note": "缺少與參照產品同口徑的減糖比例。",
+      "expected": "insufficient",
+      "parsed_claims": [],
+      "predicted_nutrient": null,
+      "predictions": {
+        "rules": {
+          "value": null,
+          "verdict": "insufficient"
+        },
+        "ranker": {
+          "value": null,
+          "verdict": "insufficient"
+        },
+        "hybrid": {
+          "value": null,
+          "verdict": "insufficient"
+        },
+        "zh_strict": {
+          "value": null,
+          "nutrient": null,
+          "verdict": "insufficient"
+        }
+      },
+      "ranker_evidence": null
+    },
+    {
+      "pair_id": "taoli-starfruit",
+      "listing_id": "taoli:starfruit-dried",
+      "product": "日日好菓台灣楊桃乾",
+      "claim_excerpt": "減糖台灣楊桃乾",
+      "claim_type": "reduced_sugar",
+      "nutrient": "sugars",
+      "printed_value_g": 37.2,
+      "basis": "per_serving",
+      "subset": "scope_challenge",
+      "source_url": "https://taolilife.com/products/starfruit-dried",
+      "image_url": "https://taolilife.com/product/starfruit/back.webp",
+      "image": "data/external_photos/taoli-starfruit.webp",
+      "image_sha256": "253b0602086525a8c9c5f2db56555bb756a0cd27768762e00d520336ef8630fe",
+      "checked_date": "2026-11-23",
+      "evidence_type": "retailer_package_photo",
+      "annotation_method": "visual_transcription",
+      "serving_mass_g": 60,
+      "note": "缺少與參照產品同口徑的減糖比例。",
+      "expected": "insufficient",
+      "parsed_claims": [],
+      "predicted_nutrient": null,
+      "predictions": {
+        "rules": {
+          "value": null,
+          "verdict": "insufficient"
+        },
+        "ranker": {
+          "value": null,
+          "verdict": "insufficient"
+        },
+        "hybrid": {
+          "value": null,
+          "verdict": "insufficient"
+        },
+        "zh_strict": {
+          "value": null,
+          "nutrient": null,
+          "verdict": "insufficient"
+        }
+      },
+      "ranker_evidence": null
+    },
+    {
+      "pair_id": "iopen-P3334604576604",
+      "listing_id": "iopen:P3334604576604",
+      "product": "小旭山脈愛文芒果乾 100 g",
+      "claim_excerpt": "無添加無糖愛文芒果乾",
+      "claim_type": "sugar_free",
+      "nutrient": "sugars",
+      "printed_value_g": 28.9,
+      "basis": "per_100g",
+      "subset": "core",
+      "source_url": "https://mall.iopenmall.tw/033346/index.php?action=product_detail&prod_no=P3334604576604",
+      "image_url": "https://www.sunshinerange.com/files/ck/images/mango_1-17.jpg",
+      "image": "data/external_photos/P3334604576604_23.jpg",
+      "image_sha256": "538954bb4a803d1ab01c5e955437befb95cea09421d101e149027bcc64e111bc",
+      "checked_date": "2026-11-23",
+      "evidence_type": "listing_label_graphic",
+      "annotation_method": "visual_transcription",
+      "note": "同頁稱甜味來自芒果。評估原句中「無糖」的字面總糖含義。",
+      "expected": "refuted",
+      "parsed_claims": [
+        "sugar_free"
+      ],
+      "predicted_nutrient": "sugars",
+      "predictions": {
+        "rules": {
+          "value": null,
+          "verdict": "insufficient"
+        },
+        "ranker": {
+          "value": null,
+          "verdict": "insufficient"
+        },
+        "hybrid": {
+          "value": null,
+          "verdict": "insufficient"
+        },
+        "zh_strict": {
+          "value": 28.9,
+          "nutrient": "sugars",
+          "verdict": "refuted"
+        }
+      },
+      "ranker_evidence": null
+    },
+    {
+      "pair_id": "iopen-P3334604576613",
+      "listing_id": "iopen:P3334604576613",
+      "product": "小旭山脈紅龍果乾 100 g",
+      "claim_excerpt": "無糖紅龍果果乾",
+      "claim_type": "sugar_free",
+      "nutrient": "sugars",
+      "printed_value_g": 8.0,
+      "basis": "per_100g",
+      "subset": "core",
+      "source_url": "https://mall.iopenmall.tw/033346/index.php?action=product_detail&prod_no=P3334604576613",
+      "image_url": "https://www.sunshinerange.com/files/ck/images/dragon_fruit_2(1).jpg",
+      "image": "data/external_photos/P3334604576613_18.jpg",
+      "image_sha256": "1bea07ff4623791f17a79c7e89b1215145112aa9e44f6a8af524d0e289e6e0bf",
+      "checked_date": "2026-11-23",
+      "evidence_type": "listing_label_graphic",
+      "annotation_method": "visual_transcription",
+      "note": "同頁亦寫天然無添加糖。評估原句中「無糖」的字面總糖含義。",
+      "expected": "refuted",
+      "parsed_claims": [
+        "sugar_free"
+      ],
+      "predicted_nutrient": "sugars",
+      "predictions": {
+        "rules": {
+          "value": null,
+          "verdict": "insufficient"
+        },
+        "ranker": {
+          "value": null,
+          "verdict": "insufficient"
+        },
+        "hybrid": {
+          "value": null,
+          "verdict": "insufficient"
+        },
+        "zh_strict": {
+          "value": 8.0,
+          "nutrient": "sugars",
+          "verdict": "refuted"
+        }
+      },
+      "ranker_evidence": null
+    },
+    {
+      "pair_id": "iopen-P7169810561009",
+      "listing_id": "iopen:P7169810561009",
+      "product": "旺宏芒果園愛文芒果乾 300 g",
+      "claim_excerpt": "無糖愛文芒果乾",
+      "claim_type": "sugar_free",
+      "nutrient": "sugars",
+      "printed_value_g": 60.0,
+      "basis": "per_100g",
+      "subset": "core",
+      "source_url": "https://mall.iopenmall.tw/071698/index.php?action=product_detail&prod_no=P7169810561009",
+      "image_url": "https://mall.iopenmall.tw/website/uploads_product/website_71698/P7169810316471_4_153656915.png?hash=47858",
+      "image": "data/external_photos/P7169810561009_06.png",
+      "image_sha256": "7ec8ad1f3c873b5d9ef2d11b6d61bb65ab4df9289dd681e0eb9bd466253a3b35",
+      "checked_date": "2026-11-23",
+      "evidence_type": "listing_label_graphic",
+      "annotation_method": "visual_transcription",
+      "note": "商品圖明示 300 g 版，與同頁的無糖愛文芒果乾品項配對。",
+      "expected": "refuted",
+      "parsed_claims": [
+        "sugar_free"
+      ],
+      "predicted_nutrient": "sugars",
+      "predictions": {
+        "rules": {
+          "value": null,
+          "verdict": "insufficient"
+        },
+        "ranker": {
+          "value": 60.0,
+          "verdict": "refuted"
+        },
+        "hybrid": {
+          "value": 60.0,
+          "verdict": "refuted"
+        },
+        "zh_strict": {
+          "value": 60.0,
+          "nutrient": "sugars",
+          "verdict": "refuted"
+        }
+      },
+      "ranker_evidence": {
+        "value": 60.0,
+        "value_token": {
+          "width": 0.10199999999999998,
+          "height": 0.028000000000000025,
+          "text": "60.0公克",
+          "x": 0.48500000006760363,
+          "y": 0.36
+        },
+        "label_token": {
+          "height": 0.023999999699999996,
+          "text": "糖",
+          "x": 0.0769999998875,
+          "width": 0.021999999724999997,
+          "y": 0.36200000015
+        },
+        "header_token": {
+          "y": 0.626,
+          "x": 0.47700000003562504,
+          "width": 0.11399999999999993,
+          "height": 0.02400000000000002,
+          "text": "每100公克"
+        },
+        "unit_tokens": [],
+        "inline_unit": "公克",
+        "features": [
+          1.0,
+          1.0,
+          0.0,
+          1.0,
+          0.0,
+          0.032000000127914374,
+          0.030769233076923294,
+          0.266,
+          0.3333333333333333,
+          0.875,
+          0.25
+        ],
+        "score": 0.913134179134791
+      }
+    },
+    {
+      "pair_id": "nut-d65",
+      "listing_id": "nut:d65",
+      "product": "堅果本舖燕麥粉 1000 g",
+      "claim_excerpt": "100%無糖",
+      "claim_type": "sugar_free",
+      "nutrient": "sugars",
+      "printed_value_g": 1.0,
+      "basis": "per_100g",
+      "subset": "core",
+      "source_url": "https://www.nut.com.tw/product/d65",
+      "image_url": "https://thumbsnap.com/s/vzhxGzUq.jpg",
+      "image": "data/external_photos/nut-oat_12.jpg",
+      "image_sha256": "3e3069ce72d17f0e07978326d838c300118eb065cc3401438a58dcafec540983",
+      "checked_date": "2026-11-23",
+      "evidence_type": "listing_label_graphic",
+      "annotation_method": "visual_transcription",
+      "expected": "refuted",
+      "parsed_claims": [
+        "sugar_free"
+      ],
+      "predicted_nutrient": "sugars",
+      "predictions": {
+        "rules": {
+          "value": null,
+          "verdict": "insufficient"
+        },
+        "ranker": {
+          "value": 1.0,
+          "verdict": "refuted"
+        },
+        "hybrid": {
+          "value": 1.0,
+          "verdict": "refuted"
+        },
+        "zh_strict": {
+          "value": 1.0,
+          "nutrient": "sugars",
+          "verdict": "refuted"
+        }
+      },
+      "ranker_evidence": {
+        "value": 1.0,
+        "value_token": {
+          "width": 0.1644444444444444,
+          "height": 0.053333333333333344,
+          "text": "1.0公克",
+          "x": 0.7933333316888889,
+          "y": 0.15111111111111114
+        },
+        "label_token": {
+          "x": 0.22222222177777778,
+          "text": "糖",
+          "y": 0.1511111108888889,
+          "height": 0.05333333244444438,
+          "width": 0.053333332444444465
+        },
+        "header_token": {
+          "height": 0.05183052910698782,
+          "x": 0.8066666665582582,
+          "width": 0.23614846123589406,
+          "text": "每100公克",
+          "y": 0.6911111091043542
+        },
+        "unit_tokens": [],
+        "inline_unit": "公克",
+        "features": [
+          1.0,
+          1.0,
+          0.0,
+          1.0,
+          0.0,
+          0.05333333947747754,
+          3.418803701676482e-09,
+          0.539999997993243,
+          0.3333333333333333,
+          0.625,
+          0.25
+        ],
+        "score": 0.9522643461122327
+      }
+    },
+    {
+      "pair_id": "iopen-P0414113085785",
+      "listing_id": "iopen:P0414113085785",
+      "product": "益齒達 潔淨無糖口香糖 薄荷 92.4 g × 4",
+      "claim_excerpt": "潔淨無糖口香糖",
+      "claim_type": "sugar_free",
+      "nutrient": "sugars",
+      "printed_value_g": 0,
+      "basis": "per_100g",
+      "subset": "core",
+      "source_url": "https://mall.iopenmall.tw/004141/index.php?action=product_detail&prod_no=P0414113085785",
+      "image_url": "https://www.costco.com.tw/mediapermalink/101557_desc_1-200923",
+      "image": "data/external_photos/P0414113085785_06.jpg",
+      "image_sha256": "43c93d457214759bc223201a951ae4f710699979206b1d6cbd627e9c7a3349d6",
+      "checked_date": "2026-11-23",
+      "evidence_type": "listing_label_graphic",
+      "annotation_method": "visual_transcription",
+      "note": "這張營養表另列糖醇 65.4 g/100 g，總糖欄為 0。",
+      "expected": "supported",
+      "parsed_claims": [
+        "sugar_free"
+      ],
+      "predicted_nutrient": "sugars",
+      "predictions": {
+        "rules": {
+          "value": null,
+          "verdict": "insufficient"
+        },
+        "ranker": {
+          "value": 0.0,
+          "verdict": "supported"
+        },
+        "hybrid": {
+          "value": 0.0,
+          "verdict": "supported"
+        },
+        "zh_strict": {
+          "value": 0.0,
+          "nutrient": "sugars",
+          "verdict": "supported"
+        }
+      },
+      "ranker_evidence": {
+        "value": 0.0,
+        "value_token": {
+          "x": 0.9000000000666667,
+          "text": "0公克",
+          "y": 0.2067669172932331,
+          "width": 0.1333333333333333,
+          "height": 0.06766917293233077
+        },
+        "label_token": {
+          "width": 0.053333332444444465,
+          "x": 0.0933333328888889,
+          "text": "糖",
+          "y": 0.20300751842105258,
+          "height": 0.06015037493734332
+        },
+        "header_token": {
+          "x": 0.856666664436139,
+          "y": 0.7180451109087983,
+          "text": "每100公克",
+          "width": 0.23418317159016921,
+          "height": 0.07149808209641528
+        },
+        "unit_tokens": [],
+        "inline_unit": "公克",
+        "features": [
+          1.0,
+          1.0,
+          0.0,
+          1.0,
+          0.0,
+          0.17333334252211063,
+          0.05783690572585414,
+          0.5112781936155653,
+          0.3333333333333333,
+          0.875,
+          0.25
+        ],
+        "score": 0.9157474973158951
+      }
+    },
+    {
+      "pair_id": "iopen-P1531107038931",
+      "listing_id": "iopen:P1531107038931",
+      "product": "易口舒無糖勁爽薄荷錠 33 g × 8",
+      "claim_excerpt": "無糖勁爽薄荷錠",
+      "claim_type": "sugar_free",
+      "nutrient": "sugars",
+      "printed_value_g": 0,
+      "basis": "per_100g",
+      "subset": "core",
+      "source_url": "https://mall.iopenmall.tw/015311/index.php?action=product_detail&prod_no=P1531107038931",
+      "image_url": "https://mall.iopenmall.tw/website/uploads_product/website_15311/P1531107038931_4_154362493.jpeg?hash=26816",
+      "image": "data/external_photos/P1531107038931_03.jpg",
+      "image_sha256": "30d6121c51c54836036864cde8e7151271efb46a021c7f80174245db3f17418c",
+      "checked_date": "2026-11-23",
+      "evidence_type": "retailer_package_photo",
+      "annotation_method": "visual_transcription",
+      "expected": "supported",
+      "parsed_claims": [
+        "sugar_free"
+      ],
+      "predicted_nutrient": "sugars",
+      "predictions": {
+        "rules": {
+          "value": null,
+          "verdict": "insufficient"
+        },
+        "ranker": {
+          "value": null,
+          "verdict": "insufficient"
+        },
+        "hybrid": {
+          "value": null,
+          "verdict": "insufficient"
+        },
+        "zh_strict": {
+          "value": null,
+          "nutrient": "sugars",
+          "verdict": "insufficient"
+        }
+      },
+      "ranker_evidence": null
+    }
+  ]
+}
